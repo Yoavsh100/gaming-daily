@@ -857,7 +857,8 @@
     "authority": null,
     "period": "2025/26",
     "urls": [
-      "https://focusgn.com/africa/south-africa-gambling-revenue-2025-26-online-betting"
+      "https://focusgn.com/africa/south-africa-gambling-revenue-2025-26-online-betting",
+      "https://findmoreafrica.com/ngb-reports-gambling-turnover/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ngb-reports-gambling-turnover"
     ],
     "seen": "2026-11-30"
   },
@@ -902,6 +903,19 @@
     "period": "OCTOBER 2026",
     "urls": [
       "https://www.gamingintelligence.com/finance/239112-iowa-posts-sports-betting-fall-of-2-in-october/"
+    ],
+    "seen": "2026-11-30"
+  },
+  {
+    "key": "foxwoods resort casino|OCTOBER 2026",
+    "type": "company",
+    "company": "Foxwoods Resort Casino",
+    "ticker": null,
+    "period": "OCTOBER 2026",
+    "sector": "gaming",
+    "africa": false,
+    "urls": [
+      "https://www.yogonet.com/international/news/2026/11/30/127528-foxwoods-october-slot-revenue-falls-89-to-286-million"
     ],
     "seen": "2026-11-30"
   }
