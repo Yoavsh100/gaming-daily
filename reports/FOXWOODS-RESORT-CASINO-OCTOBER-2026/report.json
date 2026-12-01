@@ -1,0 +1,1140 @@
+{
+  "company": {
+    "name": "Foxwoods Resort Casino",
+    "ticker": "",
+    "exchange": ""
+  },
+  "period": "OCTOBER 2026",
+  "model": "claude-fable-5-1",
+  "usage": {
+    "input": 1582906,
+    "output": 52535,
+    "searches": 15,
+    "fetches": 10,
+    "uncached": 68,
+    "cacheRead": 1487878,
+    "cacheWrite": 94960,
+    "turns": 1
+  },
+  "prepared": "1 Dec 2026",
+  "report": {
+    "releaseDate": "25 Nov 2026 (Foxwoods release for month ended 31 Oct 2026; DCP data basis)",
+    "currency": "USD (tables in $ millions unless stated; company reports in USD — no FX conversion required)",
+    "verdict": "A soft October. Foxwoods' only mandated disclosure — slot win — fell 8.9% YoY to $28.6m (−5.3% MoM), the weakest year-on-year print of 2026, against an unusually high-hold October 2025 base (8.98%) and despite a favourable calendar (five Saturdays vs four). The offset sits off-property: the Mashantucket Pequot/DraftKings online skin took #1 in a record $65.7m Connecticut iGaming month. With no EBITDA, cash-flow or debt disclosure from the tribal enterprise, this is a volume-and-luck read, not an earnings read.",
+    "kpis": [
+      {
+        "label": "Slot win (GGR), Oct-26",
+        "value": "$28.6m",
+        "delta": "−8.9% YoY vs $31.4m (DCP unrounded $31.35m: −8.8%)",
+        "dir": "down"
+      },
+      {
+        "label": "Slot win, MoM",
+        "value": "$28.6m vs $30.2m",
+        "delta": "−5.3% vs Sep-26; 2nd straight decline from Aug peak ($34.1m)",
+        "dir": "down"
+      },
+      {
+        "label": "State slot contribution (25%)",
+        "value": "$7.2m",
+        "delta": "−$0.6m YoY (−8.2%); Jul–Oct FY27 YTD ~$31.6m",
+        "dir": "down"
+      },
+      {
+        "label": "Jackpots paid (hand-pays)",
+        "value": "$20.3m / 2,866",
+        "delta": "vs >$19m / >2,600 in Sep-26; $21m+ / 3,106 in Aug-26",
+        "dir": "up"
+      },
+      {
+        "label": "CT iGaming share — DraftKings/MPTN skin",
+        "value": "50.4% (#1)",
+        "delta": "Record CT market $65.7m GGR, +18% YoY; DK led for only 2nd time in 12 months",
+        "dir": "up"
+      },
+      {
+        "label": "Foxwoods share of CT slot win",
+        "value": "41.3% (Sep-26)",
+        "delta": "Oct-26 n/a (Mohegan not yet posted); Oct-25 42.7%; Jul–Sep-26 42.0%",
+        "dir": "flat"
+      }
+    ],
+    "summary": [
+      "**Headline: slot win $28.6m, −8.9% YoY, −5.3% MoM.** Foxwoods' release (carried verbatim by Indian Gaming; corroborated by Yogonet and Wisevoter) reports October 2026 slot revenue of $28.6m against $31.4m in October 2025 ($31,354,916 on the CT DCP dataset, i.e. −8.8% unrounded). There is no consensus for a tribal property; the relevant 'expectation' is the 2026 run-rate, and this is the weakest YoY month of the year (Jan +6.8%, Feb −1.9%, Mar −5.9%, May +2.0%, Aug best month at $34.1m).",
+      "**Which 'division' drove it: the land-based slot floor — the only line disclosed.** Foxwoods publishes no table-games, poker, hotel, F&B, retail-sportsbook, EBITDA or balance-sheet data; the −8.9% is entirely the slot floor. The online skin (DraftKings under the Mashantucket Pequot licence) was the offset and is reported separately by the DCP.",
+      "**State contribution $7.2m (25% of win), −$0.6m YoY.** Cumulative contributions since 1993 are stated at 'more than $4.89bn'. July–October (Connecticut state FY27 YTD) contributions total ~$31.6m on ~$125.8m of slot win (Jul $32.9m, Aug $34.1m, Sep $30.2m, Oct $28.6m).",
+      "**Comp quality flatters the decline: October 2025 was a high-hold month.** Oct-25 hold was 8.98% on $349.3m of handle versus 8.17–8.71% in other observable 2025 months and 8.25–8.46% in Jun–Aug 2026. At a normalised 8.4–8.6% hold, $28.6m of win implies handle of ~$333–340m, i.e. only −2.5% to −5% YoY (estimate). We attribute roughly $1.3–2.0m of the $2.75m YoY shortfall to hold normalisation and $0.7–1.4m to genuine volume softness (estimate; Oct-26 DCP handle not yet posted).",
+      "**But the calendar cuts the other way.** October 2026 had five Saturdays and five Fridays (October 2025: four Saturdays, five Wednesdays). A weekend-weighted property should have had a tailwind, so day-adjusted underlying performance is modestly worse than the headline.",
+      "**Regional demand is soft, not just Foxwoods.** Massachusetts October GGR fell 6.8% YoY to $90.3m with slots −7.6% to $66.3m; MGM Springfield −3.5% ($23.3m; slots −4.1%). Mohegan Sun's October 2026 figure was not available at writing, so share loss vs market decline cannot yet be separated.",
+      "**Market position: #2 of two, share stabilising around 41–42%.** Foxwoods' share of CT slot win was 41.3% in September ($30.2m vs Mohegan Sun $42.9m), 42.0% for July–September, up from 40.3% in April–June (Mohegan reported its best quarterly share since Q4-2020 at 59.7%) and 40.6% in Q1-26. Oct-25 share was 42.7%.",
+      "**Unit productivity gap to Mohegan persists.** On ~3,280 units, October's win equates to ~$281/unit/day (estimate) versus $310 in Oct-25 and $335 in Aug-26; Mohegan Sun ran ~$424/unit/day in September on 3,379 units — a 35–40% productivity gap that reflects floor mix and the Uncasville property's superior non-gaming draw.",
+      "**Promotional intensity elevated through summer — watch October's detail.** Free play (eBonus) was 9.9% of win in Oct-25 ($3.1m) but 12.9%/11.8%/11.1% in Jun/Jul/Aug-26 ($3.6m/$3.9m/$3.8m), with Foxwoods paying small above-threshold eBonus contributions to the state ($130k/$68k/$11k). If free play held at 11%+ while win fell 9%, summer volume was partly bought; the Oct-26 line is n/a until the DCP posts.",
+      "**Online was the bright spot: CT iGaming record $65.7m GGR (+18% YoY), DraftKings/MPTN skin #1 at 50.4%.** Handle topped $2bn for the first time (+10% YoY). On the reported split, the Mashantucket Pequot skin generated ~$33.1m of iGaming GGR vs ~$32.6m for FanDuel/Mohegan (derived). The state's online-sweepstakes ban (PA 25-112, effective 1 Oct 2026) plausibly channelled play into the two licensed apps — hypothesis, not disclosed.",
+      "**Online sports: DraftKings/MPTN online handle $101.1m (+4.3%), GGR $9.63m (+5.3%), hold 9.52%.** CT total OSB handle $270.1m (+5.05%; second-highest month ever behind Nov-25's $272.3m), GGR $23.4m (+7.3%). DK kept the revenue lead taken in September by $127,888 over FanDuel ($9.50m, +22.8%); Fanatics/CT Lottery GGR −24.7% on 5.20% hold. Retail OSB across all venues (derived) was only ~$8.7m handle/~$1.1m GGR — Foxwoods' retail book is not split out.",
+      "**Regulatory: CT iGaming tax steps up from 18% to 20%** around October 2026 (statutory five-year step-up after the Oct-2021 launch). At 20%, state take on ~$33m of DK-skin GGR is ~$6.6m/month — nearly equal to Foxwoods' $7.2m slot contribution, illustrating how the tribe's fiscal relevance is migrating online. Note the tribe's economics are an undisclosed revenue share from DraftKings, not the gross GGR.",
+      "**No guidance, no cost-transformation programme, no capital disclosure.** Foxwoods/Mashantucket Pequot Gaming Enterprise does not guide and publishes no EBITDA, cash-flow or leverage. The last public data point on capital structure is the 2013 creditor-approved restructuring of ~$2.2bn of debt; current net debt/leverage is n/a. Investors with exposure are via private debt or the DraftKings partnership, not equity.",
+      "**Product/amenity pipeline is real but unquantified.** The Innovation Zone at the Fox Tower opened in July 2026 (slots, ETGs and poker variants from Interblock, ATI, IGT and Light & Wonder; more planned); Club Newport reopened with 35 high-limit tables (date n/a); The Bedford by Martha Stewart opened 14 March 2026; Fox Tower rooms refreshed around the 34th anniversary; $300k Oktoberfest Bingo on 17 October. None of this shows up yet in the slot line.",
+      "**What management emphasised vs buried.** The release leads with $20.3m of jackpots across 2,866 hand-pays and the $4.89bn cumulative contribution; it does not mention the YoY decline (computed by the trade press). Minor disclosure sloppiness: the August and September releases cited 'more than $4.9bn' cumulative, October 'more than $4.89bn' — cumulative figures cannot fall, so one of the two roundings is loose.",
+      "**Seasonal shape and run-rate.** 2026 monthly slot win: Jan $28.6m, Feb $27.2m, Mar $30.6m, Apr n/a, May $32.9m, Jun $28.1m, Jul $32.9m, Aug $34.1m, Sep $30.2m, Oct $28.6m. Q1-26 win was $86.4m (−0.75% YoY) on $1,005.5m handle at 8.59% hold; summer was positive; autumn has turned negative. Our CY2026 estimate is ~$360–365m, roughly flat to −1% vs CY2025.",
+      "**Thesis read-through.** The Connecticut land-based duopoly is ex-growth and share is structurally ~41–42% for Foxwoods; the growth optionality for the Mashantucket Pequot economy is the DraftKings skin (record month, #1 share), partly offset by the 20% tax step-up. For listed read-across, this print supports a cautious stance on Northeast regional slot demand (consistent with Massachusetts) and a constructive one on CT iGaming for DraftKings (DKNG) and FanDuel (Flutter).",
+      "**Fiscal-year framing.** DCP data runs on the Connecticut state fiscal year (July–June; October sits in FY2026/27). The Gaming Enterprise's own fiscal year-end is understood to be 30 September but was not verified from a filing in this note (no public filings exist)."
+    ],
+    "groupTable": {
+      "note": "US $m (DCP-reported unless stated)",
+      "columns": [
+        "Oct-26",
+        "Sep-26",
+        "MoM",
+        "Oct-25",
+        "YoY",
+        "Jul–Oct-26 (CT FY27 YTD)"
+      ],
+      "rows": [
+        {
+          "label": "Foxwoods land-based slots (mandated disclosure)",
+          "kind": "group",
+          "cells": []
+        },
+        {
+          "label": "Slot handle",
+          "indent": true,
+          "cells": [
+            "n/a",
+            "n/a",
+            "—",
+            "349.3",
+            "—",
+            "n/a"
+          ],
+          "footnote": "Oct-26 handle not yet posted to the DCP dataset at writing."
+        },
+        {
+          "label": "Slot win / GGR",
+          "indent": true,
+          "kind": "emphasis",
+          "cells": [
+            "28.6",
+            "30.2",
+            "−5.3%",
+            "31.35",
+            "−8.9%",
+            "125.8"
+          ],
+          "footnote": "YoY −8.9% on company-rounded $31.4m; −8.8% on DCP unrounded $31,354,916."
+        },
+        {
+          "label": "Hold %",
+          "indent": true,
+          "cells": [
+            "n/a",
+            "n/a",
+            "—",
+            "8.98%",
+            "—",
+            "n/a (Jul 8.25%, Aug 8.38%)"
+          ]
+        },
+        {
+          "label": "Free play (eBonus) / % of win",
+          "indent": true,
+          "cells": [
+            "n/a",
+            "n/a",
+            "—",
+            "3.11 / 9.9%",
+            "—",
+            "n/a (Jul 11.8%, Aug 11.1%)"
+          ]
+        },
+        {
+          "label": "Avg slot units",
+          "indent": true,
+          "cells": [
+            "n/a",
+            "n/a",
+            "—",
+            "3,261",
+            "—",
+            "3,280 (Aug-26)"
+          ]
+        },
+        {
+          "label": "Win per unit per day ($)",
+          "indent": true,
+          "cells": [
+            "~281e",
+            "n/a",
+            "—",
+            "310",
+            "~−9%e",
+            "n/a"
+          ],
+          "footnote": "Oct-26 estimate assumes ~3,280 units (Aug-26 count)."
+        },
+        {
+          "label": "State slot contribution (25% + eBonus excess)",
+          "indent": true,
+          "kind": "emphasis",
+          "cells": [
+            "7.2",
+            "7.6",
+            "−5.3%",
+            "7.84",
+            "−8.2%",
+            "31.6"
+          ]
+        },
+        {
+          "label": "Jackpots paid ($m / number)",
+          "indent": true,
+          "cells": [
+            "20.3 / 2,866",
+            ">19 / >2,600",
+            "n/m",
+            "n/a",
+            "n/m",
+            "n/a"
+          ]
+        },
+        {
+          "label": "Connecticut online — Mashantucket Pequot licence (DraftKings skin; DCP market data, not Foxwoods revenue)",
+          "kind": "group",
+          "cells": []
+        },
+        {
+          "label": "CT iGaming GGR, total market",
+          "indent": true,
+          "cells": [
+            "65.7",
+            "~56e",
+            "~+17%e",
+            "~55.7e",
+            "+18%",
+            "n/a"
+          ],
+          "footnote": "Prior-period values derived from reported growth rates; Sep-26 from 'almost $10m' MoM gain."
+        },
+        {
+          "label": "DraftKings/MPTN share of CT iGaming GGR",
+          "indent": true,
+          "cells": [
+            "50.4% (#1)",
+            "n/a (FanDuel led)",
+            "—",
+            "n/a",
+            "—",
+            "n/a"
+          ]
+        },
+        {
+          "label": "DraftKings/MPTN implied iGaming GGR",
+          "indent": true,
+          "cells": [
+            "~33.1e",
+            "n/a",
+            "—",
+            "n/a",
+            "—",
+            "n/a"
+          ]
+        },
+        {
+          "label": "DraftKings/MPTN online sports handle",
+          "indent": true,
+          "cells": [
+            "101.1",
+            "n/a",
+            "—",
+            "~97.0e",
+            "+4.3%",
+            "n/a"
+          ]
+        },
+        {
+          "label": "DraftKings/MPTN online sports GGR / hold",
+          "indent": true,
+          "cells": [
+            "9.63 / 9.52%",
+            "n/a",
+            "—",
+            "~9.14e / ~9.43%e",
+            "+5.3%",
+            "n/a"
+          ]
+        },
+        {
+          "label": "Connecticut slot duopoly",
+          "kind": "group",
+          "cells": []
+        },
+        {
+          "label": "Mohegan Sun slot win",
+          "indent": true,
+          "cells": [
+            "n/a",
+            "42.9",
+            "—",
+            "42.1",
+            "—",
+            "n/a (Jul–Sep 134.5)"
+          ]
+        },
+        {
+          "label": "Foxwoods share of CT slot win",
+          "indent": true,
+          "cells": [
+            "n/a",
+            "41.3%",
+            "—",
+            "42.7%",
+            "—",
+            "42.0% (Jul–Sep)"
+          ]
+        },
+        {
+          "label": "Not disclosed — tribal enterprise, no public filing",
+          "kind": "group",
+          "cells": []
+        },
+        {
+          "label": "Table games / poker / hotel / F&B / retail sportsbook revenue",
+          "indent": true,
+          "cells": [
+            "n/a",
+            "n/a",
+            "—",
+            "n/a",
+            "—",
+            "n/a"
+          ]
+        },
+        {
+          "label": "Adj. EBITDA / margin",
+          "indent": true,
+          "cells": [
+            "n/a",
+            "n/a",
+            "—",
+            "n/a",
+            "—",
+            "n/a"
+          ]
+        },
+        {
+          "label": "Net income / EPS",
+          "indent": true,
+          "cells": [
+            "n/a (no equity)",
+            "n/a",
+            "—",
+            "n/a",
+            "—",
+            "n/a"
+          ]
+        },
+        {
+          "label": "Operating / free cash flow",
+          "indent": true,
+          "cells": [
+            "n/a",
+            "n/a",
+            "—",
+            "n/a",
+            "—",
+            "n/a"
+          ]
+        },
+        {
+          "label": "Net debt / leverage",
+          "indent": true,
+          "cells": [
+            "n/a",
+            "n/a",
+            "—",
+            "n/a",
+            "—",
+            "n/a"
+          ],
+          "footnote": "Last public capital-structure data point: 2013 creditor-approved restructuring of ~$2.2bn of debt."
+        }
+      ]
+    },
+    "segments": [
+      {
+        "name": "Foxwoods land-based slots (Mashantucket Pequot Gaming Enterprise) — DCP-mandated disclosure",
+        "headline": "Slot win −8.9% YoY to $28.6m: part hold normalisation against a 8.98%-hold comp, part genuine volume softness, with a favourable calendar wasted; share ~41–42%, #2 to Mohegan Sun.",
+        "narrative": [
+          "Slot win, the only line Foxwoods is obliged to publish under its 1993 slot-contribution agreement with Connecticut, came in at $28.6m for October, 8.9% below the $31.4m reported for October 2025 (−8.8% against the DCP's unrounded $31,354,916) and 5.3% below September's $30.2m. That makes October the weakest year-on-year month of 2026: January was +6.8% ($28.6m vs $26.8m), February −1.9% ($27.2m), March −5.9% ($30.6m vs $32.5m), May +2.0% ($32.9m), and the summer ran well, with July at $32.9m and August at $34.1m, the best month of the year. The sequential slide from the August peak is now two months old (−11.4% into September, −5.3% into October), which is seasonally normal in direction but steeper than comfortable against a 2025 base that itself held up ($31.4m in October, $31.2m in November).",
+          "The quality of the comparison matters. October 2025 was an unusually high-hold month for the property — 8.98% on $349.3m of handle — against 8.17–8.71% in the other 2025 months we can observe and 8.25–8.46% in June–August 2026. The DCP had not posted October 2026 handle at the time of writing, so volume cannot be cleanly separated from luck, but the arithmetic is instructive: at a normalised 8.4% hold, $28.6m of win implies roughly $340m of handle, only ~2.5% below last year; at 8.6% it implies ~$333m (−4.8%); only at last year's 8.98% would handle be ~$318m (−8.8%). Our working split is that $1.3–2.0m of the $2.75m YoY shortfall is hold normalisation and $0.7–1.4m is genuine volume softness (estimate). The calendar does not help the bulls: October 2026 carried five Saturdays versus four in October 2025 (and one fewer Wednesday), so the day-adjusted underlying decline is modestly worse than the headline suggests.",
+          "Promotional intensity is the number to watch when the DCP detail lands. Free play ('eBonus') ran at 9.9% of win in October 2025 ($3.1m) but at 12.9%, 11.8% and 11.1% in June, July and August 2026 ($3.6m, $3.9m, $3.8m), and the small above-threshold eBonus contributions Foxwoods paid the state in those months ($130k, $68k, $11k) confirm it was leaning on free play through the summer. If October's free play stayed at 11%-plus while win fell 9%, a portion of the summer's volume was being bought, and the autumn fade is the hangover. Unit count has been stable at ~3,205–3,280 machines; on ~3,280 units, October's win equates to roughly $281 per unit per day (estimate) versus $310 in October 2025 and $335 in August 2026. Mohegan Sun ran ~$424 per unit per day in September on 3,379 units, so the productivity gap to the neighbour remains in the 35–40% range — a function of floor mix, hold strategy and Uncasville's stronger non-gaming draw rather than anything October-specific.",
+          "Foxwoods remains the #2 of Connecticut's two-property slot duopoly, and share has been stabilising rather than eroding. Its share of state slot win was 41.3% in September ($30.2m vs Mohegan Sun's $42.9m) and 42.0% across July–September, a modest recovery from 40.3% in April–June — the quarter in which Mohegan reported 59.7%, its highest share since Q4 2020 — and from 40.6% in Q1 2026 (Foxwoods $86.4m win on $1,005.5m handle, −0.75% YoY, 8.59% hold, free play 11.05% of win, 3,252 units, $295 win/unit/day). October 2025 share was 42.7%. Mohegan Sun's October 2026 print was not available at writing, so we cannot yet say whether Foxwoods lost share or the market fell together; the Massachusetts read-across (state GGR −6.8% YoY, slots −7.6%, MGM Springfield −3.5%, slots −4.1%) argues that at least part of October is regional demand rather than Foxwoods-specific execution.",
+          "On what management chose to say: the release leads with $20.3m of jackpots across 2,866 hand-pays (September: more than $19m across more than 2,600; August: more than $21m across 3,106) and the 'more than $4.89bn' contributed since 1993; it does not mention the year-on-year decline, which the trade press computed. The $7.2m contribution (25% of win) is $0.6m lower YoY and takes July–October state-FY27 contributions to ~$31.6m on ~$125.8m of win. Floor-side, the initiatives are the Innovation Zone at the Fox Tower (opened July 2026 with slots, electronic table games and poker variants from Interblock, ATI, IGT and Light & Wonder, with more content planned) and the renovated 35-table high-limit Club Newport; amenity-side, The Bedford by Martha Stewart (opened 14 March 2026), refreshed Fox Tower rooms around the 34th anniversary, the $300k Oktoberfest Bingo on 17 October and a November entertainment slate. None of it is quantified, and no guidance is given — the property has never guided and there is no earnings call."
+        ],
+        "table": {
+          "note": "US $m (DCP data; company release for Sep/Oct-26)",
+          "columns": [
+            "Oct-26",
+            "Sep-26",
+            "Aug-26",
+            "Jul-26",
+            "Jun-26",
+            "Oct-25",
+            "Oct YoY"
+          ],
+          "rows": [
+            {
+              "label": "Slot handle",
+              "cells": [
+                "n/a",
+                "n/a",
+                "406.7",
+                "399.0",
+                "332.1",
+                "349.3",
+                "n/a"
+              ]
+            },
+            {
+              "label": "Slot win / GGR",
+              "kind": "emphasis",
+              "cells": [
+                "28.6",
+                "30.2",
+                "34.1",
+                "32.9",
+                "28.1",
+                "31.35",
+                "−8.9%"
+              ]
+            },
+            {
+              "label": "Hold %",
+              "cells": [
+                "n/a",
+                "n/a",
+                "8.38%",
+                "8.25%",
+                "8.46%",
+                "8.98%",
+                "n/a"
+              ]
+            },
+            {
+              "label": "Free play (eBonus)",
+              "cells": [
+                "n/a",
+                "n/a",
+                "3.79",
+                "3.89",
+                "3.61",
+                "3.11",
+                "n/a"
+              ]
+            },
+            {
+              "label": "Free play % of win",
+              "cells": [
+                "n/a",
+                "n/a",
+                "11.1%",
+                "11.8%",
+                "12.9%",
+                "9.9%",
+                "n/a"
+              ]
+            },
+            {
+              "label": "Avg slot units",
+              "cells": [
+                "n/a",
+                "n/a",
+                "3,280",
+                "3,265",
+                "3,205",
+                "3,261",
+                "n/a"
+              ]
+            },
+            {
+              "label": "Win per unit per day ($)",
+              "cells": [
+                "~281e",
+                "n/a",
+                "335",
+                "325",
+                "292",
+                "310",
+                "~−9%e"
+              ],
+              "footnote": "Oct-26 estimate on ~3,280 units."
+            },
+            {
+              "label": "State contribution (25% of win + eBonus excess)",
+              "kind": "emphasis",
+              "cells": [
+                "7.2",
+                "7.6",
+                "8.53",
+                "8.30",
+                "7.15",
+                "7.84",
+                "−8.2%"
+              ]
+            },
+            {
+              "label": "Jackpots paid ($m / count)",
+              "cells": [
+                "20.3 / 2,866",
+                ">19 / >2,600",
+                ">21 / 3,106",
+                "n/a",
+                "n/a",
+                "n/a",
+                "n/m"
+              ]
+            },
+            {
+              "label": "Mohegan Sun slot win (comparator)",
+              "cells": [
+                "n/a",
+                "42.9",
+                "45.8",
+                "45.8",
+                "43.5",
+                "42.1",
+                "n/a"
+              ]
+            },
+            {
+              "label": "Mohegan Sun handle (comparator)",
+              "cells": [
+                "n/a",
+                "509.7",
+                "561.5",
+                "566.5",
+                "512.8",
+                "498.5",
+                "n/a"
+              ]
+            },
+            {
+              "label": "Foxwoods share of CT slot win",
+              "kind": "emphasis",
+              "cells": [
+                "n/a",
+                "41.3%",
+                "42.7%",
+                "41.8%",
+                "39.2%",
+                "42.7%",
+                "n/a"
+              ]
+            },
+            {
+              "label": "Q1-26 (Jan–Mar) memo: win / handle / hold / FP% / WPUD",
+              "cells": [
+                "86.4 / 1,005.5 / 8.59% / 11.05% / $295 (−0.75% YoY)",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              "footnote": "UNLV compilation of DCP data (April 2026 update)."
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "October slot win",
+            "takeaway": "Slot win fell 8.9% YoY to $28.6m, the weakest year-on-year month of 2026 and 5.3% below September's $30.2m.",
+            "points": [
+              "October 2025 was $31.4m (−8.8% against the DCP's unrounded $31,354,916); slot win is the only line Foxwoods must publish under its 1993 agreement.",
+              "2026 months: January +6.8% ($28.6m vs $26.8m), February −1.9% ($27.2m), March −5.9% ($30.6m vs $32.5m), May +2.0% ($32.9m).",
+              "Summer ran well: July $32.9m and August $34.1m, the best month of the year.",
+              "Slide from the August peak is two months old (−11.4% into September, −5.3% into October), seasonally normal in direction but steeper than comfortable.",
+              "The 2025 base itself held up ($31.4m in October, $31.2m in November)."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Hold versus volume",
+            "takeaway": "Of the $2.75m YoY shortfall, we estimate $1.3–2.0m is hold normalisation and $0.7–1.4m genuine volume softness.",
+            "points": [
+              "October 2025 hold was unusually high at 8.98% on $349.3m handle versus 8.17–8.71% in other 2025 months and 8.25–8.46% in June–August 2026.",
+              "October 2026 handle not yet posted by the DCP, so volume cannot be cleanly separated from luck.",
+              "At 8.4% hold, $28.6m implies ~$340m handle (~2.5% below last year); at 8.6% ~$333m (−4.8%); at 8.98% ~$318m (−8.8%).",
+              "Calendar hurts: October 2026 had five Saturdays versus four in October 2025 (one fewer Wednesday), so day-adjusted decline is modestly worse than headline."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Promotions and productivity",
+            "takeaway": "Free play is the number to watch: eBonus ran 11.1–12.9% of win in summer 2026 versus 9.9% in October 2025.",
+            "points": [
+              "Free play was $3.1m (9.9% of win) in October 2025 but $3.6m, $3.9m, $3.8m (12.9%, 11.8%, 11.1%) in June, July, August 2026.",
+              "Above-threshold eBonus contributions to the state ($130k, $68k, $11k) confirm reliance on free play through summer.",
+              "If October free play stayed at 11%-plus while win fell 9%, part of summer volume was bought and the autumn fade is the hangover.",
+              "Unit count stable at ~3,205–3,280; October win equates to roughly $281 per unit per day (estimate) versus $310 in October 2025 and $335 in August 2026.",
+              "Mohegan Sun ran ~$424 per unit per day in September on 3,379 units; the 35–40% productivity gap reflects floor mix, hold strategy and stronger non-gaming draw."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Market share",
+            "takeaway": "Foxwoods remains #2 in Connecticut's duopoly with share stabilising at 41.3% in September and 42.0% across July–September.",
+            "points": [
+              "September: $30.2m versus Mohegan Sun's $42.9m; July–September 42.0% recovered from 40.3% in April–June, when Mohegan reported 59.7%, its highest since Q4 2020.",
+              "Q1 2026 share 40.6%: $86.4m win on $1,005.5m handle, −0.75% YoY, 8.59% hold, free play 11.05% of win, 3,252 units, $295 win/unit/day.",
+              "October 2025 share was 42.7%; Mohegan Sun's October 2026 print was unavailable, so share loss versus market decline cannot yet be judged.",
+              "Massachusetts read-across (state GGR −6.8% YoY, slots −7.6%, MGM Springfield −3.5%, slots −4.1%) suggests part of October is regional demand."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Management disclosure",
+            "takeaway": "The release led with $20.3m of jackpots and omitted the YoY decline; the $7.2m state contribution is $0.6m lower YoY.",
+            "points": [
+              "Jackpots: $20.3m across 2,866 hand-pays (September: more than $19m across more than 2,600; August: more than $21m across 3,106); 'more than $4.89bn' contributed since 1993.",
+              "July–October state-FY27 contributions total ~$31.6m on ~$125.8m of win.",
+              "Floor initiatives: Innovation Zone at Fox Tower (opened July 2026, content from Interblock, ATI, IGT and Light & Wonder) and renovated 35-table high-limit Club Newport.",
+              "Amenities: The Bedford by Martha Stewart (opened 14 March 2026), refreshed Fox Tower rooms, $300k Oktoberfest Bingo on 17 October, November entertainment slate.",
+              "None of it is quantified; no guidance given, the property has never guided and there is no earnings call."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Connecticut online — Mashantucket Pequot licence (DraftKings skin): DCP market data",
+        "headline": "Record CT iGaming month ($65.7m GGR, +18% YoY) with the DraftKings/MPTN skin #1 at 50.4%; online sports GGR +5.3% on 9.52% hold — the growth leg of the tribe's economy, now taxed at 20%.",
+        "narrative": [
+          "The offset to a soft floor sat online. Connecticut iGaming set an all-time record in October 2026 at $65.7m of GGR, up 18% year-on-year, roughly 10% above the previous record set in March ($59.7m) and almost $10m above September; handle exceeded $2bn for the first time (+10% YoY), so GGR grew faster than stakes, implying firmer effective hold or richer mix. DraftKings, which operates the Mashantucket Pequot skin, took the #1 position for only the second time in twelve months with 50.4% of GGR against FanDuel/Mohegan at 49.6% — on our arithmetic roughly $33.1m versus $32.6m (derived from the reported split; the DCP operator-level figures were not retrievable at writing). The state's ban on online sweepstakes casinos (PA 25-112, effective 1 October 2026) plausibly channelled play into the two licensed apps and is a candidate explanation for the step-up; that is a hypothesis, not a disclosed driver.",
+          "Online sports was solid rather than spectacular. Connecticut's total sports handle was $270.1m (+5.05% YoY), the second-highest month in the market's history behind November 2025's $272.3m, with GGR of $23.4m (+7.32%) at an 8.66% blended hold. The DraftKings/MPTN skin took $101.1m of online wagers (+4.27%) — 38.7% of online handle — and $9.63m of GGR (+5.28%) at a 9.52% hold, roughly 9bps better than a year earlier (derived). It retained the revenue lead it took in September, but by only $127,888 over FanDuel/Mohegan ($99.9m handle, −0.48%; $9.50m GGR, +22.83%; 9.51% hold), while Fanatics on the CT Lottery licence grew handle 20.0% to $60.4m but saw GGR fall 24.7% to $3.14m on a 5.20% hold (8.30% a year ago). Online was 96.8% of handle; retail sportsbooks across all Connecticut venues (derived as total less online) took only ~$8.7m of handle and ~$1.1m of GGR, and Foxwoods' own retail book is not split out.",
+          "Two economic caveats frame these numbers. First, they are DCP market figures for the licence; the tribe's take is an undisclosed revenue share from DraftKings, so the ~$33m of iGaming GGR is not Foxwoods revenue and the tribe's net is a fraction of it. Second, the statutory iGaming tax stepped up from 18% to 20% of GGR around October 2026, five years after the October 2021 launch (sports remains at 13.75%). At 20%, the state's take on ~$33m of DK-skin GGR is ~$6.6m a month — almost level with the $7.2m slot contribution — which illustrates how quickly the tribe's fiscal relevance to Hartford is migrating online even as the floor stagnates. For listed read-across, a record CT month with DraftKings #1 is incrementally positive for DKNG's state-level iGaming narrative and neutral-to-positive for Flutter/FanDuel, with the tax step-up a modest headwind to both operators' CT contribution margin."
+        ],
+        "table": {
+          "note": "US $m (CT DCP market data via Poker Industry PRO / RG.org; prior-year values derived from reported growth rates)",
+          "columns": [
+            "Oct-26",
+            "Oct-25 (derived)",
+            "YoY",
+            "Comment"
+          ],
+          "rows": [
+            {
+              "label": "iGaming (online casino)",
+              "kind": "group",
+              "cells": []
+            },
+            {
+              "label": "CT iGaming GGR, total market",
+              "indent": true,
+              "kind": "emphasis",
+              "cells": [
+                "65.7",
+                "~55.7e",
+                "+18%",
+                "All-time record; prior record Mar-26 $59.7m; Sep-26 ~$56me"
+              ]
+            },
+            {
+              "label": "CT iGaming handle ($bn)",
+              "indent": true,
+              "cells": [
+                ">2.0",
+                "~1.8e",
+                "+10%",
+                "First month above $2bn"
+              ]
+            },
+            {
+              "label": "DraftKings/MPTN share of GGR",
+              "indent": true,
+              "kind": "emphasis",
+              "cells": [
+                "50.4% (#1)",
+                "n/a",
+                "n/a",
+                "Led for only 2nd time in 12 months; FanDuel 49.6%"
+              ]
+            },
+            {
+              "label": "DraftKings/MPTN implied GGR",
+              "indent": true,
+              "cells": [
+                "~33.1e",
+                "n/a",
+                "n/a",
+                "Derived from share × market"
+              ]
+            },
+            {
+              "label": "FanDuel/Mohegan implied GGR",
+              "indent": true,
+              "cells": [
+                "~32.6e",
+                "n/a",
+                "n/a",
+                "Derived"
+              ]
+            },
+            {
+              "label": "iGaming tax rate",
+              "indent": true,
+              "cells": [
+                "20%",
+                "18%",
+                "+200bps",
+                "Statutory 5-year step-up from ~Oct-26"
+              ]
+            },
+            {
+              "label": "Online sports wagering",
+              "kind": "group",
+              "cells": []
+            },
+            {
+              "label": "CT OSB handle, all licensees",
+              "indent": true,
+              "cells": [
+                "270.1",
+                "~257.1e",
+                "+5.05%",
+                "2nd-highest ever (Nov-25 $272.3m)"
+              ]
+            },
+            {
+              "label": "CT OSB GGR, all licensees / hold",
+              "indent": true,
+              "cells": [
+                "23.4 / 8.66%",
+                "~21.8e",
+                "+7.32%",
+                ""
+              ]
+            },
+            {
+              "label": "DraftKings/MPTN online handle",
+              "indent": true,
+              "kind": "emphasis",
+              "cells": [
+                "101.1",
+                "~97.0e",
+                "+4.27%",
+                "38.7% of online handle"
+              ]
+            },
+            {
+              "label": "DraftKings/MPTN online GGR / hold",
+              "indent": true,
+              "kind": "emphasis",
+              "cells": [
+                "9.63 / 9.52%",
+                "~9.14e / ~9.43%e",
+                "+5.28%",
+                "#1 by $127,888; 43.2% of online GGR"
+              ]
+            },
+            {
+              "label": "FanDuel/Mohegan online handle / GGR / hold",
+              "indent": true,
+              "cells": [
+                "99.9 / 9.50 / 9.51%",
+                "~100.3e / ~7.73e",
+                "−0.5% / +22.8%",
+                ""
+              ]
+            },
+            {
+              "label": "Fanatics/CT Lottery online handle / GGR / hold",
+              "indent": true,
+              "cells": [
+                "60.4 / 3.14 / 5.20%",
+                "50.3 / ~4.17e / 8.30%",
+                "+20.0% / −24.7%",
+                ""
+              ]
+            },
+            {
+              "label": "Retail OSB, all CT venues (derived) handle / GGR",
+              "indent": true,
+              "cells": [
+                "~8.7 / ~1.1",
+                "n/a",
+                "n/a",
+                "Foxwoods retail book not disclosed"
+              ]
+            },
+            {
+              "label": "OSB tax rate",
+              "indent": true,
+              "cells": [
+                "13.75%",
+                "13.75%",
+                "—",
+                ""
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "iGaming record",
+            "takeaway": "Connecticut iGaming hit a record $65.7m GGR in October 2026, +18% YoY, with the DraftKings/MPTN skin #1 at 50.4%.",
+            "points": [
+              "GGR roughly 10% above March's previous record ($59.7m) and almost $10m above September; handle exceeded $2bn for the first time (+10% YoY), implying firmer hold or richer mix.",
+              "DraftKings took #1 for only the second time in twelve months: 50.4% versus FanDuel/Mohegan 49.6%, roughly $33.1m versus $32.6m (derived).",
+              "Sweepstakes casino ban (PA 25-112, effective 1 October 2026) plausibly channelled play into licensed apps; a hypothesis, not a disclosed driver."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Online sports",
+            "takeaway": "DraftKings/MPTN online sports GGR rose 5.28% to $9.63m on a 9.52% hold, retaining a narrow $127,888 revenue lead.",
+            "points": [
+              "State sports handle $270.1m (+5.05% YoY), second-highest ever behind November 2025's $272.3m; GGR $23.4m (+7.32%) at 8.66% blended hold.",
+              "DK/MPTN skin handle $101.1m (+4.27%), 38.7% of online handle; hold roughly 9bps better than a year earlier (derived).",
+              "FanDuel/Mohegan: $99.9m handle (−0.48%), $9.50m GGR (+22.83%), 9.51% hold.",
+              "Fanatics (CT Lottery): handle +20.0% to $60.4m, GGR −24.7% to $3.14m on 5.20% hold (8.30% a year ago).",
+              "Online was 96.8% of handle; all retail sportsbooks took ~$8.7m handle and ~$1.1m GGR (derived); Foxwoods' retail book not split out."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Economic caveats",
+            "takeaway": "Market figures are not tribe revenue, and the iGaming tax stepped up from 18% to 20% around October 2026.",
+            "points": [
+              "The tribe's take is an undisclosed revenue share from DraftKings; ~$33m iGaming GGR is not Foxwoods revenue and the tribe's net is a fraction.",
+              "Tax rose five years after the October 2021 launch; sports remains at 13.75%.",
+              "At 20%, state take on ~$33m DK-skin GGR is ~$6.6m a month, almost level with the $7.2m slot contribution; fiscal relevance is migrating online.",
+              "Read-across: incrementally positive for DKNG's state-level iGaming narrative, neutral-to-positive for Flutter/FanDuel; tax step-up a modest headwind to both operators' CT contribution margin."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Non-slot property lines & development (not disclosed)",
+        "headline": "Table games, poker, hotel, F&B, retail sportsbook, EBITDA and leverage are all undisclosed; the 2026 pipeline (Innovation Zone, Club Newport, Bedford, Fox Tower rooms) is real but unquantified.",
+        "narrative": [
+          "Everything outside slot win is a black box. Under the tribal-state arrangement Foxwoods must report slot handle and win so the state can verify its 25% contribution; table games, poker, keno/bingo, the retail sportsbook, the hotel towers, F&B, retail and entertainment are not reported, and the Mashantucket Pequot Gaming Enterprise publishes no income statement, cash-flow or balance-sheet data. The last public reference point on capital structure is the 2013 creditor-approved restructuring of roughly $2.2bn of debt; current net debt and leverage are n/a, and there is no equity. Any read on margin or cash generation therefore has to be inferred from the slot line, which is a poor proxy because free play, labour and marketing are not visible.",
+          "What we can observe is the investment cadence. The Innovation Zone at the Fox Tower opened in July 2026 with new slot cabinets, electronic table games and poker variants sourced from Interblock, ATI, IGT and Light & Wonder, with further content flagged as planned — a supplier-friendly data point for L&W and IGT, if small. Club Newport has been renovated as a 35-table high-limit room (date n/a). On the amenity side, The Bedford by Martha Stewart — her first East Coast restaurant — opened on 14 March 2026, refreshed Fox Tower rooms were unveiled around the property's 34th anniversary in February, and the promotional calendar leaned on the $300k Oktoberfest Bingo (17 October) and a November entertainment slate. The July–August slot strength ($32.9m/$34.1m) coincided with the Innovation Zone opening, but the subsequent two-month fade suggests novelty rather than a step-change in floor productivity; we would want to see the DCP unit count and free-play lines before crediting the zone with anything durable.",
+          "Retail sports is immaterial statewide: all Connecticut retail sportsbooks combined generated only ~$8.7m of handle and ~$1.1m of GGR in October (derived), so Foxwoods' book is a footfall amenity, not a P&L line. The more relevant non-slot question is table-games hold and high-limit traffic through Club Newport, on which there is no data; Mohegan's Q4 FY26 results (quarter to 30 September) will be the only public proxy for Connecticut table-games demand."
+        ],
+        "table": {
+          "note": "Status of non-reported lines (US $m where available)",
+          "columns": [
+            "Status / value",
+            "Date",
+            "Disclosure"
+          ],
+          "rows": [
+            {
+              "label": "Innovation Zone, Fox Tower (slots, ETGs, poker variants)",
+              "cells": [
+                "Opened; Interblock, ATI, IGT, L&W content; more planned",
+                "Jul-26",
+                "No revenue/unit data"
+              ]
+            },
+            {
+              "label": "Club Newport high-limit room",
+              "cells": [
+                "Renovated; 35 high-limit tables",
+                "n/a",
+                "No table-games data"
+              ]
+            },
+            {
+              "label": "The Bedford by Martha Stewart",
+              "cells": [
+                "Opened",
+                "14 Mar 2026",
+                "No F&B data"
+              ]
+            },
+            {
+              "label": "Fox Tower room refresh",
+              "cells": [
+                "Unveiled around 34th anniversary",
+                "~Feb-26",
+                "No RevPAR/occupancy data"
+              ]
+            },
+            {
+              "label": "Oktoberfest Bingo",
+              "cells": [
+                "$300k prize pool",
+                "17 Oct 2026",
+                "Promo cost n/a"
+              ]
+            },
+            {
+              "label": "Table games / poker revenue",
+              "cells": [
+                "n/a",
+                "—",
+                "Not reported"
+              ]
+            },
+            {
+              "label": "Retail sportsbook (Foxwoods)",
+              "cells": [
+                "n/a (all CT retail ~$8.7m handle / ~$1.1m GGR, derived)",
+                "Oct-26",
+                "Not split by venue"
+              ]
+            },
+            {
+              "label": "Hotel / F&B / entertainment revenue",
+              "cells": [
+                "n/a",
+                "—",
+                "Not reported"
+              ]
+            },
+            {
+              "label": "Adj. EBITDA / cash flow / net debt",
+              "cells": [
+                "n/a (last public: ~$2.2bn restructuring, 2013)",
+                "—",
+                "Tribal enterprise; no public filing"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Undisclosed financials",
+            "takeaway": "Everything outside slot win is a black box: no income statement, cash flow, balance sheet or leverage data is published.",
+            "points": [
+              "Only slot handle and win are reported so the state can verify its 25% contribution; tables, poker, keno/bingo, retail sportsbook, hotel, F&B, retail and entertainment are not.",
+              "Last public capital-structure reference is the 2013 creditor-approved restructuring of roughly $2.2bn of debt; current net debt and leverage n/a; no equity.",
+              "Margin or cash generation must be inferred from the slot line, a poor proxy because free play, labour and marketing are not visible."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Investment cadence",
+            "takeaway": "The 2026 pipeline is real but unquantified, and the post-Innovation Zone slot fade suggests novelty rather than a step-change.",
+            "points": [
+              "Innovation Zone at Fox Tower opened July 2026 with slot cabinets, electronic table games and poker variants from Interblock, ATI, IGT and Light & Wonder; supplier-friendly for L&W and IGT, if small.",
+              "Club Newport renovated as a 35-table high-limit room (date n/a).",
+              "The Bedford by Martha Stewart, her first East Coast restaurant, opened 14 March 2026; Fox Tower rooms refreshed around the 34th anniversary in February.",
+              "Promotional calendar leaned on the $300k Oktoberfest Bingo (17 October) and a November entertainment slate.",
+              "July–August slot strength ($32.9m/$34.1m) coincided with the zone opening; we want DCP unit count and free-play lines before crediting anything durable."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Retail sports and tables",
+            "takeaway": "Retail sports is immaterial statewide; table-games hold and Club Newport high-limit traffic matter more but have no data.",
+            "points": [
+              "All Connecticut retail sportsbooks generated only ~$8.7m handle and ~$1.1m GGR in October (derived); Foxwoods' book is a footfall amenity, not a P&L line.",
+              "Mohegan's Q4 FY26 results (quarter to 30 September) will be the only public proxy for Connecticut table-games demand."
+            ],
+            "quote": null
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "text": "**Online skin took #1 in a record month.** CT iGaming GGR hit an all-time high of $65.7m (+18% YoY; handle >$2bn for the first time) and the DraftKings/Mashantucket Pequot skin led with 50.4% share — only the second time in 12 months — implying ~$33.1m of GGR (derived). This is the growth leg of the tribe's economy and the one that matters for DKNG read-across.",
+        "tag": "structural"
+      },
+      {
+        "text": "**Online sports held its lead.** DraftKings/MPTN online handle $101.1m (+4.3%), GGR $9.63m (+5.3%) at 9.52% hold, retaining the #1 revenue spot taken in September; statewide OSB handle $270.1m was the second-highest ever.",
+        "tag": "mixed"
+      },
+      {
+        "text": "**The YoY decline is flattered by a high-hold comp.** Oct-25 hold was 8.98% vs 8.25–8.46% in Jun–Aug-26; at a normalised 8.4–8.6% hold, $28.6m implies handle only −2.5% to −5% YoY (estimate). Luck, not just footfall, explains $1.3–2.0m of the $2.75m shortfall.",
+        "tag": "one-off"
+      },
+      {
+        "text": "**Share has stabilised at ~42%.** Foxwoods' share of CT slot win recovered to 42.0% in Jul–Sep from 40.3% in Apr–Jun (Mohegan's best quarter since 2020) and 40.6% in Q1-26; August's $34.1m was the best month of 2026.",
+        "tag": "early"
+      },
+      {
+        "text": "**Jackpot activity rose MoM.** $20.3m across 2,866 hand-pays vs >$19m / >2,600 in September — the release's chosen lead, and consistent with reasonable floor traffic even as win fell.",
+        "tag": "one-off"
+      },
+      {
+        "text": "**Product refresh is underway.** The Innovation Zone (Jul-26; Interblock, ATI, IGT, L&W), the 35-table high-limit Club Newport, The Bedford by Martha Stewart (Mar-26) and refreshed Fox Tower rooms give the property a more credible amenity story than it has had for several years — small positive for the suppliers named.",
+        "tag": "early"
+      }
+    ],
+    "lowlights": [
+      {
+        "text": "**Weakest YoY print of 2026.** Slot win −8.9% YoY ($28.6m vs $31.4m) and −5.3% MoM; the second consecutive decline from the August peak. Monthly YoY: Jan +6.8%, Feb −1.9%, Mar −5.9%, May +2.0%, Oct −8.9% — the trend has turned negative into the seasonally important Q4.",
+        "tag": "structural"
+      },
+      {
+        "text": "**A favourable calendar was wasted.** October 2026 had five Saturdays vs four in October 2025, so day-adjusted underlying performance is worse than the headline — the opposite of the usual 'calendar excuse'.",
+        "tag": "watch"
+      },
+      {
+        "text": "**Promotional intensity ran hot through summer.** Free play was 11.1–12.9% of win in Jun–Aug-26 vs 9.9% in Oct-25, with above-threshold eBonus contributions paid to the state; if October's free play stayed at 11%+ while win fell 9%, the summer was partly bought. Oct-26 line n/a until the DCP posts.",
+        "tag": "watch"
+      },
+      {
+        "text": "**Regional demand is softening.** Massachusetts October GGR −6.8% (slots −7.6%; MGM Springfield −3.5%), so Connecticut's #2 property is fading into a weaker Northeast backdrop with the Mohegan Sun comparator still unpublished.",
+        "tag": "structural"
+      },
+      {
+        "text": "**Opacity.** No table-games, hotel, EBITDA, cash-flow or leverage disclosure; no guidance; no call. The slot line is a poor proxy for cash generation because free play, labour and marketing are invisible. Last public capital-structure datum is the 2013 ~$2.2bn restructuring.",
+        "tag": "governance"
+      },
+      {
+        "text": "**Disclosure sloppiness.** The Aug/Sep releases cited 'more than $4.9bn' of cumulative contributions, the October release 'more than $4.89bn' — a cumulative figure cannot fall, so one rounding is loose. Minor, but it undercuts the one number the release chooses to lead with.",
+        "tag": "governance"
+      },
+      {
+        "text": "**iGaming tax step-up to 20%.** The statutory move from 18% to 20% of GGR from ~Oct-26 trims the contribution margin on the tribe's fastest-growing stream just as it hits records; the tribe's own share of DraftKings GGR remains undisclosed.",
+        "tag": "structural"
+      }
+    ],
+    "forecast": {
+      "intro": "Foxwoods issues no guidance, so the 'bridge' is our decomposition of the reported slot line. Old vs new: October 2025 slot win of $31.35m (8.98% hold on $349.3m handle) became $28.6m in October 2026, a $2.75m (−8.9%) shortfall driven entirely by the land-based slot floor — the only division disclosed. Because the DCP had not posted October 2026 handle at writing, we split the move into a hold-normalisation effect (the Oct-25 comp was ~50–60bps above the property's 2026 run-rate) and a residual volume effect; both are estimates and will be verifiable once the handle line is published. The online skin (DraftKings under the Mashantucket Pequot licence) moved the other way — a record $65.7m CT iGaming month with DK #1 — but is reported separately and accrues to the tribe only via an undisclosed revenue share.",
+      "bridge": [
+        {
+          "title": "Oct-25 slot win (base)",
+          "value": "$31.35m",
+          "change": "8.98% hold on $349.3m handle; 3,261 units"
+        },
+        {
+          "title": "Hold normalisation (est.)",
+          "value": "−$1.3m to −$2.0m",
+          "change": "if Oct-26 hold reverted to 8.4–8.6%"
+        },
+        {
+          "title": "Underlying volume (est.)",
+          "value": "−$0.7m to −$1.4m",
+          "change": "implied handle −2.5% to −5% YoY despite +1 Saturday"
+        },
+        {
+          "title": "Oct-26 slot win (reported)",
+          "value": "$28.6m",
+          "change": "−8.9% YoY; −5.3% MoM; $7.2m to state"
+        }
+      ],
+      "view": "**November is set up for another negative YoY print.** The Nov-25 base is firm at $31.2m (8.60% hold, $363.3m handle) and the calendar flips against Foxwoods — November 2026 has four Saturdays versus five in November 2025, with Thanksgiving on the 26th versus the 27th. We model **Nov-26 slot win of ~$29.0–30.5m (−2% to −7% YoY)** and **Dec-26 of ~$29–30m (vs $29.9m)** on a neutral weekend calendar, giving a **Q4-26 (Oct–Dec) of ~$87–89m, down ~4–6% YoY** (estimate). For the calendar year, with Jan–Mar at −0.75%, a positive summer and a negative autumn, we put **CY2026 slot win at ~$360–365m, flat to −1% vs CY2025**, and state slot contributions tracking **~$90m annualised** (FY27 YTD Jul–Oct $31.6m). **Margin direction** cannot be observed, but the combination of elevated free play (11–13% of win through summer), a new-content capex cycle (Innovation Zone) and falling win points to lower floor-level flow-through in 2H26 than 1H26; we would not assume the Oktoberfest/November entertainment spend is self-funding. **Leverage direction is n/a** — no disclosure — though the tribe's growing online revenue share is a genuine, if unquantified, offset to floor stagnation. **Swing factors:** (1) whether Oct-26 hold was ~8.4% (benign, volume-light) or ~8.9% (handle −9%, a demand problem); (2) Mohegan Sun's October print — if Uncasville also fell 5%+ the issue is regional, if it grew the issue is share; (3) the 20% iGaming tax and any DraftKings promo pull-back after a record month; (4) Massachusetts/Rhode Island/New York competitive intensity into the holiday period. Our bias is that the market, not Foxwoods, is the main story in October, but the burden of proof sits with the November handle and free-play lines.",
+      "watch": [
+        "DCP posting of the Oct-26 Foxwoods detail (handle, hold, free play, unit count) — the single data point that resolves luck vs volume; look for hold ≤8.5% and free play ≤11% of win as the benign outcome.",
+        "Mohegan Sun's Oct-26 slot win and Mohegan's Q4 FY26 results (quarter to 30 Sep; fiscal year-end 30 Sep) — the only public proxy for Connecticut table-games demand and for whether Foxwoods' 42% share held.",
+        "November slot print (release ~late December): calendar headwind of one fewer Saturday vs Nov-25's $31.2m base; we model −2% to −7%.",
+        "DCP operator-level iGaming data for October (DraftKings vs FanDuel GGR, promo credits) and November — does DK hold #1 after the sweepstakes ban and the 20% tax step-up, or was October a one-off?",
+        "Regional read-across: Massachusetts (Oct −6.8%), Rhode Island (Bally's Twin River/Tiverton) and the New York downstate casino build-out; any Connecticut legislative moves on tribal compacts or additional gaming.",
+        "Any capital-structure disclosure from the Mashantucket Pequot Gaming Enterprise (refinancing, rating-agency commentary) — current net debt/leverage is n/a.",
+        "Free-play intensity vs win: if eBonus stays >11% of win while win declines, floor-level flow-through is deteriorating regardless of the headline."
+      ]
+    },
+    "sharePriceReaction": "n/a — Foxwoods Resort Casino is owned and operated by the Mashantucket Pequot Tribal Nation; there is no listed equity and the Gaming Enterprise's debt is privately held, so no market reaction is observable. (Listed read-across is indirect only: DraftKings as the online partner; Mohegan's public bonds as the Connecticut comparator.)",
+    "confidence": "MEDIUM",
+    "confidenceNote": "MEDIUM. Headline Oct-26 slot win ($28.6m), state contribution ($7.2m) and jackpot stats are verified across the Foxwoods release text (as carried by Indian Gaming), Yogonet (user-supplied) and Wisevoter; the Oct-25 base ($31,354,916; handle $349.3m; hold 8.98%; free play $3.1m; 3,261 units) and the Jun–Aug-26 and Sep-26 Mohegan detail are from the CT DCP open-data dataset. NOT verified / n/a at writing: Oct-26 Foxwoods handle, hold, free play and unit count; Mohegan Sun's Oct-26 slot win; Foxwoods' Apr-26 slot win; DCP operator-level iGaming GGR for October (DraftKings/FanDuel split is derived from the reported 50.4%/49.6% share). All win-per-unit, hold-scenario and prior-year online figures marked 'e' are our derivations. EBITDA, net income, cash flow, net debt and leverage are n/a — tribal enterprise with no public filings; the ~$2.2bn 2013 restructuring reference is historical. Online figures are DCP market data for the Mashantucket Pequot licence operated by DraftKings, not Foxwoods revenue. Reporting currency is USD; no FX conversion required. Fiscal-year framing: DCP reports on the Connecticut state fiscal year (Jul–Jun; October 2026 is in FY2026/27); the Gaming Enterprise's own fiscal year-end is understood to be 30 September but was not verified from a filing in this note. Web-fetch access to the DCP dataset and the full Yogonet page was unavailable at writing; figures were taken from indexed dataset rows and article text.",
+    "sources": [
+      {
+        "label": "Foxwoods Resort Casino / Mashantucket Pequot Tribal Nation — October 2026 slot revenue release (text as carried by Indian Gaming, 25 Nov 2026) — PRIMARY",
+        "kind": "primary",
+        "url": "https://www.indiangaming.com/foxwoods-reports-28-6m-in-october-slot-revenue/"
+      },
+      {
+        "label": "Yogonet — 'Foxwoods October slot revenue falls 8.9% to $28.6 million' (30 Nov 2026) — user-supplied; secondary",
+        "kind": "secondary",
+        "url": "https://www.yogonet.com/international/news/2026/11/30/127528-foxwoods-october-slot-revenue-falls-89-to-286-million"
+      },
+      {
+        "label": "Connecticut DCP / CT Open Data — Monthly Slot Revenue from Casinos for Current Year (Foxwoods & Mohegan Sun handle, win, hold, free play, units, contributions) — PRIMARY",
+        "kind": "primary",
+        "url": "https://data.ct.gov/Tax-and-Revenue/Monthly-Slot-Revenue-from-Casinos-for-Current-Year/xrid-g2yu"
+      },
+      {
+        "label": "CT Open Data — Total Slot Machine Contributions to State by Each Casino Over Time (Oct/Nov/Dec-25 detail) — PRIMARY",
+        "kind": "primary",
+        "url": "https://data.ct.gov/Government/Total-Slot-Machine-Contributions-to-State-by-Each-/sz5u-xk5e"
+      },
+      {
+        "label": "Connecticut DCP — Gaming Data and Documents hub (dataset index; 25% slot contribution; online gaming datasets) — PRIMARY",
+        "kind": "primary",
+        "url": "https://portal.ct.gov/dcp/gaming/data-and-documents"
+      },
+      {
+        "label": "UNLV Center for Gaming Research — Connecticut Tribal Casinos: Slot Data (compilation of DCP data; Q1-26 YTD, Mar-26, 2025 monthly) — secondary compilation of primary data",
+        "kind": "secondary",
+        "url": "https://gaming.library.unlv.edu/reports/ct_monthly.pdf"
+      },
+      {
+        "label": "Indian Gaming — Foxwoods September 2026 slot revenue release ($30.2m; $7.6m; >$19m jackpots) — PRIMARY release text",
+        "kind": "primary",
+        "url": "https://www.indiangaming.com/foxwoods-reports-30-2-million-in-september-slot-revenue/"
+      },
+      {
+        "label": "Yogonet — Foxwoods August 2026 slot revenue ($34.1m; $8.53m; $21m+ jackpots, 3,106)",
+        "kind": "secondary",
+        "url": "https://www.yogonet.com/international/news/2026/10/01/126605-foxwoods-reports-341m-in-august-slot-revenue"
+      },
+      {
+        "label": "CTNewsJunkie — Foxwoods August 2026 ($34.1m; Oktoberfest Bingo $300k) ",
+        "kind": "secondary",
+        "url": "https://ctnewsjunkie.com/2026/09/30/foxwoods-slot-revenue-34-1-million-in-august/"
+      },
+      {
+        "label": "CTNewsJunkie — Foxwoods July 2026 ($32.9m; Jan $28.6m; Feb $27.2m)",
+        "kind": "secondary",
+        "url": "https://ctnewsjunkie.com/2026/08/21/foxwoods-reports-32-9m-in-slot-revenue-for-july/"
+      },
+      {
+        "label": "CTNewsJunkie — Foxwoods October 2025 ($31.4m; $7.8m) — prior-year release text",
+        "kind": "primary",
+        "url": "https://ctnewsjunkie.com/2025/11/20/foxwoods-reports-31-4-million-in-slot-revenue-for-october/"
+      },
+      {
+        "label": "Casino City — Foxwoods news index (Mar-26 $30.6m; May-26 $32.9m; 34th anniversary; Bedford opening 14 Mar)",
+        "kind": "secondary",
+        "url": "https://www.casinocity.com/connecticut/mashantucket/foxwoods-resort-casino/news/"
+      },
+      {
+        "label": "Poker Industry PRO — Market Monitor: Connecticut October 2026 (iGaming record $65.7m; DK 50.4%) — DCP-derived",
+        "kind": "secondary",
+        "url": "https://pokerindustrypro.com/news/article/226507-market-monitor-connecticut-october-2026"
+      },
+      {
+        "label": "RG.org — Connecticut Sports Betting October 2026: $270.1M handle (operator-level OSB data) — DCP-derived",
+        "kind": "secondary",
+        "url": "https://rg.org/news/gambling-industry/connecticut-october-2026-sports-betting-revenue-report"
+      },
+      {
+        "label": "Mohegan — Third Quarter Fiscal 2026 Operating Results (net revenue $450.6m; 59.7% CT slot share) — PRIMARY comparator",
+        "kind": "primary",
+        "url": "https://mohegangaming.com/wp-content/uploads/3Q26-Earnings-Press-Release.pdf"
+      },
+      {
+        "label": "SiGMA — Massachusetts casino revenue falls 6.8% in October 2026 (MGC data)",
+        "kind": "secondary",
+        "url": "https://sigma.world/news/massachusetts-casino-revenue-falls-october-2026"
+      },
+      {
+        "label": "Action Network — Connecticut casinos July 2026 ($32.9m / $45.76m)",
+        "kind": "secondary",
+        "url": "https://www.actionnetwork.com/news/connecticut-casinos-july-2026-revenue"
+      },
+      {
+        "label": "Wisevoter — Foxwoods Slot Revenue Falls 8.9% in October (Innovation Zone, Jul-26)",
+        "kind": "secondary",
+        "url": "https://wisevoter.com/world/us/ct/2026/11/30/foxwoods-slot-revenue-falls-october"
+      },
+      {
+        "label": "Beat The Fish — Connecticut online gambling overview (18%→20% iGaming tax step-up; sweepstakes ban) — secondary, used for regulatory colour only",
+        "kind": "secondary",
+        "url": "https://beatthefish.com/states/connecticut/"
+      },
+      {
+        "label": "Hartford Business Journal — Foxwoods/Mohegan September slot losses; Foxwoods $2.2bn debt restructuring (historical)",
+        "kind": "secondary",
+        "url": "https://hartfordbusiness.com/article/cts-foxwoods-mohegan-post-sept-slot-losses/"
+      }
+    ]
+  }
+}

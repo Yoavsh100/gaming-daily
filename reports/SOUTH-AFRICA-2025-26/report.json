@@ -1,0 +1,1772 @@
+{
+  "company": {
+    "name": "South Africa",
+    "ticker": "",
+    "exchange": ""
+  },
+  "period": "2025/26",
+  "model": "claude-fable-5-1",
+  "usage": {
+    "input": 2329464,
+    "output": 50175,
+    "searches": 15,
+    "fetches": 10,
+    "uncached": 94,
+    "cacheRead": 2216500,
+    "cacheWrite": 112870,
+    "turns": 1
+  },
+  "prepared": "1 Dec 2026",
+  "report": {
+    "releaseDate": "3 Nov 2026 (NGB audited National Gambling Statistics, FY ending 31 Mar 2026; NGB Annual Report 2025/26 published 1 Oct 2026)",
+    "currency": "ZAR (South African rand) — tables in R billions unless stated; ~USD alongside at USD/ZAR 16.6",
+    "verdict": "South Africa is now a R84.46bn (~$5.09bn) GGR market growing 13.4% a year, and it is structurally an online sportsbook market: online betting alone is R55.77bn (~$3.36bn), 66% of all regulated GGR, growing 25% while casinos (-0.9%), bingo (-10.7%) and retail betting (-15%) shrink or stall. The commercial engine is a provincial licensing arbitrage (Western Cape and Mpumalanga bookmaker licences used to sell \"fixed-odds\" casino-style games nationally) that the October 2025 SCA ruling has begun to close in Gauteng, and the economics are about to be reset by Treasury's proposed 20% national tax on online GGR (final design in the February 2027 Budget), which would take the all-in burden from ~19% to ~39% of GGR. Enter only with a tax-shocked P&L and a provincial-licensing strategy that survives a casino-content clampdown.",
+    "kpis": [
+      {
+        "label": "Total GGR FY2025/26",
+        "value": "R84.46bn (~$5.09bn)",
+        "delta": "+13.4% YoY (R74.50bn)",
+        "dir": "up"
+      },
+      {
+        "label": "Online betting GGR",
+        "value": "R55.77bn (~$3.36bn)",
+        "delta": "+25.4% YoY; 66% of total GGR",
+        "dir": "up"
+      },
+      {
+        "label": "Total turnover (stakes)",
+        "value": "R1.76tn (~$106bn)",
+        "delta": "+17.3% YoY; betting R1.40tn (+24.5%)",
+        "dir": "up"
+      },
+      {
+        "label": "Provincial gambling taxes & levies",
+        "value": "R6.45bn (~$389m)",
+        "delta": "+10.9% YoY; 7.6% of GGR",
+        "dir": "up"
+      },
+      {
+        "label": "Casino GGR",
+        "value": "R16.50bn (~$0.99bn)",
+        "delta": "-0.9% YoY; 19.5% of GGR",
+        "dir": "down"
+      },
+      {
+        "label": "Proposed national online tax",
+        "value": "20% of online GGR (~R11.2bn / ~$0.67bn on FY26 base)",
+        "delta": "Final design Feb 2027 Budget",
+        "dir": "up"
+      }
+    ],
+    "summary": [
+      "**Market size and growth.** NGB audited statistics for FY2025/26 (1 Apr 2025–31 Mar 2026) put gross gambling revenue (GGR = stakes less winnings, before tax) at R84,464,936,790 — R84.46bn (~$5.09bn), +13.4% on R74.50bn (~$4.49bn) in FY2024/25. Total turnover (stakes, including recycled winnings) reached ~R1.76tn (~$106bn) vs R1.50tn (~$90bn) the prior year. Five-year GGR CAGR from R23.3bn (~$1.40bn) in FY2020/21 is ~29%.",
+      "**Betting is the market.** Betting (bookmakers + totalisators, sport + horse racing) generated R62.16bn (~$3.74bn) of GGR, 73.6% of the total and +19.6% on FY2024/25's R51.97bn (~$3.13bn). Betting turnover was R1,401.57bn (~$84.4bn), +24.5%, ~80% of all stakes, implying a blended betting hold of just 4.4% — a low-margin, high-volume product mix (fixed-odds casino-style content and heavy recycling).",
+      "**Online penetration is 66% and rising.** Online betting GGR was R55.77bn (~$3.36bn), +25.4% from R44.46bn (~$2.68bn), equal to 66.0% of all regulated GGR (59.7% a year earlier) and 89.7% of betting GGR. Retail betting fell 15.0% to R6.39bn (~$0.38bn). Caveat: the NGB's online/retail split comes only from six provinces (WC, MP, LP, NW, EC, NC); Gauteng and KZN report no online GGR, so true online share is higher. Mobile is ~91% of digital wagering (Daily Maverick).",
+      "**Land-based is flat to declining.** Casino GGR slipped 0.9% to R16.50bn (~$0.99bn) (19.5% share; casino turnover ~R280bn (~$16.9bn), down YoY and only +12% nominal since FY2013/14); LPMs +2.6% to R4.26bn (~$257m) (5.0%); bingo -10.7% to R1.54bn (~$93m) (1.8%). Sun International's physical casino revenue grew only 1.5% to R3.4bn (~$205m) in H1-2026 while its SunBet digital arm grew 35.5% to R1.2bn (~$72m).",
+      "**Tax take.** Provincial licensing authorities collected R6.45bn (~$389m) in gambling taxes and levies, +10.9% on R5.81bn (~$350m): betting R4.11bn (~$248m, 63.8%), casinos R1.66bn (~$100m), LPMs R542.77m (~$32.7m), bingo R131.72m (~$7.9m). Effective provincial rate is 7.6% of GGR overall but only 6.6% on betting vs 10.1% on casinos and 12.7% on LPMs — the fiscal asymmetry that Treasury is targeting.",
+      "**Tax base is GGR, set provincially.** All nine provinces tax GGR (not turnover) under their own Acts and regulations; bookmaker rates cluster at 6–9% of GGR (Gauteng 6.5% + 1% levy; Limpopo 6.5%; Treasury cites a 6–9% range) while casinos pay ~10–15% (Western Cape progressive 8–19%). VAT at 15% is also levied on GGR (effective ~12–13% of GGR) and corporate income tax is 27%, giving licensed online bookmakers an all-in burden of ~18–19% of GGR today.",
+      "**The proposed national online gambling tax is the single biggest swing factor.** Treasury's discussion paper 'The Case for a National Online Gambling Tax' (25 Nov 2025) proposes a 20% national tax on GGR from online betting including interactive gambling, on top of provincial taxes, taking the combined gambling-tax rate to 26–29% of GGR (38–40% including VAT per industry counsel). Treasury estimates >R10bn (~$0.6bn) a year; applied to FY2025/26 online betting GGR it would be ~R11.2bn (~$0.67bn). Consultation closed Feb 2026; the 21 Oct 2026 MTBPS confirmed the final design will be announced in the February 2027 Budget, with Treasury officials on record that reduced online gambling would be an acceptable outcome even at lower revenue.",
+      "**Legal framework and the interactive-gambling ban.** The National Gambling Act 7 of 2004 sets national norms; licensing is a concurrent national/provincial competence exercised by nine Provincial Licensing Authorities (PLAs) with NGB oversight; lotteries and sports pools are an exclusive national competence. Section 11 of the NGA prohibits interactive (online casino) gambling; online sports betting via a provincial bookmaker licence is lawful. The 2008 Amendment Act that would have legalised interactive gambling was never commenced.",
+      "**The 'fixed-odds casino' loophole is narrowing.** In Portapa t/a Supabets v Casino Association of SA [2025] ZASCA 158 (21 Oct 2025) the SCA held Gauteng-licensed bookmakers may not offer fixed-odds bets on casino games (roulette) because the Gauteng Gambling Act 4 of 1995 confines bookmakers to sporting events. The NGB (29 Oct 2025) called on all bookmakers nationally to stop; law firms note the judgment is confined to Gauteng and that the Western Cape and Mpumalanga Acts permit bets on 'any contingency'.",
+      "**Provincial arbitrage drives where revenue is booked.** In FY2024/25 the Western Cape (R23.1bn, ~$1.39bn, 31.0%) and Mpumalanga (R22.3bn, ~$1.34bn, 29.9%) out-earned Gauteng (R13.5bn, ~$0.81bn, 18.1%) and KZN (R6.3bn, ~$0.38bn, 8.5%) because national online operators licence there; betting is 84–96% of GGR in WC/MP/LP. Gauteng's Finance MEC said in March 2026 the province is amending its Gambling Bill to regulate online betting itself; Gauteng's FY2025/26 GGR/turnover are flagged provisional and unaudited in the NGB release.",
+      "**Operator landscape.** Registered bookmakers rose ~40% from 288 (2020) to 402 (2025); 349 were operational with 594 outlets at 31 Mar 2024. The online market is dominated by Hollywoodbets and Betway (Super Group), with Supabets, World Sports Betting, Bet.co.za, SunBet (Sun International) and Tsogo Sun's digital brands behind; 38 casinos operate under a statutory cap of 40, led by Sun International (interests in 11), Tsogo Sun and Peermont. Totalisators: 4Racing (seven provinces), Gold Circle and Ithotho (KZN).",
+      "**Licensing mechanics.** No national online licence exists; an operator needs a bookmaker licence from one PLA (Western Cape and Mpumalanga are the most used), a South African company, provincial probity, FIC Act AML registration and monthly provincial GGR/tax returns. Published fee schedules are modest and dated (e.g. Limpopo bookmaker R87,980 (~$5.3k) plus R8,798 (~$530) per site, 2014 schedule); current Gauteng and Western Cape fee levels were not verified in this cycle [n/a].",
+      "**Payments.** South Africa is a bank-rail, not mobile-money, market: card, instant-EFT (Ozow/PayFast-type), bank-app payments (Capitec Pay, PayShap) and retail vouchers (1Voucher, OTT, Blu Voucher) dominate deposits [analyst knowledge; no official volume data]. Bookmakers are accountable institutions under the FIC Act, so KYC/FICA and FIC reporting apply at onboarding and withdrawal.",
+      "**Responsible gambling and advertising are tightening.** Gambling ad spend was ~R2.6bn (~$157m) in the 12 months to Mar 2025 (Hollywoodbets >R775m, ~$47m); the NGB signed a formal partnership with the Advertising Regulatory Board on 23 Sep 2026 after a July 2026 preschool promotion scandal; operators contributed R57.4m (~$3.5m) to the National Responsible Gambling Foundation; the helpline logged 1,263,470 calls (+25%) but only 5,443 treatment-related and 3,541 people treated. NGB-reported prevalence is 65.7% of adults (FY2023/24).",
+      "**Enforcement is weak on illegal online but political will is building.** NGB forfeitures of unlawful winnings totalled only ~R775,000 (~$47k) in FY2025/26 and ~R2.3m (~$139k) in the first 10 days of FY2026/27; Parliament heard in March 2026 that just 36 of 32,938 police illegal-gambling cases over five years involved online. Gaming Compliance International estimates US$17.8bn of Africa's US$23bn online GGR is unregulated, so the offshore channel is the real competitor if tax rises.",
+      "**Governance reset.** Cabinet appointed a full NGB Board in Sept 2026 (welcomed by dtic Minister Parks Tau, 12 Oct 2026), ending a long period under administration; CEO Lungile Dukwana is pushing for national/provincial harmonisation and better data-sharing — expect a more assertive NGB on casino-style content and advertising.",
+      "**Read-through for an operator.** This is the largest regulated online market in Africa (H2 Gambling Capital: ~US$3.3bn interactive gross win in 2025, consistent with NGB's R55.77bn), growing 25% with a 4.4% betting hold and only ~19% all-in tax today — but model the February 2027 outcome (20% national tax ⇒ ~39% effective), a Gauteng-style clampdown on fixed-odds casino content spreading to other provinces, and advertising restrictions. The thesis survives only for a scale, product-efficient sportsbook with a pure-sport fallback and sub-10% effective marketing cost."
+    ],
+    "groupTable": {
+      "note": "South Africa — R bn (NGB audited statistics)",
+      "columns": [
+        "FY2025/26",
+        "FY2024/25",
+        "YoY",
+        "~USD FY25/26",
+        "Note"
+      ],
+      "rows": [
+        {
+          "label": "Gross gambling revenue (GGR, pre-tax)",
+          "kind": "group"
+        },
+        {
+          "label": "Total GGR",
+          "kind": "emphasis",
+          "cells": [
+            "84.46",
+            "74.50",
+            "+13.4%",
+            "~$5.09bn",
+            "Audited; Gauteng figures provisional/unaudited"
+          ]
+        },
+        {
+          "label": "Betting (bookmakers + totalisators)",
+          "indent": true,
+          "cells": [
+            "62.16",
+            "51.97",
+            "+19.6%",
+            "~$3.74bn",
+            "73.6% of GGR"
+          ]
+        },
+        {
+          "label": "of which online betting",
+          "indent": true,
+          "cells": [
+            "55.77",
+            "44.46",
+            "+25.4%",
+            "~$3.36bn",
+            "66.0% of total GGR; 6 reporting provinces"
+          ]
+        },
+        {
+          "label": "of which retail betting",
+          "indent": true,
+          "cells": [
+            "6.39",
+            "7.52",
+            "-15.0%",
+            "~$0.38bn",
+            "All 9 provinces"
+          ]
+        },
+        {
+          "label": "Casino",
+          "indent": true,
+          "cells": [
+            "16.50",
+            "16.65",
+            "-0.9%",
+            "~$0.99bn",
+            "19.5% of GGR"
+          ]
+        },
+        {
+          "label": "Limited payout machines (LPM)",
+          "indent": true,
+          "cells": [
+            "4.26",
+            "4.15",
+            "+2.6%",
+            "~$0.26bn",
+            "5.0% of GGR"
+          ]
+        },
+        {
+          "label": "Bingo",
+          "indent": true,
+          "cells": [
+            "1.54",
+            "1.72",
+            "-10.7%",
+            "~$0.09bn",
+            "1.8% of GGR"
+          ]
+        },
+        {
+          "label": "Turnover (stakes incl. recycled winnings)",
+          "kind": "group"
+        },
+        {
+          "label": "Total turnover",
+          "cells": [
+            "~1,760",
+            "1,500.7",
+            "+17.3%",
+            "~$106bn",
+            "NGB"
+          ]
+        },
+        {
+          "label": "Betting turnover",
+          "indent": true,
+          "cells": [
+            "1,401.6",
+            "~1,125.8",
+            "+24.5%",
+            "~$84.4bn",
+            "79.6% of stakes; hold 4.4%"
+          ]
+        },
+        {
+          "label": "Casino turnover",
+          "indent": true,
+          "cells": [
+            "~280",
+            "n/a (higher)",
+            "down",
+            "~$16.9bn",
+            "Hold ~5.9%; R251bn in FY2013/14"
+          ]
+        },
+        {
+          "label": "Provincial gambling taxes & levies (base = GGR)",
+          "kind": "group"
+        },
+        {
+          "label": "Total taxes & levies",
+          "kind": "emphasis",
+          "cells": [
+            "6.45",
+            "5.81",
+            "+10.9%",
+            "~$389m",
+            "7.6% of GGR"
+          ]
+        },
+        {
+          "label": "Betting",
+          "indent": true,
+          "cells": [
+            "4.11",
+            "~3.45 (derived)",
+            "~+19%",
+            "~$248m",
+            "63.8% of take; 6.6% effective"
+          ]
+        },
+        {
+          "label": "Casino",
+          "indent": true,
+          "cells": [
+            "1.66",
+            "~1.70",
+            "~-2%",
+            "~$100m",
+            "10.1% effective"
+          ]
+        },
+        {
+          "label": "LPM",
+          "indent": true,
+          "cells": [
+            "0.543",
+            "~0.525",
+            "~+3%",
+            "~$33m",
+            "12.7% effective"
+          ]
+        },
+        {
+          "label": "Bingo",
+          "indent": true,
+          "cells": [
+            "0.132",
+            "n/a",
+            "n/a",
+            "~$8m",
+            "8.6% effective"
+          ]
+        },
+        {
+          "label": "Tax rates (statutory)",
+          "kind": "group"
+        },
+        {
+          "label": "Provincial bookmaker tax",
+          "cells": [
+            "6–9% of GGR",
+            "—",
+            "—",
+            "—",
+            "GP 6.5%+1% levy; LP 6.5%; WC 6.5% [sources differ]"
+          ]
+        },
+        {
+          "label": "Provincial casino tax",
+          "cells": [
+            "~10–15% of GGR",
+            "—",
+            "—",
+            "—",
+            "WC progressive 8–19%"
+          ]
+        },
+        {
+          "label": "VAT on GGR / CIT",
+          "cells": [
+            "15% (≈13% of GGR) / 27%",
+            "—",
+            "—",
+            "—",
+            "National"
+          ]
+        },
+        {
+          "label": "Proposed national online gambling tax",
+          "cells": [
+            "20% of online GGR",
+            "—",
+            "new",
+            "~R11.2bn (~$0.67bn) on FY26 base",
+            "Feb 2027 Budget; Treasury est. >R10bn"
+          ]
+        },
+        {
+          "label": "Structure & licensing",
+          "kind": "group"
+        },
+        {
+          "label": "Online share of total GGR",
+          "cells": [
+            "66.0%",
+            "59.7%",
+            "+6.3pts",
+            "—",
+            "NGB estimate, data limitations"
+          ]
+        },
+        {
+          "label": "Registered bookmakers",
+          "cells": [
+            "402 (2025)",
+            "288 (2020)",
+            "+40% / 5 yrs",
+            "—",
+            "349 operational, 594 outlets at Mar-2024"
+          ]
+        },
+        {
+          "label": "Operating casinos",
+          "cells": [
+            "38",
+            "—",
+            "—",
+            "—",
+            "Statutory cap 40 (NGA s.46)"
+          ]
+        },
+        {
+          "label": "Bingo outlets (operational)",
+          "cells": [
+            "73",
+            "—",
+            "—",
+            "—",
+            "Treasury paper, FY2024/25"
+          ]
+        },
+        {
+          "label": "Direct employment (casino + bookmaking)",
+          "cells": [
+            "25,558",
+            "33,169 (all modes)",
+            "n/c",
+            "—",
+            "13,328 casino / 12,230 bookmaking"
+          ]
+        },
+        {
+          "label": "Bookmaker licence fee (example)",
+          "cells": [
+            "Limpopo R87,980 + R8,798/site",
+            "—",
+            "—",
+            "~$5.3k + ~$530",
+            "2014 schedule; GP/WC current fees n/a"
+          ]
+        }
+      ]
+    },
+    "segments": [
+      {
+        "name": "Sports betting (online & retail)",
+        "headline": "R62.16bn (~$3.74bn) GGR, +19.6%; online R55.77bn (~$3.36bn), +25.4% on a 4.4% hold — the whole market's growth sits here, and so does the tax and legal risk.",
+        "narrative": [
+          "The NGB's audited FY2025/26 statistics put betting GGR at R62.16bn (~$3.74bn), 73.6% of national GGR, up from R51.97bn (~$3.13bn) in FY2024/25 and from just R10.6bn (~$0.64bn) in FY2020/21 — a near five-fold increase in five years. Turnover through bookmakers and totalisators rose 24.5% to R1,401.57bn (~$84.4bn), of which bookmaker sports betting was R1,385.57bn (~$83.5bn), bookmaker horse racing R13.54bn (~$816m), totalisator horse racing R1.67bn (~$101m) and totalisator sports R789.09m (~$47.5m). Racing is now under 1.2% of betting stakes; the totes (4Racing, Gold Circle, Ithotho) are a rounding error in revenue terms.",
+          "The blended hold of 4.4% (GGR/turnover) is far below a conventional sportsbook margin of 8–12% and is itself evidence that a large share of 'betting' turnover is fixed-odds wagering on casino-style and lottery-style contingencies (live roulette, crash games, 'lucky numbers') with high recycling. Treasury's discussion paper notes turnover is dominated by online bookmakers, and roughly 95% of stakes are returned to players. For an entrant this means volume-driven economics where payment costs, bonus leakage and FIC Act compliance per transaction matter more than theoretical margin.",
+          "The online/retail split is partial: the NGB obtains disaggregated online data only from the Western Cape, Mpumalanga, Limpopo, North West, Eastern Cape and Northern Cape, which together booked R55.77bn (~$3.36bn) online (+25.4%) against R6.39bn (~$0.38bn) retail nationally (-15.0%). Gauteng and KZN — the two most populous provinces — report no online GGR line, so the 66% national online share is a floor. Retail betting shops are shrinking in absolute terms: an entrant has no reason to build a shop estate.",
+          "Revenue follows the licence, not the bettor. In FY2024/25 the Western Cape generated 37% of betting GGR and, with Mpumalanga, a combined ~61% of all GGR, because the national online brands (Hollywoodbets, Betway, Supabets, World Sports Betting, Bet.co.za, SunBet) hold their primary bookmaker licences there and these provinces' Acts permit fixed-odds bets on 'any contingency'. Betting is 84.4% of GGR in the Western Cape, 95.9% in Mpumalanga, 83.5% in Limpopo and 59.8% in the Northern Cape.",
+          "Betting pays the least tax per rand of revenue: R4.11bn (~$248m) of taxes and levies on R62.16bn (~$3.74bn), a 6.6% effective rate, versus 10.1% for casinos and 12.7% for LPMs. Statutory bookmaker rates are 6.5% of GGR plus a 1% levy in Gauteng, 6.5% in Limpopo and a Treasury-cited range of 6–9% nationally; sources disagree on the Western Cape mechanics (6.5% of GGR per operator guides; a 3% tax plus 3% levy on winning bets per a licensing consultancy) — treat the Western Cape rate as [unverified] pending the WCGRB schedule. The Western Cape alone collected R1.192bn (~$71.8m) in Jan–Jul 2026, 58% of it (R692.44m, ~$41.7m) from sports betting.",
+          "Competitive structure is a duopoly with a long tail: GroundUp/The Outlier and the NGB describe the market as dominated by Hollywoodbets and Betway (Super Group); the number of registered bookmakers nonetheless rose ~40% from 288 in 2020 to 402 in 2025, and 349 were operational with 594 outlets at 31 March 2024. Bookmaking employs 12,230 people. Marketing intensity is high — ~R2.6bn (~$157m) of gambling advertising in the year to March 2025 is roughly 4–5% of betting GGR, with Hollywoodbets alone over R775m (~$47m) — and sponsorship saturates the PSL (Betway Premiership), Bafana Bafana, Kaizer Chiefs, Orlando Pirates, the Proteas and the Springboks.",
+          "Commercial implication: a B2Tech-grade sportsbook can take share on price and product, but the two levers that made this market grow — casino-style fixed-odds content and unconstrained advertising — are the two most exposed to the SCA ruling, NGB/ARB oversight and Treasury's 20% tax. Any business case should be run on a pure-sport product with a 7–9% hold, a ~39% all-in tax rate from FY2027/28, and marketing capped well below the current industry run-rate."
+        ],
+        "table": {
+          "note": "Betting — R bn (NGB)",
+          "columns": [
+            "FY2025/26",
+            "FY2024/25",
+            "YoY",
+            "~USD FY25/26"
+          ],
+          "rows": [
+            {
+              "label": "Turnover (stakes)",
+              "kind": "group"
+            },
+            {
+              "label": "Total betting turnover",
+              "cells": [
+                "1,401.57",
+                "~1,125.8",
+                "+24.5%",
+                "~$84.4bn"
+              ]
+            },
+            {
+              "label": "Bookmakers — sport",
+              "indent": true,
+              "cells": [
+                "1,385.57",
+                "n/a",
+                "n/a",
+                "~$83.5bn"
+              ]
+            },
+            {
+              "label": "Bookmakers — horse racing",
+              "indent": true,
+              "cells": [
+                "13.54",
+                "n/a",
+                "n/a",
+                "~$816m"
+              ]
+            },
+            {
+              "label": "Totalisator — horse racing",
+              "indent": true,
+              "cells": [
+                "1.67",
+                "n/a",
+                "n/a",
+                "~$101m"
+              ]
+            },
+            {
+              "label": "Totalisator — sport",
+              "indent": true,
+              "cells": [
+                "0.789",
+                "n/a",
+                "n/a",
+                "~$47.5m"
+              ]
+            },
+            {
+              "label": "GGR",
+              "kind": "group"
+            },
+            {
+              "label": "Betting GGR",
+              "kind": "emphasis",
+              "cells": [
+                "62.16",
+                "51.97",
+                "+19.6%",
+                "~$3.74bn"
+              ]
+            },
+            {
+              "label": "Online (WC, MP, LP, NW, EC, NC)",
+              "indent": true,
+              "cells": [
+                "55.77",
+                "44.46",
+                "+25.4%",
+                "~$3.36bn"
+              ]
+            },
+            {
+              "label": "Retail (all provinces)",
+              "indent": true,
+              "cells": [
+                "6.39",
+                "7.52",
+                "-15.0%",
+                "~$0.38bn"
+              ]
+            },
+            {
+              "label": "Hold (GGR / turnover)",
+              "cells": [
+                "4.4%",
+                "~4.6%",
+                "-0.2pts",
+                "—"
+              ]
+            },
+            {
+              "label": "Share of national GGR",
+              "cells": [
+                "73.6%",
+                "69.8%",
+                "+3.8pts",
+                "—"
+              ]
+            },
+            {
+              "label": "Taxes & levies",
+              "kind": "group"
+            },
+            {
+              "label": "Betting taxes & levies",
+              "cells": [
+                "4.11",
+                "~3.45 (derived)",
+                "~+19%",
+                "~$248m"
+              ]
+            },
+            {
+              "label": "Effective rate (% betting GGR)",
+              "cells": [
+                "6.6%",
+                "~6.6%",
+                "flat",
+                "—"
+              ]
+            },
+            {
+              "label": "Share of national tax take",
+              "cells": [
+                "63.8%",
+                "~59%",
+                "+5pts",
+                "—"
+              ]
+            },
+            {
+              "label": "Supply",
+              "kind": "group"
+            },
+            {
+              "label": "Registered bookmakers",
+              "cells": [
+                "402 (2025)",
+                "288 (2020)",
+                "+40% / 5y",
+                "—"
+              ]
+            },
+            {
+              "label": "Operational bookmakers / outlets (Mar-24)",
+              "cells": [
+                "349 / 594",
+                "326 / 531",
+                "+7.1% / +11.9%",
+                "—"
+              ]
+            },
+            {
+              "label": "Totalisator outlets (Mar-24)",
+              "cells": [
+                "366",
+                "299",
+                "+22%",
+                "—"
+              ]
+            },
+            {
+              "label": "Bookmaking employment",
+              "cells": [
+                "12,230",
+                "n/a",
+                "n/a",
+                "—"
+              ]
+            },
+            {
+              "label": "Industry ad spend (12m to Mar-25)",
+              "cells": [
+                "~2.6",
+                "n/a",
+                "n/a",
+                "~$157m"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "GGR and turnover",
+            "takeaway": "Betting GGR reached R62.16bn (~$3.74bn), 73.6% of national GGR, up 19.6% and near five-fold in five years.",
+            "points": [
+              "Up from R51.97bn (~$3.13bn) in FY2024/25 and R10.6bn (~$0.64bn) in FY2020/21.",
+              "Turnover rose 24.5% to R1,401.57bn (~$84.4bn); bookmaker sports betting R1,385.57bn (~$83.5bn).",
+              "Bookmaker horse racing R13.54bn (~$816m), totalisator horse racing R1.67bn (~$101m), totalisator sports R789.09m (~$47.5m).",
+              "Racing is under 1.2% of betting stakes; totes (4Racing, Gold Circle, Ithotho) are a rounding error in revenue."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Blended hold",
+            "takeaway": "A 4.4% hold, far below the 8–12% sportsbook norm, shows turnover is dominated by casino-style fixed-odds products with high recycling.",
+            "points": [
+              "Products include live roulette, crash games and 'lucky numbers'; roughly 95% of stakes are returned to players.",
+              "Treasury notes turnover is dominated by online bookmakers.",
+              "For an entrant, payment costs, bonus leakage and FIC Act compliance per transaction matter more than theoretical margin."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Online versus retail",
+            "takeaway": "Six provinces booked R55.77bn (~$3.36bn) online (+25.4%) against R6.39bn (~$0.38bn) retail nationally (-15.0%); the 66% online share is a floor.",
+            "points": [
+              "Disaggregated online data comes only from Western Cape, Mpumalanga, Limpopo, North West, Eastern Cape and Northern Cape.",
+              "Gauteng and KZN, the two most populous provinces, report no online GGR line.",
+              "Retail betting shops are shrinking in absolute terms; an entrant has no reason to build a shop estate."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Provincial concentration",
+            "takeaway": "Revenue follows the licence: in FY2024/25 the Western Cape generated 37% of betting GGR and, with Mpumalanga, ~61% of all GGR.",
+            "points": [
+              "National online brands (Hollywoodbets, Betway, Supabets, World Sports Betting, Bet.co.za, SunBet) hold primary bookmaker licences there.",
+              "These provinces' Acts permit fixed-odds bets on 'any contingency'.",
+              "Betting is 84.4% of GGR in Western Cape, 95.9% in Mpumalanga, 83.5% in Limpopo and 59.8% in Northern Cape."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Betting tax",
+            "takeaway": "Betting paid R4.11bn (~$248m) on R62.16bn (~$3.74bn), a 6.6% effective rate versus 10.1% for casinos and 12.7% for LPMs.",
+            "points": [
+              "Statutory rates: 6.5% of GGR plus 1% levy in Gauteng, 6.5% in Limpopo, Treasury-cited 6–9% nationally.",
+              "Western Cape mechanics disputed (6.5% of GGR vs 3% tax plus 3% levy on winning bets); treat as [unverified] pending the WCGRB schedule.",
+              "Western Cape collected R1.192bn (~$71.8m) in Jan–Jul 2026, 58% (R692.44m, ~$41.7m) from sports betting."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Competition and marketing",
+            "takeaway": "A duopoly of Hollywoodbets and Betway (Super Group) sits atop 402 registered bookmakers, with ~R2.6bn (~$157m) advertising at 4–5% of betting GGR.",
+            "points": [
+              "Registered bookmakers rose ~40% from 288 in 2020 to 402 in 2025; 349 operational with 594 outlets at 31 March 2024.",
+              "Bookmaking employs 12,230 people.",
+              "Hollywoodbets alone spent over R775m (~$47m) in the year to March 2025.",
+              "Sponsorship saturates the PSL (Betway Premiership), Bafana Bafana, Kaizer Chiefs, Orlando Pirates, the Proteas and the Springboks."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Commercial implication",
+            "takeaway": "The two growth levers, casino-style content and unconstrained advertising, are the most exposed to the SCA ruling, NGB/ARB oversight and Treasury's 20% tax.",
+            "points": [
+              "A B2Tech-grade sportsbook can take share on price and product.",
+              "Run any business case on a pure-sport product with a 7–9% hold and a ~39% all-in tax rate from FY2027/28.",
+              "Cap marketing well below the current industry run-rate."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Casino, LPM & bingo (land-based)",
+        "headline": "R22.30bn (~$1.34bn) combined GGR, roughly flat: casinos -0.9%, LPM +2.6%, bingo -10.7% — a mature estate paying 10–13% provincial tax and losing share to the phone.",
+        "narrative": [
+          "Casino GGR was R16.50bn (~$0.99bn) in FY2025/26, down 0.9% after a 4.1% decline in FY2024/25 that the NGB attributed to fewer operational slots and tables. Casino turnover of ~R280bn (~$16.9bn) fell year on year and is only ~12% above the R251bn (~$15.1bn) of FY2013/14 in nominal terms, i.e. a deep real decline; casino share of national GGR has collapsed from the majority a decade ago to 19.5%. The sector still employs 13,328 people and contributed R1.66bn (~$100m) of provincial tax (10.1% effective), a quarter of the national take, which is why provincial treasuries and the Casino Association of South Africa (CASA) litigate so hard against bookmakers' casino-style content.",
+          "The estate is capped by statute at 40 casino licences nationally (NGA s.46), of which 38 operate; Sun International holds or has interests in 11 (GrandWest, Time Square, Sibaya, Carnival City, Boardwalk, etc.), with Tsogo Sun and Peermont the other majors. Sun International's 2025 group revenue was R12.98bn (~$782m); in H1-2026 its physical casinos grew revenue just 1.5% to R3.4bn (~$205m) while SunBet grew 35.5% to R1.2bn (~$72m) — the incumbents' own numbers confirm the migration. Casino taxes are provincial and generally 10–15% of GGR; the Western Cape applies a progressive scale from 8% (taxable revenue below R14.2m, ~$0.86m) to 19% (above R71.0m, ~$4.3m).",
+          "LPMs (route-operated 'V-Slots' style machines in bars, clubs and betting shops, with capped payouts) grew 2.6% to R4.26bn (~$257m) and paid R542.77m (~$32.7m) in tax — the highest effective rate of any mode at 12.7%. LPM share of provincial GGR is highest in the smaller provinces (Free State 32%, Eastern Cape 19%, North West 18%, KZN 14% per the NGB's FY2024/25 sector report), making it a regional rather than national play.",
+          "Bingo (largely electronic bingo terminals in halls) is the weakest mode: GGR fell 10.7% to R1.54bn (~$93m) after an 8.6% decline the year before, with 73 operational outlets and R131.72m (~$7.9m) of tax (8.6% effective). Western Cape bingo tax is 10% below R2m (~$120k) taxable revenue and 15% above.",
+          "Commercial implication: land-based is not an entry route for a technology-led operator — the casino cap is full, LPM is route-operator territory with high tax, and bingo is shrinking. The relevant angle is B2B: the casino groups are the natural licensed partners (and litigants) for online casino content if and when interactive gambling is legalised, because the SCA ruling reserves fixed-odds casino games to casino licensees in Gauteng."
+        ],
+        "table": {
+          "note": "Land-based modes — R bn (NGB)",
+          "columns": [
+            "FY2025/26",
+            "FY2024/25",
+            "YoY",
+            "~USD FY25/26"
+          ],
+          "rows": [
+            {
+              "label": "Casino",
+              "kind": "group"
+            },
+            {
+              "label": "Casino GGR",
+              "kind": "emphasis",
+              "cells": [
+                "16.50",
+                "16.65",
+                "-0.9%",
+                "~$0.99bn"
+              ]
+            },
+            {
+              "label": "Casino turnover",
+              "indent": true,
+              "cells": [
+                "~280",
+                "n/a (higher)",
+                "down",
+                "~$16.9bn"
+              ]
+            },
+            {
+              "label": "Casino taxes & levies",
+              "indent": true,
+              "cells": [
+                "1.66",
+                "~1.70",
+                "~-2%",
+                "~$100m"
+              ]
+            },
+            {
+              "label": "Effective tax rate",
+              "indent": true,
+              "cells": [
+                "10.1%",
+                "~10.2%",
+                "flat",
+                "—"
+              ]
+            },
+            {
+              "label": "Operating casinos / statutory cap",
+              "indent": true,
+              "cells": [
+                "38 / 40",
+                "—",
+                "—",
+                "—"
+              ]
+            },
+            {
+              "label": "Casino employment",
+              "indent": true,
+              "cells": [
+                "13,328",
+                "n/a",
+                "n/a",
+                "—"
+              ]
+            },
+            {
+              "label": "LPM",
+              "kind": "group"
+            },
+            {
+              "label": "LPM GGR",
+              "kind": "emphasis",
+              "cells": [
+                "4.26",
+                "4.15",
+                "+2.6%",
+                "~$257m"
+              ]
+            },
+            {
+              "label": "LPM taxes & levies",
+              "indent": true,
+              "cells": [
+                "0.543",
+                "~0.525",
+                "~+3%",
+                "~$32.7m"
+              ]
+            },
+            {
+              "label": "Effective tax rate",
+              "indent": true,
+              "cells": [
+                "12.7%",
+                "~12.6%",
+                "flat",
+                "—"
+              ]
+            },
+            {
+              "label": "Bingo",
+              "kind": "group"
+            },
+            {
+              "label": "Bingo GGR",
+              "kind": "emphasis",
+              "cells": [
+                "1.54",
+                "1.72",
+                "-10.7%",
+                "~$93m"
+              ]
+            },
+            {
+              "label": "Bingo taxes & levies",
+              "indent": true,
+              "cells": [
+                "0.132",
+                "n/a",
+                "n/a",
+                "~$7.9m"
+              ]
+            },
+            {
+              "label": "Operational bingo outlets",
+              "indent": true,
+              "cells": [
+                "n/a",
+                "73",
+                "—",
+                "—"
+              ]
+            },
+            {
+              "label": "Incumbent datapoint",
+              "kind": "group"
+            },
+            {
+              "label": "Sun International casino revenue (H1-26)",
+              "cells": [
+                "3.4",
+                "3.35",
+                "+1.5%",
+                "~$205m"
+              ]
+            },
+            {
+              "label": "SunBet revenue (H1-26)",
+              "cells": [
+                "1.2",
+                "0.89",
+                "+35.5%",
+                "~$72m"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Casino performance",
+            "takeaway": "Casino GGR fell 0.9% to R16.50bn (~$0.99bn) after a 4.1% drop in FY2024/25; share of national GGR has collapsed to 19.5%.",
+            "points": [
+              "Combined land-based GGR R22.30bn (~$1.34bn), roughly flat.",
+              "NGB attributed the prior decline to fewer operational slots and tables.",
+              "Turnover ~R280bn (~$16.9bn) is only ~12% above FY2013/14's R251bn (~$15.1bn) nominally, a deep real decline.",
+              "Sector employs 13,328 people and paid R1.66bn (~$100m) provincial tax (10.1% effective), a quarter of the national take, driving CASA litigation against bookmakers."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Casino estate and operators",
+            "takeaway": "The estate is capped at 40 licences (NGA s.46), 38 operating; incumbents' own numbers confirm migration to online.",
+            "points": [
+              "Sun International holds or has interests in 11 (GrandWest, Time Square, Sibaya, Carnival City, Boardwalk, etc.); Tsogo Sun and Peermont are the other majors.",
+              "Sun International 2025 group revenue R12.98bn (~$782m); H1-2026 physical casinos +1.5% to R3.4bn (~$205m), SunBet +35.5% to R1.2bn (~$72m).",
+              "Casino taxes are provincial, generally 10–15% of GGR; Western Cape scales from 8% (below R14.2m, ~$0.86m) to 19% (above R71.0m, ~$4.3m)."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "LPMs",
+            "takeaway": "LPMs grew 2.6% to R4.26bn (~$257m) and paid R542.77m (~$32.7m) tax, the highest effective rate of any mode at 12.7%.",
+            "points": [
+              "Route-operated 'V-Slots' style machines in bars, clubs and betting shops with capped payouts.",
+              "Share of provincial GGR highest in smaller provinces: Free State 32%, Eastern Cape 19%, North West 18%, KZN 14% (NGB FY2024/25).",
+              "A regional rather than national play."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Bingo",
+            "takeaway": "Bingo is the weakest mode: GGR fell 10.7% to R1.54bn (~$93m) after an 8.6% decline the year before.",
+            "points": [
+              "73 operational outlets; R131.72m (~$7.9m) of tax at 8.6% effective.",
+              "Western Cape bingo tax is 10% below R2m (~$120k) taxable revenue and 15% above."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Commercial implication",
+            "takeaway": "Land-based is not an entry route for a technology-led operator; the relevant angle is B2B with casino groups.",
+            "points": [
+              "Casino cap is full, LPM is route-operator territory with high tax, bingo is shrinking.",
+              "Casino groups are natural licensed partners (and litigants) for online casino content if interactive gambling is legalised.",
+              "SCA ruling reserves fixed-odds casino games to casino licensees in Gauteng."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Licensing & legal framework — the provincial arbitrage",
+        "headline": "Nine provincial licensors, no national online licence, a statutory ban on interactive casino — and an SCA ruling that has split the country into 'sport-only' Gauteng and 'any contingency' Western Cape/Mpumalanga.",
+        "narrative": [
+          "Gambling is a concurrent national and provincial competence under the Constitution. The National Gambling Act 7 of 2004 (NGA) sets norms and standards, creates the National Gambling Board (NGB, a dtic entity) with oversight, registers and enforcement functions (s.16 powers to investigate unlawful gambling and forfeit proceeds), and caps casinos at 40; each of the nine Provincial Licensing Authorities (Western Cape Gambling and Racing Board, Gauteng Gambling Board, KZN Gambling and Betting Board, Mpumalanga Economic Regulator, Limpopo Gambling Board, North West Gambling Board, Eastern Cape Gambling Board, Northern Cape Gambling Board, Free State Gambling, Liquor and Tourism Authority) issues and polices licences under its own Act. Lotteries and sports pools sit outside this system under the Lotteries Act and the National Lotteries Commission; lottery sales are not in NGB statistics [n/a].",
+          "Licence types are mode-specific: casino, bookmaker, totalisator, LPM route and site operator, bingo, plus manufacturer/supplier and key-employee licences. Section 11 of the NGA prohibits 'interactive gambling' (online casino, poker, bingo); the 2008 National Gambling Amendment Act that would have licensed it was never brought into force, and a private member's Remote Gambling Bill has not progressed [status unverified in this cycle]. The only lawful route online is a provincial bookmaker licence authorising fixed-odds bets, which — because the Western Cape, Mpumalanga and several other provincial Acts allow bets on 'any contingency' — operators have stretched to cover live roulette, slots-like 'betgames', crash and lucky-numbers products marketed nationally.",
+          "The SCA judgment in Portapa (Pty) Ltd t/a Supabets and Others v Casino Association of South Africa and the Gauteng Gambling Board [2025] ZASCA 158 (21 October 2025) held that under the Gauteng Gambling Act 4 of 1995 a bookmaker licence authorises fixed-odds bets only on sporting events (and beauty contests), that roulette is a casino game not a sporting event, and that only casino licensees may offer fixed-odds bets on casino games. The court expressly limited the ruling to Gauteng, noting other provincial legislatures permit bets on any contingency. The NGB nonetheless stated on 29 October 2025 that the implications extend to all bookmakers nationally and called on them to stop; Werksmans and other counsel read the judgment as Gauteng-specific. The practical position is a patchwork: Gauteng-licensed books are sport-only; Western Cape/Mpumalanga-licensed books continue to offer casino-style contingencies to customers nationwide.",
+          "Provincial behaviour is diverging in response. Gauteng's Finance MEC Lebogang Maile told the legislature in his 2026/27 Budget Speech (March 2026) that the province is amending its Gambling Bill to regulate online betting itself, explicitly citing the billions the Western Cape and Mpumalanga collect; Gauteng's FY2025/26 GGR and turnover are marked provisional and unaudited in the NGB release. The NGB's new CEO Lungile Dukwana is campaigning for harmonisation of provincial laws and better data-sharing. Cabinet's September 2026 appointment of a full NGB Board (welcomed by Minister Parks Tau on 12 October 2026) restores a governing body after years under administration and should be read as a precursor to a more assertive national stance.",
+          "Licensing mechanics for an entrant: incorporate a South African company; apply to one PLA (the Western Cape is the most active online licensor; Mpumalanga the most permissive on contingencies) for a bookmaker licence with full probity on shareholders and key staff; register with the Financial Intelligence Centre as an accountable institution; obtain NGB certification for betting systems via SABS standards and accredited test labs; file monthly GGR and tax returns and quarterly compliance certifications, and expect 4–6 provincial inspections a year. Published fee schedules are low and dated — Limpopo bookmaker R87,980 (~$5.3k) plus R8,798 (~$530) per site under its 2014 schedule; KZN R5,000 (~$300)/R4,000 (~$240) under 2010 text — while current Gauteng (regulations amended 2025) and Western Cape fees were not retrievable [n/a]. Provincial probity and the local-company requirement are the real barriers, not fees.",
+          "Commercial implication: licence in the Western Cape (and consider a Mpumalanga second licence) to access the national customer base, but assume the 'any contingency' casino content window closes within 24 months — either through provincial amendment, an NGB-driven norms-and-standards regulation, or a test case brought by CASA in another province. Structure the platform so casino-style verticals can be switched off by province without breaking the sportsbook."
+        ],
+        "table": {
+          "note": "Provincial structure — FY2024/25 (NGB) unless stated",
+          "columns": [
+            "GGR R bn",
+            "Share",
+            "~USD",
+            "Betting share of prov. GGR",
+            "Bookmaker tax (statutory)"
+          ],
+          "rows": [
+            {
+              "label": "Western Cape",
+              "cells": [
+                "23.1",
+                "31.0%",
+                "~$1.39bn",
+                "84.4%",
+                "6.5% of GGR [sources differ: 3%+3% on winning bets]"
+              ]
+            },
+            {
+              "label": "Mpumalanga",
+              "cells": [
+                "22.3",
+                "29.9%",
+                "~$1.34bn",
+                "95.9%",
+                "n/a (GGR-based)"
+              ]
+            },
+            {
+              "label": "Gauteng",
+              "cells": [
+                "13.5",
+                "18.1%",
+                "~$0.81bn",
+                "n/a (sport-only post-SCA)",
+                "6.5% of GGR + 1% levy"
+              ]
+            },
+            {
+              "label": "KwaZulu-Natal",
+              "cells": [
+                "6.3",
+                "8.5%",
+                "~$0.38bn",
+                "n/a",
+                "on winnings; rate n/a"
+              ]
+            },
+            {
+              "label": "Limpopo",
+              "cells": [
+                "~3.8",
+                "~5%",
+                "~$0.23bn",
+                "83.5%",
+                "6.5% of gross betting revenue"
+              ]
+            },
+            {
+              "label": "Other 4 provinces (NW, EC, NC, FS)",
+              "cells": [
+                "~5.5",
+                "~7%",
+                "~$0.33bn",
+                "NC 59.8%",
+                "various; EC/FS on winning bets"
+              ]
+            },
+            {
+              "label": "Total",
+              "kind": "emphasis",
+              "cells": [
+                "74.5",
+                "100%",
+                "~$4.49bn",
+                "69.8%",
+                "Treasury range 6–9% of GGR"
+              ]
+            },
+            {
+              "label": "Framework",
+              "kind": "group"
+            },
+            {
+              "label": "Casino licences (cap / operating)",
+              "cells": [
+                "40 / 38",
+                "—",
+                "—",
+                "—",
+                "NGA s.46"
+              ]
+            },
+            {
+              "label": "Registered bookmakers (2025)",
+              "cells": [
+                "402",
+                "—",
+                "—",
+                "—",
+                "+40% vs 2020"
+              ]
+            },
+            {
+              "label": "Interactive (online casino) gambling",
+              "cells": [
+                "Prohibited",
+                "—",
+                "—",
+                "—",
+                "NGA s.11; 2008 Amendment Act not in force"
+              ]
+            },
+            {
+              "label": "SCA Portapa/Supabets ruling",
+              "cells": [
+                "21 Oct 2025",
+                "—",
+                "—",
+                "—",
+                "Gauteng bookmakers: sport-only"
+              ]
+            },
+            {
+              "label": "NGB Board appointed",
+              "cells": [
+                "Sep 2026",
+                "—",
+                "—",
+                "—",
+                "Cabinet concurrence"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Regulatory structure",
+            "takeaway": "Nine provincial licensors under the NGA, with the NGB setting norms, holding s.16 enforcement powers and capping casinos at 40; no national online licence exists.",
+            "points": [
+              "Gambling is a concurrent national and provincial competence under the Constitution.",
+              "PLAs: Western Cape, Gauteng, KZN, Mpumalanga, Limpopo, North West, Eastern Cape, Northern Cape, Free State boards, each under its own Act.",
+              "Lotteries and sports pools sit under the Lotteries Act and National Lotteries Commission; lottery sales not in NGB statistics [n/a]."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Interactive gambling ban",
+            "takeaway": "Section 11 of the NGA prohibits interactive gambling; the only lawful online route is a provincial bookmaker licence for fixed-odds bets.",
+            "points": [
+              "Licence types: casino, bookmaker, totalisator, LPM route and site operator, bingo, manufacturer/supplier, key-employee.",
+              "The 2008 Amendment Act was never brought into force; the Remote Gambling Bill has not progressed [status unverified in this cycle].",
+              "'Any contingency' provisions in Western Cape, Mpumalanga and other Acts have been stretched to cover live roulette, betgames, crash and lucky-numbers nationally."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "SCA Supabets ruling",
+            "takeaway": "The SCA ([2025] ZASCA 158, 21 October 2025) held Gauteng bookmaker licences cover sport only, creating a provincial patchwork.",
+            "points": [
+              "Roulette is a casino game; only casino licensees may offer fixed-odds bets on casino games under the Gauteng Gambling Act 4 of 1995.",
+              "Court expressly limited the ruling to Gauteng; Werksmans and others read it as Gauteng-specific.",
+              "NGB stated on 29 October 2025 the implications extend to all bookmakers nationally and called on them to stop.",
+              "Western Cape/Mpumalanga-licensed books continue offering casino-style contingencies nationwide."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Provincial divergence",
+            "takeaway": "Gauteng is amending its Gambling Bill to regulate online betting itself, while the NGB pushes harmonisation and a full Board is restored.",
+            "points": [
+              "Finance MEC Lebogang Maile cited the billions Western Cape and Mpumalanga collect in his March 2026 Budget Speech.",
+              "Gauteng FY2025/26 GGR and turnover are provisional and unaudited in the NGB release.",
+              "NGB CEO Lungile Dukwana campaigns for harmonised laws and data-sharing.",
+              "Cabinet's September 2026 Board appointment, welcomed by Minister Parks Tau on 12 October 2026, precedes a more assertive national stance."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Licensing mechanics",
+            "takeaway": "Entrants need a South African company, a PLA bookmaker licence with full probity, FIC registration and NGB system certification; probity, not fees, is the barrier.",
+            "points": [
+              "Western Cape is the most active online licensor; Mpumalanga the most permissive on contingencies.",
+              "Monthly GGR and tax returns, quarterly compliance certifications, 4–6 provincial inspections a year.",
+              "Fees are low and dated: Limpopo R87,980 (~$5.3k) plus R8,798 (~$530) per site (2014); KZN R5,000 (~$300)/R4,000 (~$240) (2010).",
+              "Current Gauteng (regulations amended 2025) and Western Cape fees not retrievable [n/a]."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Commercial implication",
+            "takeaway": "Licence in the Western Cape (consider Mpumalanga too) but assume the 'any contingency' casino window closes within 24 months.",
+            "points": [
+              "Closure could come via provincial amendment, NGB norms-and-standards regulation, or a CASA test case in another province.",
+              "Structure the platform so casino-style verticals can be switched off by province without breaking the sportsbook."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Tax regime & the proposed national online gambling tax",
+        "headline": "Today: ~6.6% provincial GGR tax + 15% VAT on GGR ≈ 19% all-in for online bookmakers. Proposed: +20% national tax on online GGR from 2027/28, lifting the burden to ~39% and transferring ~R11bn (~$0.67bn) a year from operators to the fiscus.",
+        "narrative": [
+          "All South African gambling taxes are levied on GGR (gross wagers less gross payouts), never on turnover, and — apart from VAT and corporate tax — accrue to provinces, which set rates by regulation and collect through their gambling boards. In FY2025/26 provinces collected R6.45bn (~$389m), +10.9%, equal to 7.6% of GGR; the betting sector paid R4.11bn (~$248m) at an effective 6.6%, casinos R1.66bn (~$100m) at 10.1%, LPMs R542.77m (~$32.7m) at 12.7% and bingo R131.72m (~$7.9m) at 8.6%. Treasury's own paper records the 86.8%-plus concentration of revenue in the Western Cape, Mpumalanga, Gauteng and KZN. VAT at 15% applies to gambling supplies on a GGR basis (an effective ~12–13% of GGR) and corporate income tax is 27%, so a licensed online bookmaker's all-in indirect burden today is roughly 18–19% of GGR before CIT.",
+          "Treasury's discussion paper 'The Case for a National Online Gambling Tax' (25 November 2025) proposes a 20% national tax on GGR from online betting, including interactive gambling, in addition to provincial taxes; Treasury itself puts the combined gambling-tax rate at 26–29% of GGR and the yield at more than R10bn (~$0.6bn) a year; on FY2025/26 online betting GGR of R55.77bn (~$3.36bn) the arithmetic is ~R11.2bn (~$0.67bn). Industry counsel (Whitesmans, Lurie) calculate an effective burden of 38–40% of GGR once VAT is included. The paper also discusses alternatives — an additional 1% national levy on a uniform provincial base and a withholding tax on winnings (a 15% withholding on winnings above R25,000 (~$1.5k) was announced in the 2011 Budget and never enacted) — and benchmarks 16 jurisdictions with higher rates. Treasury's Christopher Axelson has said publicly that a reduction in online gambling would be welcome even if it reduced revenue, i.e. the policy objective is Pigouvian, not purely fiscal.",
+          "Process and timing: public comment closed in February 2026; the 21 October 2026 MTBPS stated that submissions 'generally recognised the need to address the growth of online gambling and its associated harm', that consultation continues on design, interaction with the provincial framework and provincial fiscal implications, and that the final design will be announced in the February 2027 Budget. A Treasury stakeholder workshop on 13 November 2026 heard the South African Bookmakers' Association and casino groups argue for abandonment, citing job losses (25,558 direct casino and bookmaking jobs), lower provincial revenue and leakage to offshore sites; Treasury undertook to review the economic assumptions. A Budget announcement is not law — a Rates and Monetary Amounts or dedicated Bill must pass Parliament — so the earliest realistic effective date is FY2027/28 (from 1 April 2027 at the earliest, more plausibly later in 2027).",
+          "Open design questions that matter for modelling: whether the base is 'online betting' as reported by provinces (which would exclude Gauteng/KZN until they disaggregate) or all remote wagering; whether it is creditable against or stacked on provincial tax; whether VAT remains on GGR; whether a player-level withholding on winnings is added; and whether provinces receive a share (the constitutional allocation of gambling-tax powers to provinces is the principal legal objection raised by Whitesmans). Treasury's own framing (combined 26–29%) implies full stacking.",
+          "Commercial implication: at a 4.4% blended hold, a 20-point increase in GGR tax is equivalent to ~0.9 points of turnover margin — enough to make casino-style and low-margin recycled products uneconomic and to push marginal operators either to offshore (.com) licensing or exit. Scale operators with 8%+ sport margins and sub-30% marketing-to-GGR survive; the market will consolidate. Model FY2027/28 onward at 26–29% gambling tax plus VAT, with a downside case that includes a winnings withholding tax."
+        ],
+        "table": {
+          "note": "Tax stack on an online bookmaker — % of GGR unless stated",
+          "columns": [
+            "Current",
+            "Proposed (Treasury)",
+            "Industry estimate",
+            "Timing / source"
+          ],
+          "rows": [
+            {
+              "label": "Provincial betting tax + levy",
+              "cells": [
+                "6–9% (GP 6.5%+1%)",
+                "6–9%",
+                "6.5–7%",
+                "Provincial Acts/regulations"
+              ]
+            },
+            {
+              "label": "National online gambling tax",
+              "cells": [
+                "0%",
+                "20%",
+                "20%",
+                "Discussion paper 25 Nov 2025; Budget Feb 2027"
+              ]
+            },
+            {
+              "label": "Combined gambling tax",
+              "cells": [
+                "6–9%",
+                "26–29%",
+                "26–29%",
+                "Treasury"
+              ]
+            },
+            {
+              "label": "VAT on GGR (15%, effective)",
+              "cells": [
+                "~12–13%",
+                "~12–13%",
+                "~12–13%",
+                "VAT Act"
+              ]
+            },
+            {
+              "label": "All-in indirect burden",
+              "kind": "emphasis",
+              "cells": [
+                "~18–19%",
+                "~38–42%",
+                "38–40%",
+                "Whitesmans / Lurie"
+              ]
+            },
+            {
+              "label": "Corporate income tax (on profit)",
+              "cells": [
+                "27%",
+                "27%",
+                "27%",
+                "Income Tax Act"
+              ]
+            },
+            {
+              "label": "Withholding tax on winnings",
+              "cells": [
+                "None",
+                "Under consideration",
+                "—",
+                "15% >R25,000 proposed 2011, never enacted"
+              ]
+            },
+            {
+              "label": "Estimated yield of national tax",
+              "cells": [
+                "—",
+                ">R10bn (~$0.6bn) p.a.",
+                "~R11.2bn (~$0.67bn) on FY26 online GGR (analyst estimate)",
+                "Treasury / analyst arithmetic"
+              ]
+            },
+            {
+              "label": "FY2025/26 provincial take",
+              "kind": "group"
+            },
+            {
+              "label": "Total taxes & levies",
+              "cells": [
+                "R6.45bn (~$389m)",
+                "+10.9% YoY",
+                "7.6% of GGR",
+                "NGB"
+              ]
+            },
+            {
+              "label": "Betting / Casino / LPM / Bingo",
+              "cells": [
+                "R4.11bn / R1.66bn / R0.54bn / R0.13bn",
+                "(~$248m / ~$100m / ~$33m / ~$8m)",
+                "6.6% / 10.1% / 12.7% / 8.6% eff.",
+                "NGB"
+              ]
+            },
+            {
+              "label": "Western Cape Jan–Jul 2026 collections",
+              "cells": [
+                "R1.192bn (~$71.8m)",
+                "Sports betting R692m (~$41.7m)",
+                "58% of WC take",
+                "WCGRB via Focus GN"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Current tax burden",
+            "takeaway": "Provinces collected R6.45bn (~$389m), +10.9%, 7.6% of GGR; online bookmakers face ~18–19% all-in indirect burden before CIT.",
+            "points": [
+              "All gambling taxes are on GGR, never turnover; provinces set rates and collect via gambling boards.",
+              "Betting R4.11bn (~$248m) at 6.6%, casinos R1.66bn (~$100m) at 10.1%, LPMs R542.77m (~$32.7m) at 12.7%, bingo R131.72m (~$7.9m) at 8.6%.",
+              "Revenue is 86.8%-plus concentrated in Western Cape, Mpumalanga, Gauteng and KZN.",
+              "VAT at 15% on GGR (~12–13% effective); corporate income tax 27%."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Treasury proposal",
+            "takeaway": "Treasury's 25 November 2025 paper proposes a 20% national tax on online GGR, yielding over R10bn (~$0.6bn) a year, ~R11.2bn (~$0.67bn) on FY2025/26 online GGR.",
+            "points": [
+              "Treasury puts the combined gambling-tax rate at 26–29% of GGR; industry counsel (Whitesmans, Lurie) calculate 38–40% with VAT.",
+              "Alternatives discussed: 1% national levy on a uniform provincial base; withholding on winnings (15% above R25,000 (~$1.5k) announced 2011, never enacted).",
+              "Benchmarks 16 jurisdictions with higher rates.",
+              "Treasury's Christopher Axelson said a reduction in online gambling would be welcome even if it reduced revenue; the objective is Pigouvian."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Process and timing",
+            "takeaway": "Final design will be announced in the February 2027 Budget; earliest realistic effective date is FY2027/28, more plausibly later in 2027.",
+            "points": [
+              "Comment closed February 2026; 21 October 2026 MTBPS said consultation continues on design, provincial interaction and fiscal implications.",
+              "13 November 2026 workshop: SABA and casino groups argued for abandonment, citing 25,558 direct jobs, lower provincial revenue and offshore leakage.",
+              "Treasury undertook to review the economic assumptions.",
+              "A Budget announcement is not law; a Bill must pass Parliament."
+            ],
+            "quote": {
+              "text": "generally recognised the need to address the growth of online gambling and its associated harm",
+              "speaker": "Management"
+            }
+          },
+          {
+            "heading": "Open design questions",
+            "takeaway": "Base definition, stacking versus crediting, VAT treatment, a winnings withholding and provincial sharing remain unresolved; Treasury's framing implies full stacking.",
+            "points": [
+              "A base of provincially reported 'online betting' would exclude Gauteng/KZN until they disaggregate.",
+              "Constitutional allocation of gambling-tax powers to provinces is Whitesmans' principal legal objection."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Commercial implication",
+            "takeaway": "At a 4.4% hold, a 20-point GGR tax rise equals ~0.9 points of turnover margin, making casino-style and recycled products uneconomic.",
+            "points": [
+              "Marginal operators pushed to offshore (.com) licensing or exit; the market will consolidate.",
+              "Scale operators with 8%+ sport margins and sub-30% marketing-to-GGR survive.",
+              "Model FY2027/28 onward at 26–29% gambling tax plus VAT, with a downside case including a winnings withholding tax."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Payments, responsible gambling, advertising & enforcement",
+        "headline": "Bank-rail payments and FICA at every withdrawal; a R2.6bn (~$157m) advertising machine now under NGB/ARB scrutiny; a helpline swamped by 1.26m mostly misdirected calls; and token enforcement against offshore sites.",
+        "narrative": [
+          "Payments in South Africa differ from East and West Africa: there is no dominant mobile-money wallet, so deposits run on bank cards, instant-EFT aggregators, bank-app push payments (Capitec Pay, PayShap) and cash-to-digital retail vouchers (1Voucher, OTT, Blu Voucher) sold at supermarkets and spaza shops, with withdrawals to bank accounts [analyst knowledge — no official volume split is published]. Bookmakers are accountable institutions under the Financial Intelligence Centre Act, which imposes customer due diligence (ID verification against Home Affairs, proof of address/bank), cash-threshold and suspicious-transaction reporting and risk-management programmes; provincial rules add age (18+) and source-of-funds checks. The NGB notes that mobile accounts for ~91% of digital wagering (Daily Maverick), so mobile-web/app UX and low-value voucher onboarding are the competitive battleground; a payments stack that handles high transaction counts on a 4.4% hold is a cost-of-goods issue, not a feature.",
+          "Responsible-gambling architecture is national: the National Responsible Gambling Programme/Foundation (NRGP/NRGF) is funded by operator contributions (R57.4m, ~$3.5m, in FY2025/26) and runs the 0800 006 008 helpline and free treatment; the NGB keeps a national self-exclusion register and the NRGF treated 3,541 people during the year. The helpline took 1,263,470 calls (+25% on 1,013,626; 140,263 two years earlier), but the NGB discloses that most were customer-service calls to bookmakers (accounts, withdrawals) redirected via an IVR; of 83,541 calls in the case-management system, 77% were wrong numbers and only 5,443 were treatment-related — a sign both of how visible the helpline number is in advertising and how thin actual treatment capacity is. NGB research puts adult gambling prevalence at 65.7% (FY2023/24) with problem-gambling indicators rising; Old Mutual's 2025 monitor found 52% of working South Africans gamble. The November 2026 'National Responsible Gambling Month' statement and the student-focused 'Force Risk to Responsibility' task team signal the direction.",
+          "Advertising is the next regulatory front. Industry ad spend was ~R2.6bn (~$157m) in the 12 months to March 2025 (Hollywoodbets >R775m, ~$47m), celebrity endorsement is pervasive, and the July 2026 World Sports Betting cash-prize promotion inside a preschool classroom at Cornwall Hill College triggered a public backlash and an apology. On 23 September 2026 the NGB and the Advertising Regulatory Board signed a formal partnership to monitor gambling advertising across traditional and digital platforms; the NGA regulations already require responsible-gambling messaging and prohibit targeting minors. GroundUp and others are openly citing the UK's 2022 ban on sports and celebrity personalities in gambling ads as the template; a code-based restriction on celebrity/athlete endorsement and sport sponsorship visibility is the most likely near-term outcome, with statutory limits a 2027–28 risk.",
+          "Enforcement against unlicensed online operators is modest in money terms: under s.16 of the NGA the NGB obtained High Court forfeiture of ~R775,000 (~$47k) of unlawful winnings in FY2025/26 and ~R2.3m (~$139k) in the first ten days of FY2026/27 (cumulative ~R3.075m, ~$185k), mostly against individual winners rather than operators. Parliament was told in March 2026 that only 36 of 32,938 police illegal-gambling cases over five financial years involved online gambling. Payment-blocking and ISP-blocking powers exist on paper (the 2010 ban on offshore-server gambling) but are not systematically applied. Gaming Compliance International estimates ~US$17.8bn of Africa's ~US$23bn online GGR in 2025 is unregulated; for South Africa, the offshore .com casino channel is the elastic alternative that Treasury's own paper implicitly accepts as a cost of a higher tax.",
+          "Commercial implication: compliance cost is bearable (FICA onboarding is mature, with API-based ID verification) but marketing freedom will shrink and the illegal market will be the beneficiary of any tax shock. An entrant's plan should budget for a sponsorship/celebrity-light acquisition model, a product-led retention strategy, and an explicit stance of not operating a .com into South Africa — because the regulator's future tolerance for licensed operators will be shaped by who is seen to be gaming the system."
+        ],
+        "table": {
+          "note": "Responsible gambling, advertising & enforcement — FY2025/26",
+          "columns": [
+            "FY2025/26",
+            "FY2024/25",
+            "Change",
+            "~USD / note"
+          ],
+          "rows": [
+            {
+              "label": "NRGP helpline calls",
+              "cells": [
+                "1,263,470",
+                "1,013,626",
+                "+25%",
+                "140,263 in FY2023/24"
+              ]
+            },
+            {
+              "label": "Calls logged in case-management system",
+              "indent": true,
+              "cells": [
+                "83,541",
+                "n/a",
+                "—",
+                "77% wrong numbers"
+              ]
+            },
+            {
+              "label": "Treatment-related calls",
+              "indent": true,
+              "cells": [
+                "5,443",
+                "n/a",
+                "—",
+                "6.5% of logged calls"
+              ]
+            },
+            {
+              "label": "People treated (NRGF)",
+              "indent": true,
+              "cells": [
+                "3,541",
+                "n/a",
+                "—",
+                "free treatment"
+              ]
+            },
+            {
+              "label": "Operator contributions to NRGF",
+              "cells": [
+                "R57.4m",
+                "n/a",
+                "—",
+                "~$3.5m; 0.07% of GGR"
+              ]
+            },
+            {
+              "label": "Gambling prevalence (adults)",
+              "cells": [
+                "n/a",
+                "65.7% (FY23/24)",
+                "—",
+                "NGB research"
+              ]
+            },
+            {
+              "label": "Gambling advertising spend",
+              "cells": [
+                "n/a",
+                "~R2.6bn (12m to Mar-25)",
+                "—",
+                "~$157m; Hollywoodbets >R775m (~$47m)"
+              ]
+            },
+            {
+              "label": "NGB–ARB advertising partnership",
+              "cells": [
+                "23 Sep 2026",
+                "—",
+                "new",
+                "monitoring traditional + digital"
+              ]
+            },
+            {
+              "label": "Unlawful winnings forfeited (NGA s.16)",
+              "cells": [
+                "~R775k",
+                "n/a",
+                "—",
+                "~$47k; R2.3m (~$139k) in Apr-2026"
+              ]
+            },
+            {
+              "label": "Police illegal-gambling cases (5 FYs)",
+              "cells": [
+                "32,938",
+                "—",
+                "—",
+                "36 online (0.1%)"
+              ]
+            },
+            {
+              "label": "Mobile share of digital wagering",
+              "cells": [
+                "~91%",
+                "n/a",
+                "—",
+                "Daily Maverick"
+              ]
+            },
+            {
+              "label": "Direct employment (casino + bookmaking)",
+              "cells": [
+                "25,558",
+                "33,169 (all modes)",
+                "n/c",
+                "13,328 + 12,230"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Payments and FICA",
+            "takeaway": "With no dominant mobile-money wallet, deposits run on bank rails and vouchers while FICA applies at every withdrawal; mobile is ~91% of digital wagering.",
+            "points": [
+              "Channels: bank cards, instant-EFT aggregators, Capitec Pay, PayShap, 1Voucher, OTT, Blu Voucher; withdrawals to bank accounts [analyst knowledge — no official split].",
+              "FIC Act requires ID verification against Home Affairs, proof of address/bank, cash-threshold and suspicious-transaction reporting; provinces add 18+ and source-of-funds checks.",
+              "A payments stack handling high transaction counts on a 4.4% hold is a cost-of-goods issue, not a feature."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Responsible gambling",
+            "takeaway": "The helpline took 1,263,470 calls (+25%), but most were misdirected bookmaker customer-service calls; only 5,443 were treatment-related.",
+            "points": [
+              "NRGP/NRGF funded by operator contributions of R57.4m (~$3.5m); treated 3,541 people; NGB keeps a national self-exclusion register.",
+              "Of 83,541 calls in case management, 77% were wrong numbers; prior years 1,013,626 and 140,263.",
+              "Adult gambling prevalence 65.7% (FY2023/24) with problem indicators rising; Old Mutual 2025 found 52% of working South Africans gamble.",
+              "November 2026 Responsible Gambling Month and the 'Force Risk to Responsibility' task team signal direction."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Advertising scrutiny",
+            "takeaway": "Advertising is the next regulatory front: ~R2.6bn (~$157m) spend now monitored under a 23 September 2026 NGB–ARB partnership.",
+            "points": [
+              "Hollywoodbets spent >R775m (~$47m); celebrity endorsement is pervasive.",
+              "July 2026 World Sports Betting promotion in a Cornwall Hill College preschool classroom triggered backlash and an apology.",
+              "UK's 2022 ban on sports and celebrity personalities is cited as template; code-based restriction likely near-term, statutory limits a 2027–28 risk."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Enforcement",
+            "takeaway": "Enforcement against offshore sites is token: ~R3.075m (~$185k) cumulative forfeitures, mostly against individual winners.",
+            "points": [
+              "~R775,000 (~$47k) forfeited in FY2025/26 and ~R2.3m (~$139k) in the first ten days of FY2026/27.",
+              "Only 36 of 32,938 police illegal-gambling cases over five years involved online gambling.",
+              "Payment and ISP blocking powers (2010 offshore-server ban) are not systematically applied.",
+              "GCI estimates ~US$17.8bn of Africa's ~US$23bn 2025 online GGR is unregulated; offshore .com is the elastic alternative to a higher tax."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Commercial implication",
+            "takeaway": "Compliance cost is bearable, but marketing freedom will shrink and the illegal market benefits from any tax shock.",
+            "points": [
+              "Budget for a sponsorship/celebrity-light acquisition model and product-led retention.",
+              "Take an explicit stance of not operating a .com into South Africa; regulator tolerance will depend on who is seen gaming the system."
+            ],
+            "quote": null
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "text": "Scale and momentum: Africa's largest regulated online market — online betting GGR R55.77bn (~$3.36bn), +25.4% YoY, 66% of a R84.46bn (~$5.09bn) market growing 13.4%; H2 Gambling Capital independently puts 2025 interactive gross win at ~US$3.3bn, more than Nigeria, Ghana and Kenya combined.",
+        "tag": "structural"
+      },
+      {
+        "text": "Low current tax and GGR base: provincial betting tax is 6–9% of GGR (6.6% effective in FY2025/26) with no turnover tax and no winnings withholding — among the lightest regimes of any large regulated market, at least until the February 2027 Budget.",
+        "tag": "watch"
+      },
+      {
+        "text": "Open, non-capped bookmaker licensing: registered bookmakers rose from 288 (2020) to 402 (2025); a single Western Cape or Mpumalanga licence gives lawful national online reach and permits bets on 'any contingency', with modest published fees (e.g. Limpopo R87,980 / ~$5.3k).",
+        "tag": "structural"
+      },
+      {
+        "text": "Mature banking and KYC rails: card, instant-EFT, bank-app and retail-voucher deposits with FICA-grade identity verification mean onboarding and AML are solvable at scale; mobile is ~91% of digital wagering.",
+        "tag": "structural"
+      },
+      {
+        "text": "Land-based incumbents are ceding share: casino GGR -0.9% to R16.50bn (~$0.99bn), bingo -10.7%, retail betting -15%; Sun International's own digital arm grew 35.5% while its casinos grew 1.5% — the migration is confirmed by incumbents' numbers, creating B2B platform demand from casino groups.",
+        "tag": "structural"
+      },
+      {
+        "text": "Consolidation opportunity: a 20-point tax increase on a 4.4% hold will squeeze the long tail of ~400 bookmakers; well-capitalised operators with efficient product and marketing can acquire licences, brands and databases cheaply in 2027–28.",
+        "tag": "mixed"
+      },
+      {
+        "text": "Regulatory clarity is improving: a full NGB Board (Sep 2026), an NGB CEO pushing national/provincial harmonisation, and the SCA judgment together reduce legal ambiguity for a sport-first operator even as they hurt casino-style content.",
+        "tag": "early"
+      }
+    ],
+    "lowlights": [
+      {
+        "text": "Proposed 20% national tax on online GGR (Treasury discussion paper Nov 2025; final design Feb 2027 Budget): combined gambling tax 26–29% and ~38–40% of GGR including VAT, transferring ~R11bn (~$0.67bn) a year to the fiscus on the FY2025/26 base — Treasury explicitly accepts a smaller online market as a desired outcome.",
+        "tag": "structural"
+      },
+      {
+        "text": "Casino-style 'fixed-odds' content is legally exposed: the SCA (Portapa/Supabets, 21 Oct 2025) confined Gauteng bookmakers to sporting events; the NGB claims national effect; CASA will litigate in other provinces. A large, unquantified share of the R1.4tn (~$84bn) betting turnover and sub-5% hold rests on this content.",
+        "tag": "structural"
+      },
+      {
+        "text": "Provincial fragmentation and arbitrage risk: nine licensing Acts with different tax bases (GGR vs winning bets), Gauteng moving to regulate online betting itself and the NGB pushing harmonisation — the Western Cape/Mpumalanga licence-and-export model could be curtailed by any of the three.",
+        "tag": "watch"
+      },
+      {
+        "text": "Advertising clampdown: ~R2.6bn (~$157m) of annual ad spend, celebrity endorsement and a preschool promotion scandal have produced an NGB–ARB enforcement partnership (Sep 2026) and open calls for a UK-style ban on sports/celebrity personalities; acquisition economics built on sponsorship will deteriorate.",
+        "tag": "structural"
+      },
+      {
+        "text": "Duopoly with heavy marketing: Hollywoodbets and Betway dominate share of voice and sponsorship (PSL, Springboks, Proteas); a new entrant faces high CPA in a market where ad spend already runs ~4–5% of betting GGR and the top brand alone spends >R775m (~$47m).",
+        "tag": "structural"
+      },
+      {
+        "text": "Weak enforcement against offshore sites: ~R775k (~$47k) forfeited in FY2025/26, 36 online cases out of 32,938 police cases in five years, and ~US$17.8bn of Africa's online GGR unregulated — any tax or product clampdown leaks to .com competitors that pay nothing, eroding the licensed operator's relative position.",
+        "tag": "watch"
+      },
+      {
+        "text": "Data quality: online/retail split covers only six provinces, Gauteng's FY2025/26 figures are provisional and unaudited, FY2024/25 GGR appears in NGB documents as both R74.50bn and R74.86bn, and the NGB had no board for years — base-rate numbers for planning carry a ±2–3% uncertainty.",
+        "tag": "one-off"
+      }
+    ],
+    "forecast": {
+      "intro": "The bridge from FY2025/26 to the operating environment of FY2027/28 is a tax and legal bridge, not a demand bridge. Demand is intact: online betting GGR grew 25.4% to R55.77bn (~$3.36bn) and total GGR 13.4% to R84.46bn (~$5.09bn), with casinos, bingo and retail betting flat to down. What changes is the take: Treasury's proposed 20% national tax on online GGR (final design in the February 2027 Budget, legislation thereafter) would add ~R11.2bn (~$0.67bn) to the ~R6.45bn (~$389m) provinces already collect, lifting the all-in indirect burden on an online bookmaker from ~19% to ~39% of GGR, while the SCA's Supabets ruling and the NGB's national reading of it threaten the casino-style contingencies that underpin a 4.4% hold and much of the R1.4tn (~$84bn) turnover. Provinces (Gauteng's online-betting bill), the NGB (harmonisation, ARB partnership) and Treasury are moving in the same direction — toward a smaller, more heavily taxed, sport-centric online market — even if they disagree on who collects.",
+      "bridge": [
+        {
+          "title": "FY2025/26 GGR (NGB audited)",
+          "value": "R84.46bn (~$5.09bn)",
+          "change": "+13.4% YoY; online betting 66%"
+        },
+        {
+          "title": "Online betting growth carried into FY2026/27 (est.)",
+          "value": "R55.77bn → ~R66–70bn (~$4.0–4.2bn)",
+          "change": "+18–25% (analyst estimate, pre-tax)"
+        },
+        {
+          "title": "Proposed national online tax from FY2027/28 (est.)",
+          "value": "20% × online GGR ≈ R12–14bn (~$0.7–0.85bn)",
+          "change": "all-in burden ~19% → ~39% of GGR"
+        },
+        {
+          "title": "Casino-style content attrition (est.)",
+          "value": "-10% to -25% of betting turnover",
+          "change": "if SCA logic extends beyond Gauteng"
+        }
+      ],
+      "view": "Our base case is that the February 2027 Budget confirms a national online gambling tax but at a rate or structure softer than the 20% headline — a 10–15% national rate, phased, or with partial provincial crediting — because Treasury has acknowledged it must address provincial fiscal implications and constitutional competence, and because a 39% all-in rate on a 4.4%-hold product is visibly a prohibition by other means. Even so, we expect the **effective indirect burden on online operators to roughly double, to 28–35% of GGR, from FY2027/28**. Regulated online betting GGR should still grow in FY2026/27 (**~R66–70bn, ~$4.0–4.2bn, +18–25%**, analyst estimate) on momentum and mobile penetration, then **flatten or dip in FY2027/28** as the tax is passed through in odds and bonuses, casino-style products are withdrawn province by province, and the long tail of ~400 licensed bookmakers consolidates toward a top six. Total market GGR therefore moves from R84.46bn (~$5.09bn) to **~R95–100bn (~$5.7–6.0bn) in FY2026/27** before stalling; land-based casino GGR stays flat around R16–17bn (~$1.0bn). Leverage in the system shifts from operators to the fiscus: provincial plus national gambling taxes rise from R6.45bn (~$389m) to **~R18–22bn (~$1.1–1.3bn)** by FY2027/28 in our base case, with the offshore unlicensed channel the main beneficiary of any over-reach. For B2Tech, the window to establish a licensed, sport-led position at today's tax rate is the next 12 months; the business case must clear a 30%+ GGR tax hurdle, a sponsorship-light acquisition model and a casino-content-free product, and should include an M&A option on sub-scale licensees in 2027–28.",
+      "watch": [
+        "February 2027 Budget: rate, base (online betting vs all remote), stacking vs crediting against provincial tax, any winnings withholding, effective date and provincial revenue-sharing.",
+        "Spread of the Supabets/SCA logic: new CASA litigation or NGB norms-and-standards regulations targeting fixed-odds casino games in the Western Cape, Mpumalanga and Limpopo; provincial legislative amendments.",
+        "Gauteng Gambling Bill to regulate online betting (MEC Maile, 2026/27 budget) and any KZN follow-on — would re-route licensing and tax away from the Western Cape/Mpumalanga model.",
+        "NGB–ARB advertising code outcomes: restrictions on celebrity/athlete endorsement, sport sponsorship and promotional mechanics; any dtic draft regulations on gambling advertising.",
+        "Enforcement against offshore operators (payment blocking, domain blocking, FIC Act actions) — the credibility of the licensed market after a tax rise depends on it.",
+        "FY2026/27 NGB quarterly statistics for the first signs of hold compression, retail attrition and Gauteng's audited online split; H1-2027 results from Super Group (Betway) and Sun International (SunBet) for margin pass-through."
+      ]
+    },
+    "confidence": "MEDIUM",
+    "confidenceNote": "FX: USD/ZAR 16.6 as of 3 Nov 2026 (implied by contemporaneous trade-press conversions of the NGB release — R84.46bn = US$5.09bn; not verified against a SARB fix; Focus GN's 28 Nov piece used ~17.2). Headline FY2025/26 figures (GGR R84,464,936,790; betting R62.16bn; online R55.77bn; casino R16.50bn; LPM R4.26bn; bingo R1.54bn; taxes R6.45bn; turnover R1.76tn/R1,401.57bn) are consistent to the rand across five independent outlets citing the NGB's 3 Nov 2026 audited statistics and Annual Report 2025/26, but the NGB PDF itself could not be opened in this research cycle. Not verified / n/a: FY2025/26 provincial GGR split (FY2024/25 used), FY2025/26 licence counts (2024–25 figures used), current Gauteng and Western Cape fee schedules, the Western Cape bookmaker tax mechanics (sources conflict: 6.5% of GGR vs 3%+3% on winning bets), lottery sales, and any official payments-mix data (payments section is analyst knowledge). FY2024/25 GGR appears as R74.50bn (audited stats, used here) and R74.86bn (NGB AR/RG Summit presentation). All forward figures are analyst estimates.",
+    "sources": [
+      {
+        "label": "NGB — National Gambling Statistics, FY ending 31 March 2026 (audited, published 3 Nov 2026) — primary release [listing page; PDF located, not opened]",
+        "kind": "primary",
+        "url": "https://www.ngb.org.za/industry-performance/national-statistics/"
+      },
+      {
+        "label": "NGB — National Gambling Statistics FY2025/26 PDF (3 Nov 2026)",
+        "kind": "primary",
+        "url": "https://www.ngb.org.za/wp-content/uploads/2026/11/National-Gambling-Statistics-Financial-Year-Ending-31-March-2026-03-November-2026.pdf"
+      },
+      {
+        "label": "NGB — Annual Report 2025/26 (published 1 Oct 2026)",
+        "kind": "primary",
+        "url": "https://www.ngb.org.za/wp-content/uploads/2026/10/NGB_Annual-Report-2026_Web_011026.pdf"
+      },
+      {
+        "label": "NGB — Annual Reports page",
+        "kind": "primary",
+        "url": "https://www.ngb.org.za/strategic-intent/annual-reports/"
+      },
+      {
+        "label": "NGB — Gambling Sector Performance in South Africa FY2024/25 summary report (provincial and online/retail splits)",
+        "kind": "primary",
+        "url": "https://www.ngb.org.za/wp-content/uploads/2026/04/Summary-Gambling-Sector-Performance-FY2024-25.pdf"
+      },
+      {
+        "label": "NGB — Annual Report 2024/25 (via dtic)",
+        "kind": "primary",
+        "url": "https://www.thedtic.gov.za/wp-content/uploads/NGB-Annual-report-24-25.pdf"
+      },
+      {
+        "label": "NGB — Racing and Betting sector page (bookmaker/tote counts, FY2023/24)",
+        "kind": "primary",
+        "url": "https://www.ngb.org.za/industry-performance/sectors/betting/"
+      },
+      {
+        "label": "NGB — homepage news: NGB–ARB advertising partnership (23 Sep 2026); Board appointment (12 Oct 2026); Responsible Gambling Month (12 Nov 2026)",
+        "kind": "primary",
+        "url": "https://www.ngb.org.za/"
+      },
+      {
+        "label": "NGB acting CEO — Responsible Gambling Summit presentation, FY2024/25 industry performance (Nov 2025)",
+        "kind": "primary",
+        "url": "https://responsiblegamblingsummit.org.za/wp-content/uploads/2025/11/RG-Summit-Presentation-ACEO.pdf"
+      },
+      {
+        "label": "National Treasury — Discussion paper: The Case for a National Online Gambling Tax (25 Nov 2025)",
+        "kind": "primary",
+        "url": "https://www.treasury.gov.za/comm_media/press/2025/Discussion%20Paper%20-%20National%20Gambling%20Tax.pdf"
+      },
+      {
+        "label": "Supreme Court of Appeal — Portapa (Pty) Ltd t/a Supabets v Casino Association of SA; Gauteng Gambling Board v CASA [2025] ZASCA 158 (21 Oct 2025)",
+        "kind": "primary",
+        "url": "https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/98-judgements-2025/4539-portapa-pty-limited-t-a-supabets-and-others-v-casino-association-of-south-africa-and-another-and-the-gauteng-gambling-board-v-casino-association-of-south-africa-v-portaba-pty-ltd-t-a-supabets-and-others-182-2024-215-2024-2025-zasca-158-21-october-2025?Itemid=0"
+      },
+      {
+        "label": "North West Gambling Board — NGB press release on forfeiture of unlawful winnings (Apr 2026)",
+        "kind": "primary",
+        "url": "https://www.nwgb.co.za/illegal-gambling-could-cost-you-everything-ngb-warns-the-public-as-millions-in-unlawful-winnings-are-forfeited/"
+      },
+      {
+        "label": "Focus Gaming News Africa — Online betting drives South Africa's US$4.90bn gambling revenue in 2025/26 (28 Nov 2026) [lead]",
+        "kind": "secondary",
+        "url": "https://focusgn.com/africa/south-africa-gambling-revenue-2025-26-online-betting"
+      },
+      {
+        "label": "Find More Africa — NGB records R1.76 trillion gambling turnover (30 Nov 2026) [lead]",
+        "kind": "secondary",
+        "url": "https://findmoreafrica.com/ngb-reports-gambling-turnover/"
+      },
+      {
+        "label": "GroundUp / The Outlier — Betting turnover rises to R1.4-trillion (20 Nov 2026)",
+        "kind": "secondary",
+        "url": "https://groundup.org.za/article/betting-turnover-rises-to-r14-trillion/"
+      },
+      {
+        "label": "Daily Maverick — South Africa can't win a bet against online gambling (15 Nov 2026)",
+        "kind": "secondary",
+        "url": "https://www.dailymaverick.co.za/article/2026-11-15-south-africa-cant-win-a-bet-against-online-gambling/"
+      },
+      {
+        "label": "Polity / Whitesmans Attorneys — New gambling figures put Treasury's proposed 20% tax under scrutiny (29 Oct 2026)",
+        "kind": "secondary",
+        "url": "https://www.polity.org.za/article/new-gambling-figures-put-treasurys-proposed-20-tax-under-scrutiny-2026-10-29"
+      },
+      {
+        "label": "The Citizen — New gambling figures put National Treasury's proposed 20% tax under scrutiny (Oct 2026)",
+        "kind": "secondary",
+        "url": "https://www.citizen.co.za/business/new-gambling-figures-put-national-treasurys-proposed-20-tax-under-scrutiny/"
+      },
+      {
+        "label": "BrightSideOfNews / iGaming Times — South Africa gambling revenue hits R84.5 billion (Nov 2026)",
+        "kind": "secondary",
+        "url": "https://brightsideofnews.com/gambling/south-africa-gambling-revenue-r84-billion-2025-26/"
+      },
+      {
+        "label": "Focus Gaming News — Proposed gambling tax could push operator burden to 40% (Nov 2026)",
+        "kind": "secondary",
+        "url": "https://focusgn.com/africa/south-africa-online-gambling-tax-2"
+      },
+      {
+        "label": "Focus Gaming News — Bookmakers challenge 20% gambling tax at Treasury workshop (Nov 2026)",
+        "kind": "secondary",
+        "url": "https://focusgn.com/africa/south-africa-online-gambling-tax-treasury"
+      },
+      {
+        "label": "Focus Gaming News — Western Cape gambling tax hits US$72.9m, Jan–Jul 2026 (WCGRB data)",
+        "kind": "secondary",
+        "url": "https://focusgn.com/africa/south-africas-western-cape-gambling-tax"
+      },
+      {
+        "label": "Focus Gaming News — How mobile betting reshaped Africa's gambling industry (H2GC, GCI, bookmaker counts)",
+        "kind": "secondary",
+        "url": "https://focusgn.com/africa/africa-gambling-industry-transformation"
+      },
+      {
+        "label": "Daily Investor — New national tax coming to South Africa in 2027 (MTBPS, Axelson quotes)",
+        "kind": "secondary",
+        "url": "https://dailyinvestor.com/finance/161051/new-national-tax-coming-to-south-africa-in-2027/"
+      },
+      {
+        "label": "Daily Investor — New national 20% tax under siege",
+        "kind": "secondary",
+        "url": "https://dailyinvestor.com/finance/163799/new-national-20-tax-under-siege/"
+      },
+      {
+        "label": "Business Explainer — Proposed gambling tax not a done deal (Lurie; MTBPS 21 Oct 2026)",
+        "kind": "secondary",
+        "url": "https://businessexplainer.co.za/finance-2/2026/11/02/proposed-gambling-tax-not-a-done-deal/"
+      },
+      {
+        "label": "Werksmans — SCA clarifies boundaries between casino and bookmaker licences in Gauteng",
+        "kind": "secondary",
+        "url": "https://werksmans.com/supreme-court-of-appeal-clarifies-boundaries-between-casino-and-bookmaker-licences-in-the-gauteng-province/"
+      },
+      {
+        "label": "iGaming Afrika — NGB welcomes SCA ruling (NGB statement 29 Oct 2025)",
+        "kind": "secondary",
+        "url": "https://igamingafrika.com/national-gambling-board-welcomes-the-supreme-court-of-appeal-ruling-on-the-bookmakers-offering-roulette-games-and-casino-games/"
+      },
+      {
+        "label": "BusinessTech — Court ruling brings big changes for gambling in South Africa",
+        "kind": "secondary",
+        "url": "https://businesstech.co.za/news/government/841354/court-ruling-brings-big-changes-for-gambling-in-south-africa/"
+      },
+      {
+        "label": "MyBroadband — Gauteng to amend Gambling Bill to regulate online betting (MEC Maile, 2026/27 budget)",
+        "kind": "secondary",
+        "url": "https://mybroadband.co.za/news/government/632915-online-gambling-shift-coming-to-south-africas-richest-province.html"
+      },
+      {
+        "label": "Econ3x3 — A national tax on online betting in South Africa (provincial rate ranges)",
+        "kind": "secondary",
+        "url": "https://www.econ3x3.org/articles/national-tax-online-betting-south-africa/"
+      },
+      {
+        "label": "iGaming Business — South Africa gambling revenue ZAR75bn in FY2024/25; parliamentary committee (Oct 2025)",
+        "kind": "secondary",
+        "url": "https://igamingbusiness.com/finance/south-africa-gambling-revenue-black-market-2025/"
+      },
+      {
+        "label": "SiGMA — NGB pushes for more consistent gambling regulation (CEO Dukwana interview, Oct 2026)",
+        "kind": "secondary",
+        "url": "https://sigma.world/news/ngb-pushes-for-more-consistent-gambling-regulation-in-sa/"
+      },
+      {
+        "label": "SiGMA — South Africa's turnover hits $86bn amid online betting surge (FY2024/25)",
+        "kind": "secondary",
+        "url": "https://sigma.world/news/south-africas-turnover-hits-86-billion-amid-online-betting-surge/"
+      },
+      {
+        "label": "Casino.com — Betting revenue rose 390% in four years (Treasury paper figures)",
+        "kind": "secondary",
+        "url": "https://www.casino.com/news/financial/south-africas-betting-revenue-rose-390-in-four-years-now-a-tax-is-coming/"
+      },
+      {
+        "label": "GamblingMaps — How to get a licence in South Africa (provincial fee/tax schedules)",
+        "kind": "secondary",
+        "url": "https://gamblingmaps.org/map/regulations/south-africa/for-operators/how-to-get-a-license"
+      },
+      {
+        "label": "Vantegris — South Africa gaming licence guide (Western Cape/Gauteng tax mechanics)",
+        "kind": "secondary",
+        "url": "https://vantegris.com/services/south-africa/licenses/gambling-licenses/"
+      },
+      {
+        "label": "Track360 — South Africa online gambling operator playbook 2026 (compliance cadence, provincial rates)",
+        "kind": "secondary",
+        "url": "https://track360.io/blog/south-africa-online-gambling-operator-affiliate-launch-2026"
+      },
+      {
+        "label": "ResearchGate — South Africa's Gambling Sector: Profiling and Revenue-Model Alignment (2026)",
+        "kind": "secondary",
+        "url": "https://www.researchgate.net/publication/407437229_South_Africa's_Gambling_Sector_Profiling_and_Revenue-Model_Alignment"
+      },
+      {
+        "label": "Wikipedia — Sun International (38 operating casinos; interests in 11)",
+        "kind": "secondary",
+        "url": "https://en.wikipedia.org/wiki/Sun_International"
+      }
+    ],
+    "docType": "regulator"
+  }
+}

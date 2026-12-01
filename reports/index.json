@@ -6953,5 +6953,359 @@
     "releaseDate": "23 Nov 2026",
     "model": "claude-fable-5-1",
     "costUsd": 4.92
+  },
+  {
+    "key": "foxwoods resort casino|OCTOBER 2026",
+    "attempts": 1,
+    "lastAttempt": "2026-12-01T03:20:43.489Z",
+    "status": "done",
+    "error": null,
+    "type": "company",
+    "slug": "FOXWOODS-RESORT-CASINO-OCTOBER-2026",
+    "published": "2026-12-01",
+    "company": {
+      "name": "Foxwoods Resort Casino",
+      "ticker": "",
+      "exchange": ""
+    },
+    "period": "OCTOBER 2026",
+    "verdict": "A soft October. Foxwoods' only mandated disclosure — slot win — fell 8.9% YoY to $28.6m (−5.3% MoM), the weakest year-on-year print of 2026, against an unusually high-hold October 2025 base (8.98%) and despite a favourable calendar (five Saturdays vs four). The offset sits off-property: the Mashantucket Pequot/DraftKings online skin took #1 in a record $65.7m Connecticut iGaming month. With no EBITDA, cash-flow or debt disclosure from the tribal enterprise, this is a volume-and-luck read, not an earnings read.",
+    "kpis": [
+      {
+        "label": "Slot win (GGR), Oct-26",
+        "value": "$28.6m",
+        "delta": "−8.9% YoY vs $31.4m (DCP unrounded $31.35m: −8.8%)",
+        "dir": "down"
+      },
+      {
+        "label": "Slot win, MoM",
+        "value": "$28.6m vs $30.2m",
+        "delta": "−5.3% vs Sep-26; 2nd straight decline from Aug peak ($34.1m)",
+        "dir": "down"
+      },
+      {
+        "label": "State slot contribution (25%)",
+        "value": "$7.2m",
+        "delta": "−$0.6m YoY (−8.2%); Jul–Oct FY27 YTD ~$31.6m",
+        "dir": "down"
+      },
+      {
+        "label": "Jackpots paid (hand-pays)",
+        "value": "$20.3m / 2,866",
+        "delta": "vs >$19m / >2,600 in Sep-26; $21m+ / 3,106 in Aug-26",
+        "dir": "up"
+      },
+      {
+        "label": "CT iGaming share — DraftKings/MPTN skin",
+        "value": "50.4% (#1)",
+        "delta": "Record CT market $65.7m GGR, +18% YoY; DK led for only 2nd time in 12 months",
+        "dir": "up"
+      },
+      {
+        "label": "Foxwoods share of CT slot win",
+        "value": "41.3% (Sep-26)",
+        "delta": "Oct-26 n/a (Mohegan not yet posted); Oct-25 42.7%; Jul–Sep-26 42.0%",
+        "dir": "flat"
+      }
+    ],
+    "confidence": "MEDIUM",
+    "releaseDate": "25 Nov 2026 (Foxwoods release for month ended 31 Oct 2026; DCP data basis)",
+    "model": "claude-fable-5-1",
+    "costUsd": 4.19
+  },
+  {
+    "key": "absa bank kenya|9M 2026",
+    "attempts": 1,
+    "lastAttempt": "2026-12-01T03:35:53.876Z",
+    "status": "done",
+    "error": null,
+    "type": "company",
+    "slug": "ABSA-9M-2026",
+    "published": "2026-12-01",
+    "company": {
+      "name": "Absa Bank Kenya PLC",
+      "ticker": "ABSA",
+      "exchange": ""
+    },
+    "period": "9M 2026",
+    "verdict": "A quarter of two stories: the balance sheet is compounding (net loans +10.6% YoY to KES 342.5bn / ~$2.66bn, deposits +7.2% QoQ, assets through KES 600bn) and the credit book is cleaner (NPL ratio 9.8%), but the P&L is not — 9M-26 group PAT fell 9.6% to KES 15.29bn (~$119m) on revenue −3.9%, a 460bps cost-to-income deterioration to 42.2% and a Q3 provision step-up, making Absa the only large NSE-listed bank shrinking earnings in a year when seven peers grew 7–32%. Management's \"strongest revenue quarter of 2026\" framing is accurate (Q3 revenue KES 15.40bn / ~$119m, +4.9% QoQ; NII up for a third straight quarter), but Q3 PAT of KES 4.76bn (~$37m) was the weakest quarter since at least Q1-25 and a lower effective tax rate (26.0% vs 30.1%) masked a 14.7% PBT decline.",
+    "kpis": [
+      {
+        "label": "9M-26 group PAT",
+        "value": "KES 15.29bn (~$119m)",
+        "delta": "−9.6% YoY (9M-25: KES 16.92bn / ~$131m); EPS KES 2.82 (~$0.022) −9.3%",
+        "dir": "down"
+      },
+      {
+        "label": "9M-26 total operating income",
+        "value": "KES 44.73bn (~$347m)",
+        "delta": "−3.9% YoY; Q3 standalone KES 15.40bn (~$119m) +4.9% QoQ",
+        "dir": "down"
+      },
+      {
+        "label": "Cost-to-income (ex-provisions)",
+        "value": "42.2%",
+        "delta": "+460bps YoY (37.6%); Q3 standalone 44.1%, Q1 38.9%",
+        "dir": "up"
+      },
+      {
+        "label": "Annualised ROE (reported)",
+        "value": "19.9%",
+        "delta": "vs ~24% in 9M-25 and 20.3% in Q1-26",
+        "dir": "down"
+      },
+      {
+        "label": "NPL ratio (bank, CBK basis)",
+        "value": "9.8%",
+        "delta": "gross NPLs −17.5% YoY to KES 36.57bn (~$283m); 13.0% at Jun-25, industry 13.9%",
+        "dir": "down"
+      },
+      {
+        "label": "Net customer loans",
+        "value": "KES 342.5bn (~$2.66bn)",
+        "delta": "+10.6% YoY, +3.8% QoQ; deposits KES 408.0bn (~$3.16bn) +6.2% YoY",
+        "dir": "up"
+      }
+    ],
+    "confidence": "MEDIUM",
+    "releaseDate": "26 Nov 2026 (board-approved unaudited results; press release dated 27 Nov 2026)",
+    "model": "claude-fable-5-1",
+    "costUsd": 6.69
+  },
+  {
+    "key": "juris|ontario|OCTOBER 2026",
+    "attempts": 1,
+    "lastAttempt": "2026-12-01T03:53:21.312Z",
+    "status": "done",
+    "error": null,
+    "type": "jurisdiction",
+    "slug": "ONTARIO-OCTOBER-2026",
+    "published": "2026-12-01",
+    "company": {
+      "name": "Ontario",
+      "ticker": "",
+      "exchange": ""
+    },
+    "period": "OCTOBER 2026",
+    "verdict": "October 2026 was the largest month in the history of Ontario's regulated private iGaming market: C$10.67bn (~$7.47bn) of cash wagers (+15.3% YoY, first month above C$10bn) and C$450.5m (~$315m) of NAGGR (+22.4% YoY), with online casino supplying 80% of revenue and sportsbook hold expanding to 6.5%. The fiscal regime is stable and operator-friendly (20% of adjusted GGR to iGaming Ontario, C$100,000 per site per year, no turnover tax), but political risk has pivoted to advertising: on 24–25 November the Premier called the ad volume \"out of control\" and ordered a cabinet review. For an operator, Ontario is a large, casino-led, open-licence market with 48 competitors — attractive economics, tightening marketing room.",
+    "kpis": [
+      {
+        "label": "Cash wagers (Oct-26)",
+        "value": "C$10.67bn (~$7.47bn)",
+        "delta": "+9.9% MoM / +15.3% YoY — record",
+        "dir": "up"
+      },
+      {
+        "label": "NAGGR (Oct-26)",
+        "value": "C$450.5m (~$315m)",
+        "delta": "+8.2% MoM / +22.4% YoY — record",
+        "dir": "up"
+      },
+      {
+        "label": "Blended hold (NAGGR ÷ wagers)",
+        "value": "4.22%",
+        "delta": "+24bp YoY (Oct-25: 3.98%)",
+        "dir": "up"
+      },
+      {
+        "label": "Active player accounts",
+        "value": "1.47m",
+        "delta": "+4.0% MoM / +14.2% YoY (not unique players)",
+        "dir": "up"
+      },
+      {
+        "label": "ARPPA (monthly NAGGR per active account)",
+        "value": "C$306 (~$214)",
+        "delta": "+4.1% MoM / +7.0% YoY",
+        "dir": "up"
+      },
+      {
+        "label": "Registered operators / gaming sites",
+        "value": "48 / 83",
+        "delta": "iGO directory as of 6 Nov 2026 (secondary sources cited 49/84 in Sep-26)",
+        "dir": "flat"
+      }
+    ],
+    "confidence": "MEDIUM",
+    "releaseDate": "25 Nov 2026",
+    "model": "claude-fable-5-1",
+    "costUsd": 4.12
+  },
+  {
+    "key": "juris|south africa|2025/26",
+    "attempts": 1,
+    "lastAttempt": "2026-12-01T04:07:38.177Z",
+    "status": "done",
+    "error": null,
+    "type": "jurisdiction",
+    "slug": "SOUTH-AFRICA-2025-26",
+    "published": "2026-12-01",
+    "company": {
+      "name": "South Africa",
+      "ticker": "",
+      "exchange": ""
+    },
+    "period": "2025/26",
+    "verdict": "South Africa is now a R84.46bn (~$5.09bn) GGR market growing 13.4% a year, and it is structurally an online sportsbook market: online betting alone is R55.77bn (~$3.36bn), 66% of all regulated GGR, growing 25% while casinos (-0.9%), bingo (-10.7%) and retail betting (-15%) shrink or stall. The commercial engine is a provincial licensing arbitrage (Western Cape and Mpumalanga bookmaker licences used to sell \"fixed-odds\" casino-style games nationally) that the October 2025 SCA ruling has begun to close in Gauteng, and the economics are about to be reset by Treasury's proposed 20% national tax on online GGR (final design in the February 2027 Budget), which would take the all-in burden from ~19% to ~39% of GGR. Enter only with a tax-shocked P&L and a provincial-licensing strategy that survives a casino-content clampdown.",
+    "kpis": [
+      {
+        "label": "Total GGR FY2025/26",
+        "value": "R84.46bn (~$5.09bn)",
+        "delta": "+13.4% YoY (R74.50bn)",
+        "dir": "up"
+      },
+      {
+        "label": "Online betting GGR",
+        "value": "R55.77bn (~$3.36bn)",
+        "delta": "+25.4% YoY; 66% of total GGR",
+        "dir": "up"
+      },
+      {
+        "label": "Total turnover (stakes)",
+        "value": "R1.76tn (~$106bn)",
+        "delta": "+17.3% YoY; betting R1.40tn (+24.5%)",
+        "dir": "up"
+      },
+      {
+        "label": "Provincial gambling taxes & levies",
+        "value": "R6.45bn (~$389m)",
+        "delta": "+10.9% YoY; 7.6% of GGR",
+        "dir": "up"
+      },
+      {
+        "label": "Casino GGR",
+        "value": "R16.50bn (~$0.99bn)",
+        "delta": "-0.9% YoY; 19.5% of GGR",
+        "dir": "down"
+      },
+      {
+        "label": "Proposed national online tax",
+        "value": "20% of online GGR (~R11.2bn / ~$0.67bn on FY26 base)",
+        "delta": "Final design Feb 2027 Budget",
+        "dir": "up"
+      }
+    ],
+    "confidence": "MEDIUM",
+    "releaseDate": "3 Nov 2026 (NGB audited National Gambling Statistics, FY ending 31 Mar 2026; NGB Annual Report 2025/26 published 1 Oct 2026)",
+    "model": "claude-fable-5-1",
+    "costUsd": 4.47
+  },
+  {
+    "key": "juris|six markets incl united kingdom and netherlands|2025/2026",
+    "attempts": 1,
+    "lastAttempt": "2026-12-01T04:22:16.323Z",
+    "status": "done",
+    "error": null,
+    "type": "jurisdiction",
+    "slug": "SIX-MARKETS-INCL-UNITED-KINGDOM-AND-NETHERLANDS-2025-2026",
+    "published": "2026-12-01",
+    "company": {
+      "name": "Six markets incl. United Kingdom and Netherlands",
+      "ticker": "",
+      "exchange": ""
+    },
+    "period": "2025/2026",
+    "verdict": "An industry-funded Regulus/WGBA study sizes unlicensed online gambling at >$14bn, or 24% of ~$57bn of online demand, across the US, UK, Netherlands, Brazil, South Africa and Australia in 2025, and blames product bans, affordability friction and GGR-based tax rises. The only regulator-verified half of that argument is the Netherlands: a 30.5%→37.8% tax rise delivered +€2m (~$2m) in 2025 against a +€108m (~$124m) target while legal online BSR fell ~18% and money channelisation sank to 49% before recovering to 59%. The UK is now running the same experiment at 40% Remote Gaming Duty — for an operator the read-across is that regulated-market unit economics in high-tax Europe are deteriorating faster than black-market share is rising, and that product breadth (South Africa) rather than tax is the lever that actually channels demand.",
+    "kpis": [
+      {
+        "label": "Six-market unlicensed online GGR 2025",
+        "value": "$14bn+",
+        "delta": "24% of ~$57bn online demand (Regulus/WGBA est.)",
+        "dir": "up"
+      },
+      {
+        "label": "US unlicensed online 2025",
+        "value": "$8.8bn",
+        "delta": "23% of online spend; ~$9.0bn 2026E",
+        "dir": "up"
+      },
+      {
+        "label": "UK unlicensed online",
+        "value": "$0.5bn (2025)",
+        "delta": "→ $1.1bn 2026E → $2.4bn 2027E (19% of demand)",
+        "dir": "up"
+      },
+      {
+        "label": "NL money channelisation (Ksa)",
+        "value": "59% (H1-26)",
+        "delta": "from 49% H1-25 and 54% H2-25; players 94%",
+        "dir": "up"
+      },
+      {
+        "label": "NL legal online BSR FY25",
+        "value": "€1.20bn (~$1.38bn)",
+        "delta": "−18% YoY; H1-26 €670m (~$771m) +11% HoH",
+        "dir": "down"
+      },
+      {
+        "label": "NL tax uplift vs plan",
+        "value": "+€2m (~$2m) 2025",
+        "delta": "vs +€108m target; 2026E +€57m vs +€216m",
+        "dir": "down"
+      }
+    ],
+    "confidence": "MEDIUM",
+    "releaseDate": "26 Nov 2026 (WGBA/Regulus 'Black markets in gambling' report, Geneva); Ksa market data 29 Oct 2026; Ksa/Fin tax monitor 23 Jun 2026",
+    "model": "claude-fable-5-1",
+    "costUsd": 4.29
+  },
+  {
+    "key": "juris|new hampshire|9M 2026",
+    "attempts": 1,
+    "lastAttempt": "2026-12-01T04:36:20.412Z",
+    "status": "done",
+    "error": null,
+    "type": "jurisdiction",
+    "slug": "NEW-HAMPSHIRE-9M-2026",
+    "published": "2026-12-01",
+    "company": {
+      "name": "New Hampshire",
+      "ticker": "",
+      "exchange": ""
+    },
+    "period": "9M 2026",
+    "verdict": "New Hampshire's charitable-casino market is compounding at ~35% with calendar-9M 2026 gaming revenue of $392.7m already matching all of 2025 ($403.2m), driven almost entirely by the 2025 switch from historical horse racing (HHR) to video lottery terminals (VLTs). The prize is real but access is narrow: facility licences are effectively closed, sports betting is a DraftKings monopoly to mid-2028, online casino is not legal, and the political debate has shifted from expansion to oversight of where the charity money goes.",
+    "kpis": [
+      {
+        "label": "9M-26 charitable gaming revenue (GGR)",
+        "value": "$392.7m",
+        "delta": "+35% YoY",
+        "dir": "up"
+      },
+      {
+        "label": "Q3-26 revenue (derived: 9M less H1)",
+        "value": "$141.0m",
+        "delta": "~+31% YoY (AGA: +30.7%)",
+        "dir": "up"
+      },
+      {
+        "label": "Aug-26 monthly revenue",
+        "value": "$47.9m",
+        "delta": "+27.3% YoY",
+        "dir": "up"
+      },
+      {
+        "label": "VLT share of Aug-26 revenue",
+        "value": "57.5%",
+        "delta": "HHR share collapsed to 20.7%",
+        "dir": "up"
+      },
+      {
+        "label": "Charity distributions 9M-26",
+        "value": ">$61m",
+        "delta": "FY25 full year $64m",
+        "dir": "up"
+      },
+      {
+        "label": "Oct-26 sports betting GGR (DraftKings)",
+        "value": "$10.9m",
+        "delta": "+15.5% YoY; handle $93.5m",
+        "dir": "up"
+      }
+    ],
+    "confidence": "MEDIUM",
+    "releaseDate": "Late Nov 2026 (NH Lottery & Gaming Commission ICD \"September 2026 Gaming Revenue Report\"; Gaming Intelligence coverage 1 Dec 2026)",
+    "model": "claude-fable-5-1",
+    "costUsd": 2.76
   }
 ]
