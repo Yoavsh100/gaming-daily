@@ -775,7 +775,8 @@
     "authority": null,
     "period": "OCTOBER 2026",
     "urls": [
-      "https://www.gamingintelligence.com/finance/239112-iowa-posts-sports-betting-fall-of-2-in-october/"
+      "https://www.gamingintelligence.com/finance/239112-iowa-posts-sports-betting-fall-of-2-in-october/",
+      "https://www.gamingintelligence.com/markets/north-america/239231-iowa-casinos-post-6-revenue-fall-in-october/"
     ],
     "seen": "2026-11-30"
   },
@@ -799,7 +800,8 @@
     "authority": "Nevada Gaming Control Board",
     "period": "OCTOBER 2026",
     "urls": [
-      "https://focusgn.com/nevada-gaming-revenue-strip-growth"
+      "https://focusgn.com/nevada-gaming-revenue-strip-growth",
+      "https://www.yogonet.com/international/news/2026/12/01/127557-nevada-gaming-revenue-rises-352-in-october-as-las-vegas-strip-gains-732-"
     ],
     "seen": "2026-12-01"
   },
@@ -810,7 +812,74 @@
     "authority": null,
     "period": "OCTOBER 2026",
     "urls": [
-      "https://www.gamblinginsider.com/news/208344/alberta-igaming-revenue-october-2026-online-casino-growth"
+      "https://www.gamblinginsider.com/news/208344/alberta-igaming-revenue-october-2026-online-casino-growth",
+      "https://www.gamingintelligence.com/finance/239266-alberta-igaming-revenue-nears-c100-million-in-october/"
+    ],
+    "seen": "2026-12-01"
+  },
+  {
+    "key": "juris|brazil|OCTOBER 2026",
+    "type": "jurisdiction",
+    "market": "Brazil",
+    "authority": "Blask",
+    "period": "OCTOBER 2026",
+    "urls": [
+      "https://www.thegamblest.com/brazil-drops-to-32nd-in-blasks-global-igaming-demand-ranking-after-betting-ban/"
+    ],
+    "seen": "2026-12-01"
+  },
+  {
+    "key": "juris|macau|NOVEMBER 2026",
+    "type": "jurisdiction",
+    "market": "Macau",
+    "authority": "DICJ",
+    "period": "NOVEMBER 2026",
+    "urls": [
+      "https://www.yogonet.com/international/news/2026/12/01/127573-macau-casino-revenue-falls-11-in-november-extending-decline-to-six-months"
+    ],
+    "seen": "2026-12-01"
+  },
+  {
+    "key": "juris|rhode island|OCTOBER 2026",
+    "type": "jurisdiction",
+    "market": "Rhode Island",
+    "authority": null,
+    "period": "OCTOBER 2026",
+    "urls": [
+      "https://www.gamingintelligence.com/finance/239341-rhode-island-igaming-wagers-near-150-million-in-october/"
+    ],
+    "seen": "2026-12-01"
+  },
+  {
+    "key": "juris|south dakota|OCTOBER 2026",
+    "type": "jurisdiction",
+    "market": "South Dakota",
+    "authority": null,
+    "period": "OCTOBER 2026",
+    "urls": [
+      "https://www.gamingintelligence.com/finance/239285-south-dakota-gambling-turnovers-falls-to-154-2-million-in-october/"
+    ],
+    "seen": "2026-12-01"
+  },
+  {
+    "key": "juris|new hampshire|OCTOBER 2026",
+    "type": "jurisdiction",
+    "market": "New Hampshire",
+    "authority": null,
+    "period": "OCTOBER 2026",
+    "urls": [
+      "https://www.gamingintelligence.com/finance/239270-new-hampshire-sports-betting-shows-3-growth-in-october/"
+    ],
+    "seen": "2026-12-01"
+  },
+  {
+    "key": "juris|illinois|9M 2026",
+    "type": "jurisdiction",
+    "market": "Illinois",
+    "authority": null,
+    "period": "9M 2026",
+    "urls": [
+      "https://www.gamingintelligence.com/finance/239153-illinois-sports-betting-nears-11-billion-in-9m-2026/"
     ],
     "seen": "2026-12-01"
   }
