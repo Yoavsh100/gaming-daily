@@ -7307,5 +7307,313 @@
     "releaseDate": "Late Nov 2026 (NH Lottery & Gaming Commission ICD \"September 2026 Gaming Revenue Report\"; Gaming Intelligence coverage 1 Dec 2026)",
     "model": "claude-fable-5-1",
     "costUsd": 2.76
+  },
+  {
+    "key": "juris|nevada|OCTOBER 2026",
+    "attempts": 1,
+    "lastAttempt": "2026-12-02T11:26:42.244Z",
+    "status": "failed",
+    "error": "seg.narrative is not iterable",
+    "type": "jurisdiction",
+    "company": {
+      "name": "Nevada",
+      "ticker": ""
+    },
+    "period": "OCTOBER 2026"
+  },
+  {
+    "key": "juris|alberta|OCTOBER 2026",
+    "attempts": 1,
+    "lastAttempt": "2026-12-02T11:39:58.875Z",
+    "status": "done",
+    "error": null,
+    "type": "jurisdiction",
+    "slug": "ALBERTA-OCTOBER-2026",
+    "published": "2026-12-02",
+    "company": {
+      "name": "Alberta",
+      "ticker": "",
+      "exchange": ""
+    },
+    "period": "OCTOBER 2026",
+    "verdict": "Four months after opening, Alberta's commercial iGaming market is already running at ~C$1.2bn (~$834m) annualised NAGGR — C$99.0m (~$69.5m) in October, +76% MoM on 30 operators/51 sites and 546k active accounts — with per-capita revenue ~72% of Ontario's. The rules (open registration, 20% share plus 3% carve-outs ≈22.4% of adjusted GGR, Ontario-style RG and ad standards) are commercially attractive, but the political mood on advertising is turning, Play Alberta is up for sale, and the fiscal base (adjusted GGR) remains undisclosed.",
+    "kpis": [
+      {
+        "label": "NAGGR (Oct-26)",
+        "value": "C$99.0m (~$69.5m)",
+        "delta": "+75.8% MoM vs C$56.3m",
+        "dir": "up"
+      },
+      {
+        "label": "Implied wagers",
+        "value": "~C$2.2bn (~$1.54bn)",
+        "delta": "+72% MoM (NAGGR ÷ 4.5% hold)",
+        "dir": "up"
+      },
+      {
+        "label": "Active player accounts",
+        "value": "545,931",
+        "delta": "+36.8% MoM (not unique)",
+        "dir": "up"
+      },
+      {
+        "label": "ARPPA",
+        "value": "C$181 (~$127)",
+        "delta": "+28% MoM; 59% of Ontario's C$306",
+        "dir": "up"
+      },
+      {
+        "label": "Active operators / sites",
+        "value": "30 / 51",
+        "delta": "+6 operators MoM; 15 at launch",
+        "dir": "up"
+      },
+      {
+        "label": "Hold %",
+        "value": "4.5%",
+        "delta": "+0.1pp MoM; Ontario 4.2%",
+        "dir": "up"
+      }
+    ],
+    "confidence": "MEDIUM",
+    "releaseDate": "c. 27 Nov 2026 (AiGC October 2026 Market Performance Report — first single-month release)",
+    "model": "claude-fable-5-1",
+    "costUsd": 4.14
+  },
+  {
+    "key": "juris|brazil|OCTOBER 2026",
+    "attempts": 1,
+    "lastAttempt": "2026-12-02T11:52:05.490Z",
+    "status": "done",
+    "error": null,
+    "type": "jurisdiction",
+    "slug": "BRAZIL-OCTOBER-2026",
+    "published": "2026-12-02",
+    "company": {
+      "name": "Brazil",
+      "ticker": "",
+      "exchange": ""
+    },
+    "period": "OCTOBER 2026",
+    "verdict": "October 2026 was the first full month in which Brazil — the largest regulated online betting market in Latin America, with R$36.96bn (~$6.84bn) of GGR in 2025 and R$20.07bn (~$3.72bn) in H1-2026 — had zero licensed fixed-odds supply: MP 1.394/2026 prohibited sports betting and online games nationwide, took 188 licensed brands offline on 6 October and extinguished every federal and state authorisation on 25 October with no refund of the R$30m (~$5.6m) outorga. Demand did not disappear; it migrated — Blask's onshore index fell 99.5% while offshore brands now carry 91% of search demand — and the measure's fate now rests on a Congress that has not even installed the joint committee (deadline 4 March 2027) and an STF that has frozen all lower-court challenges. For an operator this is a no-go market with real but binary re-opening optionality.",
+    "kpis": [
+      {
+        "label": "Regulated GGR H1-26",
+        "value": "R$20.07bn (~$3.72bn)",
+        "delta": "+15.3% YoY (SPA via LAI)",
+        "dir": "up"
+      },
+      {
+        "label": "Regulated GGR Oct-26",
+        "value": "≈R$0",
+        "delta": "Sites offline from 6 Oct; deposits banned 25 Sep",
+        "dir": "down"
+      },
+      {
+        "label": "Licensed brands",
+        "value": "188 → 0",
+        "delta": "All authorisations extinguished 25 Oct 2026",
+        "dir": "down"
+      },
+      {
+        "label": "Blask demand index Oct-26",
+        "value": "-94.6% MoM",
+        "delta": "Rank 1st → 32nd of 142",
+        "dir": "down"
+      },
+      {
+        "label": "Offshore share of demand",
+        "value": "91%",
+        "delta": "From 5% in Aug-26",
+        "dir": "up"
+      },
+      {
+        "label": "Player balances to refund",
+        "value": "R$1.325bn (~$245m)",
+        "delta": "~26.5m bettors; banks paid 9–14 Oct",
+        "dir": "flat"
+      }
+    ],
+    "confidence": "MEDIUM",
+    "releaseDate": "1 Dec 2026 (lead); primary acts: MP 1.394 of 25 Sep 2026 (DOU Extra-A), MJSP notice 6 Oct 2026, Blask Oct-26 index 18 Nov 2026",
+    "model": "claude-fable-5-1",
+    "costUsd": 5.49
+  },
+  {
+    "key": "juris|macau|NOVEMBER 2026",
+    "attempts": 1,
+    "lastAttempt": "2026-12-02T12:05:26.968Z",
+    "status": "done",
+    "error": null,
+    "type": "jurisdiction",
+    "slug": "MACAU-NOVEMBER-2026",
+    "published": "2026-12-02",
+    "company": {
+      "name": "Macau",
+      "ticker": "",
+      "exchange": ""
+    },
+    "period": "NOVEMBER 2026",
+    "verdict": "Macau's November 2026 casino GGR of MOP 18.77bn (~$2.33bn) fell 11.0% YoY and 13.4% MoM — the sixth consecutive annual decline — leaving Jan–Nov at MOP 227.57bn (~$28.2bn), +0.5%. The market is a closed, six-concession, 100%-land-based oligopoly taxed at an effective 40% of GGR with zero online channel, a near-total gambling-advertising ban from 1 Jan 2027 and a regulator/Beijing axis that is tightening, not loosening. For B2Tech the only door is B2B equipment/ETG supply into a mass-market that is now shrinking; there is no B2C route and none is coming before the concessions expire in 2032.",
+    "kpis": [
+      {
+        "label": "Nov-26 casino GGR",
+        "value": "MOP 18.77bn (~$2.33bn)",
+        "delta": "-11.0% YoY / -13.4% MoM",
+        "dir": "down"
+      },
+      {
+        "label": "Jan–Nov 26 GGR",
+        "value": "MOP 227.57bn (~$28.2bn)",
+        "delta": "+0.5% YoY; 96.4% of MOP 236bn target",
+        "dir": "up"
+      },
+      {
+        "label": "Q3-26 mass baccarat GGR",
+        "value": "MOP 33.61bn (~$4.17bn)",
+        "delta": "-7.9% YoY / -4.4% QoQ",
+        "dir": "down"
+      },
+      {
+        "label": "Q3-26 slot GGR",
+        "value": "MOP 4.09bn (~$0.51bn)",
+        "delta": "+18.8% YoY; 6.8% share",
+        "dir": "up"
+      },
+      {
+        "label": "Gaming tax take Jan–Oct 26",
+        "value": "MOP 81.53bn (~$10.1bn)",
+        "delta": "+5.2% YoY; 88.1% of budget",
+        "dir": "up"
+      },
+      {
+        "label": "Licensed casinos",
+        "value": "20 (6 concessionaires)",
+        "delta": "from 30 after satellite phase-out 31 Dec 25",
+        "dir": "down"
+      }
+    ],
+    "confidence": "MEDIUM",
+    "releaseDate": "1 Dec 2026",
+    "model": "claude-fable-5-1",
+    "costUsd": 3.34
+  },
+  {
+    "key": "juris|rhode island|OCTOBER 2026",
+    "attempts": 1,
+    "lastAttempt": "2026-12-02T12:16:08.646Z",
+    "status": "done",
+    "error": null,
+    "type": "jurisdiction",
+    "slug": "RHODE-ISLAND-OCTOBER-2026",
+    "published": "2026-12-02",
+    "company": {
+      "name": "Rhode Island",
+      "ticker": "",
+      "exchange": ""
+    },
+    "period": "OCTOBER 2026",
+    "verdict": "October 2026 confirms Rhode Island as a tiny, state-run, high-take market whose growth engine is online casino (iGaming wagers +15% YoY to $149.9m), while the single-app sportsbook keeps shrinking (handle −14.7% YoY to $37.3m, online −20%) and only a lucky 10.7% hold lifted GGR +30% to $3.97m. The structural story is the 1 Dec 2026 launch of Bally Bet as the second online sportsbook — the first competitor to IGT since 2019 — against a backdrop of a 51% state revenue share, a constitutional server-location rule, and a Lottery that is openly hostile to the DraftKings/FanDuel-backed push for four to six apps.",
+    "kpis": [
+      {
+        "label": "Sports betting handle (Oct-26)",
+        "value": "$37.3m",
+        "delta": "−14.7% YoY",
+        "dir": "down"
+      },
+      {
+        "label": "Sports betting GGR (Oct-26)",
+        "value": "$3.97m",
+        "delta": "+30.0% YoY",
+        "dir": "up"
+      },
+      {
+        "label": "Sportsbook hold (Oct-26)",
+        "value": "10.66%",
+        "delta": "+3.7pp vs 7.0%",
+        "dir": "up"
+      },
+      {
+        "label": "State share of sports GGR, 51% (Oct-26)",
+        "value": "$2.03m",
+        "delta": "+30.0% YoY",
+        "dir": "up"
+      },
+      {
+        "label": "iGaming wagers (Oct-26)",
+        "value": "$149.9m",
+        "delta": "+15% YoY",
+        "dir": "up"
+      },
+      {
+        "label": "Online sportsbooks live",
+        "value": "2 (from 1 Dec 2026)",
+        "delta": "IGT monopoly ended; Bally Bet added",
+        "dir": "up"
+      }
+    ],
+    "confidence": "MEDIUM",
+    "releaseDate": "c. 1 Dec 2026 (Rhode Island Lottery October 2026 sports book & iGaming monthly data; first relayed by RG.org on 1 Dec 2026 and Gaming Intelligence on 2 Dec 2026)",
+    "model": "claude-fable-5-1",
+    "costUsd": 2.94
+  },
+  {
+    "key": "juris|south dakota|OCTOBER 2026",
+    "attempts": 1,
+    "lastAttempt": "2026-12-02T12:28:44.087Z",
+    "status": "done",
+    "error": null,
+    "type": "jurisdiction",
+    "slug": "SOUTH-DAKOTA-OCTOBER-2026",
+    "published": "2026-12-02",
+    "company": {
+      "name": "South Dakota",
+      "ticker": "",
+      "exchange": ""
+    },
+    "period": "OCTOBER 2026",
+    "verdict": "October 2026 was Deadwood's first down month after four straight YoY gains: handle slipped 0.89% to $154.2m, with slots -1.0% and the tiny retail sportsbook vertical -7.1%, but gross win still rose ~2.4% to ~$15.0m on firmer hold, taxable AGR was $14.29m and the 9% tax yielded $1.29m. The market remains a small, land-based, tourism-driven, low-tax (9% AGR) monopoly town — 22 locations, ~2,800 slots, zero regulated online — running +7.96% YTD on revenue after a record $158.2m CY2025; the bigger statewide pool is video lottery (~$347m LTM net machine income, 50% to the state), and nothing in the rulebook is moving toward statewide mobile or iGaming before a 2028 ballot at the earliest.",
+    "kpis": [
+      {
+        "label": "Deadwood total handle (Oct-26)",
+        "value": "$154.2m",
+        "delta": "-0.89% YoY (Oct-25: $155.55m)",
+        "dir": "down"
+      },
+      {
+        "label": "Gross statistical win (Oct-26)",
+        "value": "~$15.0m",
+        "delta": "+2.4% YoY (slots $13.3m +1.5%; tables $1.4m flat)",
+        "dir": "up"
+      },
+      {
+        "label": "Taxable adjusted gross revenue",
+        "value": "$14.29m",
+        "delta": "after $2.35m free play; 9% tax = $1.29m",
+        "dir": "flat"
+      },
+      {
+        "label": "YTD gaming revenue (Jan–Oct 2026)",
+        "value": "+7.96%",
+        "delta": "vs Jan–Oct 2025; CY2025 record $158.2m",
+        "dir": "up"
+      },
+      {
+        "label": "Sports wagering handle (Oct-26)",
+        "value": "~$0.93m",
+        "delta": "-7.14% YoY (derived from Oct-25 $999.5k)",
+        "dir": "down"
+      },
+      {
+        "label": "Video lottery NMI (statewide, Sep-26)",
+        "value": "$28.3m",
+        "delta": "+6% YoY; LTM $347m",
+        "dir": "up"
+      }
+    ],
+    "confidence": "MEDIUM",
+    "releaseDate": "24 Nov 2026 (SDCG October 2026 Monthly Statistics; trade coverage 1 Dec 2026)",
+    "model": "claude-fable-5-1",
+    "costUsd": 3.52
   }
 ]

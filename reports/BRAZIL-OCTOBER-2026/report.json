@@ -1,0 +1,1481 @@
+{
+  "company": {
+    "name": "Brazil",
+    "ticker": "",
+    "exchange": ""
+  },
+  "period": "OCTOBER 2026",
+  "model": "claude-fable-5-1",
+  "usage": {
+    "input": 3350944,
+    "output": 53135,
+    "searches": 15,
+    "fetches": 10,
+    "uncached": 58,
+    "cacheRead": 3188366,
+    "cacheWrite": 162520,
+    "turns": 1
+  },
+  "prepared": "2 Dec 2026",
+  "report": {
+    "releaseDate": "1 Dec 2026 (lead); primary acts: MP 1.394 of 25 Sep 2026 (DOU Extra-A), MJSP notice 6 Oct 2026, Blask Oct-26 index 18 Nov 2026",
+    "currency": "BRL (R$) — tables in R$ millions unless stated; ~USD alongside at an ASSUMED USD/BRL 5.40 (see confidence note)",
+    "verdict": "October 2026 was the first full month in which Brazil — the largest regulated online betting market in Latin America, with R$36.96bn (~$6.84bn) of GGR in 2025 and R$20.07bn (~$3.72bn) in H1-2026 — had zero licensed fixed-odds supply: MP 1.394/2026 prohibited sports betting and online games nationwide, took 188 licensed brands offline on 6 October and extinguished every federal and state authorisation on 25 October with no refund of the R$30m (~$5.6m) outorga. Demand did not disappear; it migrated — Blask's onshore index fell 99.5% while offshore brands now carry 91% of search demand — and the measure's fate now rests on a Congress that has not even installed the joint committee (deadline 4 March 2027) and an STF that has frozen all lower-court challenges. For an operator this is a no-go market with real but binary re-opening optionality.",
+    "kpis": [
+      {
+        "label": "Regulated GGR H1-26",
+        "value": "R$20.07bn (~$3.72bn)",
+        "delta": "+15.3% YoY (SPA via LAI)",
+        "dir": "up"
+      },
+      {
+        "label": "Regulated GGR Oct-26",
+        "value": "≈R$0",
+        "delta": "Sites offline from 6 Oct; deposits banned 25 Sep",
+        "dir": "down"
+      },
+      {
+        "label": "Licensed brands",
+        "value": "188 → 0",
+        "delta": "All authorisations extinguished 25 Oct 2026",
+        "dir": "down"
+      },
+      {
+        "label": "Blask demand index Oct-26",
+        "value": "-94.6% MoM",
+        "delta": "Rank 1st → 32nd of 142",
+        "dir": "down"
+      },
+      {
+        "label": "Offshore share of demand",
+        "value": "91%",
+        "delta": "From 5% in Aug-26",
+        "dir": "up"
+      },
+      {
+        "label": "Player balances to refund",
+        "value": "R$1.325bn (~$245m)",
+        "delta": "~26.5m bettors; banks paid 9–14 Oct",
+        "dir": "flat"
+      }
+    ],
+    "summary": [
+      "**The market was switched off, not reformed.** Medida Provisória 1.394, published in the DOU (Seção 1, Edição Extra-A) on 25 Sep 2026 and signed by President Lula, Finance Minister Dario Durigan and Justice Minister Wellington César Lima e Silva, prohibits the exploitation, offer, intermediation and advertising of fixed-odds betting — both real sporting events and online games — anywhere in Brazil, expressly including offshore operators serving persons located in Brazil (Art. 1). Other lottery modalities (Caixa and state lotteries) are untouched (Art. 1 §2).",
+      "**What was lost — the regulator's own numbers.** The Secretaria de Prêmios e Apostas (SPA/MF) reported regulated GGR (stakes less prizes, pre-tax) of R$36.96bn (~$6.84bn) for 2025, the first full year under Law 14.790/2023, with 25.2m unique bettors (CPFs) and 100.8m active accounts across 79 reporting companies. SPA data obtained under the access-to-information law show H1-2026 GGR of R$20.07bn (~$3.72bn), +15.3% vs R$17.4bn (~$3.22bn) in H1-2025, at a 92.2% return-to-player — implying ~R$257bn (~$47.6bn) of H1 turnover (derived, not an SPA figure).",
+      "**Growth was already decelerating before the ban.** Q1-2026 GGR was R$7.6bn (~$1.41bn) on 15.2m unique CPFs; June 2026 was the lowest monthly GGR of the regulated era (BNLData/SPA via LAI), so the +15.3% H1 print flatters the exit run-rate. SPA has not yet released Q3-2026 (Jan–Sep) data; it was still owed under an LAI request at end-November.",
+      "**Online penetration and product split.** Fixed-odds in Brazil was effectively 100% online (the .bet.br domain regime; physical channels permitted by Law 14.790 but no material retail network was licensed — SPA did not disclose a channel split). SPA has not published a sports-vs-online-casino GGR split; that figure is n/a. Retail gambling in Brazil is the Caixa lottery network, which continues.",
+      "**Government's own fiscal cost estimate.** The Exposição de Motivos (EM 2114/2026) puts the tax-revenue loss at R$1.541bn (~$285m) for 2026, R$5.150bn (~$954m) for 2027 and R$5.330bn (~$987m) for 2028, plus foregone fiscalisation fees of R$38.4m (~$7.1m) Sep–Dec 2026 and R$115.2m (~$21.3m) in each of 2027 and 2028 (R$268.8m, ~$49.8m, over the triennium). No outorga loss is booked because all licence fees were already paid in full — and are not being refunded.",
+      "**Reported collections were higher than the loss estimate implies.** SPA's 2025 balance said operators paid ~R$8.8bn (~$1.63bn) in taxes Jan–Nov 2025; H1-2026 legal destinations (the 12% of GGR) were R$2.49bn (~$461m), almost identical to the R$2.48bn (~$459m) Receita Federal booked under fixed-odds revenue codes. The gap between ~R$8.8bn/yr reported and ~R$5.2bn/yr of 'loss' is unexplained in the EM — treat the EM figure as a partial-head estimate.",
+      "**The (now dormant) tax regime.** Under Law 14.790/2023 and Law 13.756/2018 Art. 30: 88% of GGR retained by the operator and 12% to statutory destinations (sport, social security, education, tourism, public security, etc.); 15% IRPF on bettors' net annual prizes (Art. 31); ordinary corporate taxes (IRPJ, CSLL, PIS/COFINS, municipal ISS) on operator income; and a monthly Taxa de Fiscalização banded by GGR (Art. 32). The 2025 attempt to lift the 12% to 18% (MP 1.303) lapsed [background, not re-verified in this session].",
+      "**The licensing regime that was extinguished.** Authorisation by SPA/MF for 5 years at a fixed outorga of up to R$30m (~$5.6m) covering up to 3 brands (Art. 12); Brazilian-incorporated entity with a Brazilian shareholder, Sigap reporting, .bet.br domain. SPA's list of 15 Jul 2026 counted 82 companies, 85 authorisations, 188 brands and 185 .bet.br domains. MP Art. 4 extinguished all of them 30 days after publication (25 Oct 2026) 'for public interest', with no right to refund or indemnity; Art. 6 bars any new authorisation and voids pending applications. Just weeks earlier SPA had run consultation 3/2026 (27 Jul–9 Sep) on new authorisation rules — regulatory whiplash of the first order.",
+      "**Shutdown mechanics and refunds.** Deposits were banned from 25 Sep; sites and apps had to go dark 10 days later (6 Oct); open bets voided with full refunds; within 2 days operators had to send CPF-level balance lists to their banks; banks refunded 9–14 Oct; unreturnable sums go to a Caixa account. MJSP reported R$1.325bn (~$245m) still owed to ~26.5m bettors on 6 Oct, 86.2m micro-accounts holding R$0.01–0.99 (R$15.5m, ~$2.9m in total), only one of the 188 licensed sites still online, and a R$200,000/day (~$37k) fine for non-compliance.",
+      "**Enforcement went after supply, platforms and payments at once.** Between 25 Sep and 6 Oct the MJSP CiberLab and SPA sent 13,241 illegal sites for blocking (~1,103/day) and requested removal of 3,552 pages/profiles/channels (1,974 Facebook, 560 Instagram, 900 Telegram, 103 TikTok) reaching ~17.2m users. MP Arts. 19–22 impose a 'duty of care' on internet platforms, app stores and OS vendors, with fines up to 10% of Brazilian group revenue capped at R$50m (~$9.3m) per infraction; Art. 23 lets MF/MJSP order Anatel and CGI.br to block or redirect domains.",
+      "**Payments are the real kill-switch.** Art. 14 forbids banks, payment institutions and payment-arrangement owners (explicitly including instant payments/Pix) from processing fixed-odds transactions; Art. 15 tasks the Banco Central with an electronic data system for rejecting and returning such transfers; Art. 28 allows administrative (non-judicial) forfeiture of blocked funds to the National Public Security Fund. Yet two months in, the Casa Civil could not say how much money had been blocked or how many illegal sites exist (LAI response reported 25 Nov), and clone sites still take Pix.",
+      "**Demand migrated rather than vanished.** Blask's index for Brazil fell 94.6% MoM in October (the steepest drop in a series starting Jan 2016), onshore brands -99.5% vs August, offshore only -6%; offshore now holds 91% of demand (5% in August) and Brazil fell from 1st to 32nd of 142 markets. Betano, Bet365 and Superbet (49% of August demand, Betano 32%) vanished from the ranking; offshore 1win leads with 30%. Category demand: online betting -58%, but online casino, poker and live dealer +2–8% — the casino audience is simply shopping offshore.",
+      "**Illegal supply was already large and is re-branding.** Gaming Compliance International estimates illegal operators held 74% of Brazilian GGR in Q3-2026 before the MP (single source, unverified). Two months after the MP, LegitBet/BNLData identified 525 sites cloning 100 ex-licensed brand names, typically with Pix deposits, CPF-only sign-up, deposit bonuses and 'Fortune/tigrinho' slots. The Federal Police's Narco Azimut III/Oriente operations (24 Nov) traced R$4.3bn (~$796m) through illegal-bet shell structures, with court-ordered blocks of up to R$1.1bn (~$204m) and R$3.2bn (~$593m).",
+      "**Advertising and sponsorship are banned outright.** Art. 16 prohibits all communication, advertising, marketing and sponsorship for fixed-odds in any medium, with removal within 10 days; breaches are 'abusive advertising' under the Consumer Code (Art. 18). Betano suspended its Flamengo master sponsorship on 17 Nov until 31 Mar 2027 at the latest; Flamengo struck >R$600m (~$111m) of contracted 2027–28 shirt revenue from its budget and counts R$1.14bn (~$211m) paid by betting firms to the top-20 clubs in 2025. The FIFA carve-out in Law 15.421/2026 Art. 68 (fixed-odds by FIFA partners at official events — relevant to the 2027 Women's World Cup in Brazil) was revoked.",
+      "**Litigation is frozen at the top.** The ANJL's ADI 8027 (plus ADIs 8024, 8028, 8035) sit with Justice Luiz Fux, who held a public hearing on 3 Nov 2026 (28 entities; the Justice Minister defended the MP) and around 16 Nov suspended nationwide every lower-court case on the MP's constitutionality; none of 19 federal suits had an injunction in force (28 Oct). The PGR had not yet opined. No judicial relief is in sight for Q1-2027.",
+      "**Politics: the author of the ban won.** Lula was re-elected on 25 Oct 2026 with 51.79% vs Flávio Bolsonaro 48.21% (TSE), 30 days after issuing the MP. Congress extended the MP on 11 Nov; it must be voted by 4 Mar 2027 or lapse. The joint committee has no president or rapporteur, 41 of 52 seats filled and 99 amendments lodged; the government is prioritising the 2027 budget and the Imposto Seletivo MP before the 23 Dec recess, pushing the bets vote into 2027 — lapse-by-inertia is a live scenario.",
+      "**Lottery is the surviving regulated channel.** Caixa lottery sales were R$12.19bn (~$2.26bn) in H1-2026, +5.4% (Q2 R$6.23bn, ~$1.15bn), with social transfers of R$5.53bn (~$1.02bn), +25%, and R$1.37bn (~$254m) of IR on prizes. MP 1.399/2026 (4 Nov) sets a 0.5% Imposto Seletivo on 'concursos de prognósticos' from 2 Feb 2027. Caixa holds a paid fixed-odds outorga it never used. State fixed-odds concessions (e.g., Rio's Loterj regime) were extinguished by MP Art. 2.",
+      "**Market-size noise to ignore.** Bradesco BBI's widely-quoted 'US$17bn 2025 GGR' is ~2.5x the SPA-reported figure (BNLData fact-check); use R$36.96bn (~$6.84bn) as the regulated 2025 base. NGR is not published by SPA.",
+      "**Read-through for B2Tech.** There is currently no lawful route to supply or operate fixed-odds (B2C or B2B) in Brazil, and the sunk-cost treatment of R$30m outorgas shows the state will not compensate. Three scenarios to 4 Mar 2027: (i) MP converted — prohibition entrenched; (ii) converted with amendments — re-regulation on harsher terms (higher tax, ad ban, casino carve-out); (iii) lapse — Law 14.790 revives but extinguished authorisations do not automatically return, so re-licensing timing is unknown. Preserve optionality (entity, data, brand), deploy no capital, and treat lottery/B2B compliance tech as the only near-term adjacency."
+    ],
+    "groupTable": {
+      "note": "Brazil — R$ m unless stated (~USD at assumed 5.40)",
+      "columns": [
+        "FY-2025",
+        "H1-2026",
+        "YoY / note",
+        "Oct-2026 (first full ban month)"
+      ],
+      "rows": [
+        {
+          "label": "Regulated fixed-odds market (SPA/MF)",
+          "kind": "group",
+          "cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "GGR — sports + online games (stakes less prizes, pre-tax)",
+          "kind": "emphasis",
+          "indent": true,
+          "cells": [
+            "36,960 (~$6.84bn)",
+            "20,070 (~$3.72bn)",
+            "+15.3% (vs 17,400 H1-25)",
+            "≈0 — deposits banned 25 Sep; sites offline 6 Oct"
+          ]
+        },
+        {
+          "label": "Implied turnover (derived @ RTP 92.2%)",
+          "indent": true,
+          "cells": [
+            "n/a",
+            "~257,000 (~$47.6bn) [derived]",
+            "—",
+            "≈0"
+          ]
+        },
+        {
+          "label": "GGR by product (sports / online casino)",
+          "indent": true,
+          "cells": [
+            "n/a (not published)",
+            "n/a (not published)",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Online share of fixed-odds",
+          "indent": true,
+          "cells": [
+            "~100% (effectively online-only; channel split not disclosed)",
+            "~100%",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Unique bettors (CPFs)",
+          "indent": true,
+          "cells": [
+            "25.2m",
+            "15.2m (Q1-26)",
+            "—",
+            "0 licensed"
+          ]
+        },
+        {
+          "label": "Active accounts",
+          "indent": true,
+          "cells": [
+            "100.8m",
+            "n/a",
+            "—",
+            "86.2m micro-accounts <R$1 awaiting refund"
+          ]
+        },
+        {
+          "label": "Licensed companies / authorisations / brands",
+          "indent": true,
+          "cells": [
+            "79 reporting (66 at launch)",
+            "82 / 85 / 188 (list of 15 Jul 2026)",
+            "—",
+            "0 (extinguished 25 Oct 2026)"
+          ]
+        },
+        {
+          "label": "Tax & fees",
+          "kind": "group",
+          "cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "Tax base & rate",
+          "indent": true,
+          "cells": [
+            "12% of GGR to legal destinations + 15% IRPF on net prizes + IRPJ/CSLL/PIS/COFINS/ISS + fiscalisation fee (GGR bands)",
+            "same",
+            "—",
+            "Regime dormant; obligations survive for past periods (MP Art. 10)"
+          ]
+        },
+        {
+          "label": "Legal destinations (12% of GGR)",
+          "indent": true,
+          "cells": [
+            "~4,435 (~$821m) [derived]",
+            "2,490 (~$461m) = 12.4% of GGR",
+            "—",
+            "≈0"
+          ]
+        },
+        {
+          "label": "Receita Federal collections, fixed-odds codes",
+          "indent": true,
+          "cells": [
+            "n/a",
+            "2,480 (~$459m)",
+            "—",
+            "n/a"
+          ]
+        },
+        {
+          "label": "All taxes paid by operators (SPA balance)",
+          "indent": true,
+          "cells": [
+            "~8,800 (~$1.63bn) Jan–Nov 2025",
+            "n/a",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Govt-estimated tax loss from ban (EM 2114/2026)",
+          "indent": true,
+          "cells": [
+            "—",
+            "—",
+            "2026: 1,541 (~$285m); 2027: 5,150 (~$954m); 2028: 5,330 (~$987m)",
+            "+ fiscalisation fee 38.4 (~$7.1m) Sep–Dec 26; 115.2 (~$21.3m)/yr 2027–28"
+          ]
+        },
+        {
+          "label": "Outorga (licence fee)",
+          "indent": true,
+          "cells": [
+            "30 (~$5.6m) per authorisation, ≤3 brands, 5 yrs",
+            "same",
+            "—",
+            "Non-refundable; no indemnity (MP Art. 4)"
+          ]
+        },
+        {
+          "label": "Lottery (Caixa, retail + online)",
+          "kind": "group",
+          "cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "Caixa lottery sales (stakes, not GGR)",
+          "indent": true,
+          "cells": [
+            "n/a (H1-25: 11,570, ~$2.14bn)",
+            "12,190 (~$2.26bn)",
+            "+5.4%",
+            "Continues; Caixa reports 'expectation' of uplift, no number"
+          ]
+        },
+        {
+          "label": "Caixa social transfers / IR on prizes",
+          "indent": true,
+          "cells": [
+            "n/a (H1-25 transfers 4,420)",
+            "5,530 (~$1.02bn) / 1,370 (~$254m)",
+            "+25% / +31.8%",
+            "Imposto Seletivo 0.5% on prognósticos from 2 Feb 2027"
+          ]
+        },
+        {
+          "label": "Post-ban indicators",
+          "kind": "group",
+          "cells": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "Player balances pending refund (MJSP, 6 Oct)",
+          "indent": true,
+          "cells": [
+            "—",
+            "—",
+            "—",
+            "1,325 (~$245m) to ~26.5m bettors"
+          ]
+        },
+        {
+          "label": "Blask demand index (search-based, not revenue)",
+          "indent": true,
+          "cells": [
+            "Rank #1",
+            "Rank #1",
+            "—",
+            "-94.6% MoM; rank #32/142; offshore 91% of demand; 4% of Jul-24 peak"
+          ]
+        },
+        {
+          "label": "Illegal sites sent for blocking",
+          "indent": true,
+          "cells": [
+            "~25,000 (full-year 2025)",
+            "n/a",
+            "—",
+            "13,241 in 25 Sep–6 Oct alone (~1,103/day)"
+          ]
+        }
+      ]
+    },
+    "segments": [
+      {
+        "name": "Fixed-odds betting & online gaming — the regulated market to 25 Sep 2026",
+        "headline": "A R$37bn-GGR, 25m-player online market growing 15% that was decelerating into mid-2026 and then legislated out of existence.",
+        "narrative": [
+          "Brazil's fixed-odds regime (Law 13.756/2018 as reshaped by Law 14.790/2023) went fully live on 1 January 2025 under the Secretaria de Prêmios e Apostas of the Ministry of Finance (SPA/MF). SPA's first annual balance put 2025 GGR — defined by SPA as gross gaming revenue excluding prizes paid, before the 12% statutory contribution and taxes — at R$36.96bn (~$6.84bn), reported by the 79 companies then authorised, with 25.2m unique bettors and 100.8m active accounts (multiple accounts per CPF are common). Bettors skewed male (68.3%) and young: 28.6% aged 31–40, 22.7% aged 18–24 and 22.7% aged 25–30. SPA's then-secretary Regis Dudena framed 2025 as 'the first year the State was fully present in this market'; he has since left the post. The SPA also stated operators paid about R$8.8bn (~$1.63bn) of taxes between January and November 2025 across all heads.",
+          "The half-year data SPA released under access-to-information requests show H1-2026 GGR of R$20.07bn (~$3.72bn), up 15.3% on R$17.4bn (~$3.22bn) in H1-2025, with a return-to-player of 92.2%. That RTP implies roughly R$257bn (~$47.6bn) of first-half stakes — a derived figure, not an SPA disclosure, and one that blends low-margin sports with high-churn casino. Q1-2026 GGR was R$7.6bn (~$1.41bn) on 15.2m unique CPFs, which means Q2 ran at about R$12.5bn, consistent with the normal football-calendar seasonality; however, BNLData's monthly series shows June 2026 as the lowest GGR month since regulation began. The market was therefore still growing year-on-year but losing sequential momentum before the ban — a nuance that matters when estimating what a re-regulated market would be worth.",
+          "SPA has never published a sports-versus-online-casino GGR split, so the product mix is n/a. What is visible is the casino weighting of the player base: KTO's own data cited in the 2025 coverage showed PG Soft (44.3%) and Pragmatic Play (29.5%) dominating the most-played titles and roulette at 41.6% of live-dealer popularity, and Blask's post-ban category index shows casino, poker and live-dealer demand actually rose 2–8% in October while online betting demand fell 58%. The 'Fortune Tiger' (tigrinho) phenomenon that drove the political backlash sits squarely in this slot-led demand. Operators should assume that casino, not sports, was the majority of GGR and is the segment most easily captured offshore.",
+          "The competitive set at the moment of the ban was broad but top-heavy. SPA's list of 15 July 2026 counted 82 distinct companies holding 85 authorisations, 188 brands and 185 .bet.br domains; each authorisation covered up to three brands. Blask's August 2026 demand ranking had Betano at 32% and Betano, Bet365 and Superbet together at 49%; Entain (Sportingbet/Betboo), Flutter (Betfair/NSX-Betnacional), KTO, Estrela Bet, Esportes da Sorte, Vaidebet and a long tail of Brazilian-owned brands made up the rest [shares beyond the top three not verified]. Blask's reporting on Entain's Q3 notes UK growth 'offsetting a Brazil collapse', and DigiPlus has said it is evaluating legal action to recover its licence fee — early signs of how international operators will treat the R$30m (~$5.6m) outorga write-offs.",
+          "Regulated GGR is effectively zero from 6 October 2026: the MP banned new deposits from 25 September (Art. 7 §1), sites and apps were taken down after the 10-day transition, and open bets unsettled by then were voided with full refunds. Some residual activity funded from existing balances occurred between 1 and 5 October, but SPA has not reported it. The Exposição de Motivos quantifies the fiscal consequence at R$1.541bn (~$285m) for 2026 and ~R$5.2bn (~$0.96bn) a year thereafter, which — if the EM is counting only the 12% contribution plus IRPF on prizes — is consistent with a ~R$40–43bn annual GGR base; it is not consistent with the R$8.8bn of total taxes SPA reported for 2025, and the gap is unexplained. For modelling, we assume 2026 regulated GGR of roughly R$30bn (~$5.6bn): H1 actual plus a Q3 at close to H1 run-rate (estimate; Q3 data not yet published)."
+        ],
+        "table": {
+          "note": "Regulated fixed-odds market — R$ m (~USD at 5.40)",
+          "columns": [
+            "FY-2025",
+            "Q1-2026",
+            "H1-2026",
+            "Oct-2026"
+          ],
+          "rows": [
+            {
+              "label": "GGR (SPA definition: stakes less prizes, pre-tax)",
+              "kind": "emphasis",
+              "cells": [
+                "36,960 (~$6.84bn)",
+                "7,600 (~$1.41bn)",
+                "20,070 (~$3.72bn), +15.3% YoY",
+                "≈0"
+              ]
+            },
+            {
+              "label": "Return to player (RTP)",
+              "cells": [
+                "n/a",
+                "n/a",
+                "92.2%",
+                "—"
+              ]
+            },
+            {
+              "label": "Implied stakes (derived from RTP)",
+              "cells": [
+                "n/a",
+                "n/a",
+                "~257,000 (~$47.6bn) [derived]",
+                "≈0"
+              ]
+            },
+            {
+              "label": "Unique bettors (CPFs)",
+              "cells": [
+                "25.2m",
+                "15.2m",
+                "n/a",
+                "0 licensed; ~26.5m with balances to refund"
+              ]
+            },
+            {
+              "label": "Active accounts",
+              "cells": [
+                "100.8m",
+                "n/a",
+                "n/a",
+                "86.2m accounts holding R$0.01–0.99"
+              ]
+            },
+            {
+              "label": "Licensed companies / brands",
+              "cells": [
+                "79 reporting",
+                "n/a",
+                "82 / 188 (Jul-26 list)",
+                "0"
+              ]
+            },
+            {
+              "label": "Top-3 demand share (Blask: Betano, Bet365, Superbet)",
+              "cells": [
+                "n/a",
+                "n/a",
+                "49% (Aug-26; Betano 32%)",
+                "Not ranked; offshore 1win 30%"
+              ]
+            },
+            {
+              "label": "Legal destinations (12% of GGR)",
+              "cells": [
+                "~4,435 (~$821m) [derived]",
+                "n/a",
+                "2,490 (~$461m); sport 870 (~$161m)",
+                "≈0"
+              ]
+            },
+            {
+              "label": "Taxes paid by operators (all heads, SPA)",
+              "cells": [
+                "~8,800 (~$1.63bn) Jan–Nov",
+                "n/a",
+                "2,480 (~$459m) in RFB fixed-odds codes only",
+                "n/a"
+              ]
+            },
+            {
+              "label": "Bettor demographics",
+              "cells": [
+                "68.3% male; 31–40 yrs 28.6%; 18–24 yrs 22.7%",
+                "—",
+                "—",
+                "—"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "2025 market baseline",
+            "takeaway": "The regulated market produced 2025 GGR of R$36.96bn (~$6.84bn) from 79 authorised companies, 25.2m unique bettors and 100.8m active accounts.",
+            "points": [
+              "Regime fully live 1 January 2025 under SPA/MF; Law 13.756/2018 reshaped by Law 14.790/2023.",
+              "GGR is SPA-defined as gross gaming revenue excluding prizes, before the 12% contribution and taxes; multiple accounts per CPF common.",
+              "Bettors 68.3% male and young: 28.6% aged 31–40, 22.7% aged 18–24, 22.7% aged 25–30.",
+              "Operators paid about R$8.8bn (~$1.63bn) of taxes January–November 2025 across all heads.",
+              "Then-secretary Regis Dudena has since left the post."
+            ],
+            "quote": {
+              "text": "the first year the State was fully present in this market",
+              "speaker": "Regis Dudena, SPA then-secretary"
+            }
+          },
+          {
+            "heading": "H1-2026 growth and momentum",
+            "takeaway": "H1-2026 GGR was R$20.07bn (~$3.72bn), up 15.3% YoY, but sequential momentum was fading before the ban.",
+            "points": [
+              "H1-2025 GGR was R$17.4bn (~$3.22bn); H1-2026 RTP 92.2%.",
+              "RTP implies roughly R$257bn (~$47.6bn) of first-half stakes — derived, not an SPA disclosure, blending low-margin sports with high-churn casino.",
+              "Q1-2026 GGR R$7.6bn (~$1.41bn) on 15.2m unique CPFs; Q2 about R$12.5bn, consistent with football seasonality.",
+              "BNLData shows June 2026 as the lowest GGR month since regulation began.",
+              "The nuance matters when estimating what a re-regulated market would be worth."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Product mix",
+            "takeaway": "SPA never published a sports-versus-casino split; operators should assume casino was the majority of GGR and most easily captured offshore.",
+            "points": [
+              "KTO data: PG Soft (44.3%) and Pragmatic Play (29.5%) dominated most-played titles; roulette 41.6% of live-dealer popularity.",
+              "Blask post-ban index: casino, poker and live-dealer demand rose 2–8% in October while online betting demand fell 58%.",
+              "The 'Fortune Tiger' (tigrinho) phenomenon driving the political backlash sits in this slot-led demand."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Competitive set",
+            "takeaway": "At the ban, 82 companies held 85 authorisations and 188 brands, with Betano, Bet365 and Superbet at 49% of demand.",
+            "points": [
+              "SPA list of 15 July 2026: 82 companies, 85 authorisations, 188 brands, 185 .bet.br domains; up to three brands per authorisation.",
+              "Blask August 2026: Betano 32%; Entain, Flutter, KTO, Estrela Bet, Esportes da Sorte, Vaidebet and a long tail made up the rest [shares beyond top three not verified].",
+              "Blask notes Entain's Q3 UK growth 'offsetting a Brazil collapse'; DigiPlus is evaluating legal action to recover its licence fee.",
+              "Early signs of how international operators will treat the R$30m (~$5.6m) outorga write-offs."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Shutdown and fiscal impact",
+            "takeaway": "Regulated GGR is effectively zero from 6 October 2026; we model 2026 regulated GGR of roughly R$30bn (~$5.6bn).",
+            "points": [
+              "MP banned new deposits from 25 September (Art. 7 §1); sites taken down after 10-day transition; unsettled bets voided with full refunds.",
+              "Residual activity from existing balances occurred 1–5 October but SPA has not reported it.",
+              "Exposição de Motivos puts fiscal loss at R$1.541bn (~$285m) for 2026 and ~R$5.2bn (~$0.96bn) a year thereafter.",
+              "That is consistent with a ~R$40–43bn annual GGR base if counting only the 12% contribution plus IRPF, but not with R$8.8bn of 2025 taxes; gap unexplained.",
+              "Model assumes H1 actual plus Q3 near H1 run-rate (estimate; Q3 data not yet published)."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Licensing & tax regime — Law 14.790 framework and its extinction",
+        "headline": "A 5-year, R$30m-per-three-brands authorisation regime with a 12%-of-GGR contribution was wiped out by decree, with sunk fees expressly non-refundable.",
+        "narrative": [
+          "Under Law 14.790/2023 the Ministry of Finance (via SPA) authorised Brazilian-incorporated companies — with a Brazilian shareholder holding at least 20% [background, not re-verified], local servers/data access, Sigap real-time reporting and a .bet.br domain — to exploit fixed-odds on sporting events and online games for five years against a fixed outorga capped at R$30m (~$5.6m) per authorisation covering up to three commercial brands (Art. 12). The market opened on 1 January 2025 with 66 authorised companies, rose to 79 reporting entities during 2025 and to 82 companies/85 authorisations/188 brands by SPA's 15 July 2026 list. Operators also paid a monthly Taxa de Fiscalização set in GGR bands (Art. 32), which the Exposição de Motivos values at ~R$115.2m (~$21.3m) a year across the sector.",
+          "The tax stack on GGR was: 12% to statutory destinations (Law 13.756/2018 Art. 30 as amended) — in H1-2026 this produced R$2.49bn (~$461m), 12.4% of GGR, of which sport received R$870.15m (~$161m) — with the remaining 88% retained by the operator and then subject to ordinary federal corporate taxation (IRPJ, CSLL, PIS/COFINS) and municipal ISS. Bettors' net annual prizes are taxed at 15% IRPF (Art. 31). Industry commonly cites an all-in effective burden well above 30% of GGR; we have not independently verified that figure. The government's 2025 attempt to raise the 12% to 18% through MP 1.303 lapsed [background]. Separately, the tax-reform Imposto Seletivo will apply to 'concursos de prognósticos' at 0.5% from 2 February 2027 (MP 1.399/2026) — a rate that would also have touched fixed-odds had the market survived, and which the leiemcampo commentary calls a 'selective tax on a prohibited market'.",
+          "MP 1.394 does not amend this regime; it deletes it. Art. 29 revokes Chapter V of Law 13.756/2018 and Arts. 1–21, 22–24, 25–40, 43–48 and 54 of Law 14.790/2023, as well as Art. 68 of Law 15.421/2026 (the FIFA-event carve-out). Art. 4 extinguishes every concession, permission and authorisation 30 days after publication (i.e., 25 October 2026) 'for reasons of public interest', and its sole paragraph states explicitly that extinction confers no right to total or partial return of the outorga nor to indemnity. Art. 6 bars new authorisations and declares pending applications 'prejudicados'. Art. 2 extends the same extinction to state and Federal District fixed-odds concessions, closing the Loterj-style state route that operators had used as a hedge in 2024–25. Art. 13 suspends all pending SPA sanctioning proceedings and archives them if the operator complies with wind-down obligations — a quiet amnesty that reduces litigation but also erases enforcement precedent.",
+          "The regime's obligations outlive the authorisations. Art. 10 keeps operators liable for regulatory, tax and statutory-destination debts, AML/CFT, responsible-gambling and sports-integrity duties, and five-year record retention for the licensed period; Art. 11 requires continued Sigap transmission of bettor, bet, deposit, withdrawal, revenue and refund data until wind-down is complete; Art. 12 applies the Law 14.790 Art. 41 sanctions to breaches. The commercial implication is that exit is not costless: an operator that treats the Brazilian entity as abandoned risks fines and director exposure, and SPA retains supervisory competence over the licensed period (Art. 5).",
+          "The sharpest signal for licensing-risk pricing is the sequence of events. SPA ran public consultation 3/2026 on new authorisation rules from 27 July to 9 September 2026; the ban was signed on 24–25 September, nine days before the first-round election. Caixa Econômica Federal holds a paid outorga it never used. For an operator this establishes that Brazilian authorisations carried, in practice, no protection against policy reversal and no compensation — which should set the discount rate for any future re-entry at emerging-market, not EU, levels."
+        ],
+        "table": {
+          "note": "Licensing & tax — rule vs status",
+          "columns": [
+            "Pre-ban rule (Law 14.790/2023 et al.)",
+            "Status under MP 1.394/2026",
+            "Operator implication"
+          ],
+          "rows": [
+            {
+              "label": "Regulator",
+              "cells": [
+                "SPA/MF (Ministry of Finance); Sigap reporting; .bet.br domains",
+                "SPA retains supervision of licensed-period facts (Art. 5); new Inter-institutional Committee under Casa Civil (Art. 24)",
+                "Legacy compliance continues; no licensing counterpart"
+              ]
+            },
+            {
+              "label": "Authorisation",
+              "kind": "emphasis",
+              "cells": [
+                "5 yrs; outorga ≤R$30m (~$5.6m) per authorisation, ≤3 brands; 82 cos / 85 auths / 188 brands (Jul-26)",
+                "All extinguished 25 Oct 2026; no refund, no indemnity (Art. 4); no new grants; pending applications void (Art. 6)",
+                "R$30m sunk per authorisation; DigiPlus exploring recovery action"
+              ]
+            },
+            {
+              "label": "State/DF concessions",
+              "cells": [
+                "Permitted within state territory (e.g., Loterj regime)",
+                "Extinguished on same timetable (Art. 2)",
+                "No sub-national hedge"
+              ]
+            },
+            {
+              "label": "GGR contribution",
+              "cells": [
+                "12% of GGR to legal destinations; H1-26 R$2,490m (~$461m)",
+                "Revoked prospectively; past-period amounts still due (Art. 10)",
+                "—"
+              ]
+            },
+            {
+              "label": "Player prize tax",
+              "cells": [
+                "15% IRPF on net annual prizes (Art. 31)",
+                "Applies to prizes from the licensed period",
+                "—"
+              ]
+            },
+            {
+              "label": "Corporate taxes",
+              "cells": [
+                "IRPJ, CSLL, PIS/COFINS, ISS on operator income",
+                "Unchanged for past periods",
+                "Wind-down tax filings required"
+              ]
+            },
+            {
+              "label": "Fiscalisation fee",
+              "cells": [
+                "Monthly, GGR-banded (Art. 32); ~R$115.2m (~$21.3m)/yr sector-wide (EM)",
+                "Foregone: R$38.4m (~$7.1m) Sep–Dec 26",
+                "—"
+              ]
+            },
+            {
+              "label": "Imposto Seletivo (tax reform)",
+              "cells": [
+                "0.5% on concursos de prognósticos from 2 Feb 2027 (MP 1.399/2026)",
+                "Applies to lotteries; fixed-odds moot",
+                "Would apply in any re-regulated regime"
+              ]
+            },
+            {
+              "label": "Sanctioning proceedings",
+              "cells": [
+                "Law 14.790 Art. 41 regime",
+                "Pending cases suspended; archived on compliant wind-down (Art. 13)",
+                "Clean exit available if obligations met"
+              ]
+            },
+            {
+              "label": "FIFA carve-out",
+              "cells": [
+                "Law 15.421/2026 Art. 68 — FIFA partners could run fixed-odds at official events (2027 Women's World Cup)",
+                "Revoked (Art. 29 III)",
+                "No event-based route"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Authorisation framework",
+            "takeaway": "Law 14.790/2023 granted five-year authorisations at a R$30m (~$5.6m) outorga covering up to three brands, plus a monthly supervision fee.",
+            "points": [
+              "Requirements: Brazilian incorporation, Brazilian shareholder of at least 20% [background, not re-verified], local servers, Sigap real-time reporting, .bet.br domain (Art. 12).",
+              "Market opened 1 January 2025 with 66 companies, 79 reporting entities during 2025, 82 companies/85 authorisations/188 brands by 15 July 2026.",
+              "Taxa de Fiscalização set in GGR bands (Art. 32), valued by the Exposição de Motivos at ~R$115.2m (~$21.3m) a year sector-wide."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Tax stack",
+            "takeaway": "Operators paid 12% of GGR to statutory destinations, ordinary corporate taxes on the remaining 88%, and bettors paid 15% IRPF on net prizes.",
+            "points": [
+              "H1-2026 12% contribution produced R$2.49bn (~$461m), 12.4% of GGR, of which sport received R$870.15m (~$161m).",
+              "Remaining 88% subject to IRPJ, CSLL, PIS/COFINS and municipal ISS; industry cites all-in burden well above 30% of GGR, not independently verified.",
+              "2025 attempt to raise 12% to 18% via MP 1.303 lapsed [background].",
+              "Imposto Seletivo at 0.5% on 'concursos de prognósticos' from 2 February 2027 (MP 1.399/2026) would also have touched fixed-odds."
+            ],
+            "quote": {
+              "text": "selective tax on a prohibited market",
+              "speaker": "leiemcampo commentary"
+            }
+          },
+          {
+            "heading": "MP 1.394 revocation",
+            "takeaway": "MP 1.394 deletes the regime, extinguishing every authorisation on 25 October 2026 with no right to outorga refund or indemnity.",
+            "points": [
+              "Art. 29 revokes Chapter V of Law 13.756/2018, Arts. 1–21, 22–24, 25–40, 43–48 and 54 of Law 14.790/2023, and Art. 68 of Law 15.421/2026.",
+              "Art. 4 extinguishes concessions 30 days after publication 'for reasons of public interest'; Art. 6 bars new authorisations and declares pending applications 'prejudicados'.",
+              "Art. 2 extends extinction to state and Federal District concessions, closing the Loterj-style hedge used in 2024–25.",
+              "Art. 13 suspends pending SPA sanctioning proceedings — a quiet amnesty that reduces litigation but erases enforcement precedent."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Surviving obligations",
+            "takeaway": "Exit is not costless: operators remain liable for debts, AML/CFT, responsible-gambling, integrity duties and five-year record retention.",
+            "points": [
+              "Art. 11 requires continued Sigap transmission of bettor, bet, deposit, withdrawal, revenue and refund data until wind-down complete.",
+              "Art. 12 applies Law 14.790 Art. 41 sanctions to breaches; SPA retains supervisory competence over the licensed period (Art. 5).",
+              "Treating the Brazilian entity as abandoned risks fines and director exposure."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Licensing-risk signal",
+            "takeaway": "Brazilian authorisations carried no protection against policy reversal and no compensation, so re-entry discount rates should be emerging-market, not EU, levels.",
+            "points": [
+              "SPA ran public consultation 3/2026 on new authorisation rules from 27 July to 9 September 2026.",
+              "Ban signed 24–25 September, nine days before the first-round election.",
+              "Caixa Econômica Federal holds a paid outorga it never used."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Prohibition mechanics, enforcement & litigation",
+        "headline": "A 10-day shutdown, CPF-level refunds via banks, platform liability and a frozen court docket — with the MP itself expiring 4 March 2027 unless Congress acts.",
+        "narrative": [
+          "The MP's transition design was built for speed. From publication (25 Sep) no new money could enter player accounts except proceeds of liquidating segregated investments; ten days later (5 Oct, 23:59) voluntary withdrawals closed and from 6 Oct sites, apps and app-store listings had to be unavailable 'under penalty of blocking' (Art. 7). Within two further days (by 7 Oct) operators had to guarantee liquidity for all balances, voided bets and due prizes, and deliver CPF-level lists with originating accounts to their banks and to SPA (Art. 8); banks and payment institutions then had seven days (9–14 Oct) to return funds to an active account in the bettor's name, preferably the originating account, and to report unreturnable sums for transfer to a dedicated Caixa account under Finance Ministry supervision (Art. 9). Non-compliance carries a R$200,000 (~$37k) daily fine. On 6 Oct the MJSP reported 187 of 188 licensed sites dark, R$1.325bn (~$245m) still to be refunded to ~26.5m bettors, and 86.2m accounts holding under R$1 (R$15.5m, ~$2.9m), with high-balance accounts flagged for AML review. No consolidated post-14 Oct reconciliation has been published; the residual held at Caixa is n/a.",
+          "Supply-side enforcement combines domain blocking, platform duties and payment denial. MF and MJSP may order blocking or redirection of betting sites, executed by Anatel across ISPs and by CGI.br for .br domains (Art. 23). Internet application providers carry a statutory duty of care to prevent betting content, must remove it on notice from any consumer-protection authority or the MJSP, and app stores/OS vendors must delist prohibited products (Arts. 19–21); sanctions run from warnings to fines of up to 10% of Brazilian group revenue (or R$10–1,000 per registered user), capped at R$50m (~$9.3m) per infraction, daily fines, suspension and prohibition, with Brazilian branches of foreign companies jointly liable (Art. 22). In the first twelve days the MJSP CiberLab and SPA forwarded 13,241 sites for blocking and sought removal of 3,552 social-media assets reaching ~17.2m users; igaming.news reported on 30 Nov a cumulative target of more than 86,000 digital assets [headline only, detail not verified].",
+          "The counter-evidence on effectiveness is already accumulating. The Casa Civil told BNLData under LAI that it cannot state how much money has been blocked, how many bank accounts were hit, or how many illegal sites exist, and that its measures 'do not constitute definitive sanctions'. LegitBet's screening found 525 active sites cloning 100 ex-licensed brands two months after the MP. The Federal Police's 24 Nov operations (Narco Azimut III, Narco Oriente, Narco Alicerce) show the scale of the parallel economy — R$4.3bn (~$796m) moved through shell companies, payment institutions and crypto, with blocks authorised up to R$1.1bn (~$204m) and R$3.2bn (~$593m). The ANJL's reading — that prohibition 'does not end betting' — is, on the October data, correct.",
+          "Litigation has been centralised and paused. Four direct actions (ADIs 8024, 8027, 8028 and 8035) sit with Justice Luiz Fux, who already rapporteurs the 2024 challenges to Law 14.790 (ADIs 7721/7723/7749). Fux convened a second public hearing on 3 Nov 2026 at the AGU's request, hearing 28 entities including clubs seeking 'modulation' to protect lost revenues and the Justice Minister defending the MP on public-health and security grounds; he noted the PGR had not yet opined. Around 16 Nov he granted an injunction suspending nationwide all lower-court proceedings on the MP's constitutionality; Yogonet counted 19 federal suits, none with a live injunction. Realistically the STF will not rule before Congress's deadline, and Fux's own stated concern about gambling harms makes judicial rescue of the industry improbable.",
+          "The legislative clock is the real binding constraint. The MP has force of law for 60 days, extended once by Senate President Alcolumbre on 11 Nov to 4 Mar 2027. The joint committee that must report it has not been installed (41 of 52 members named, no chair or rapporteur, 99 amendments filed), the current legislature ends 31 Jan 2027, and on 2 Dec the government signalled it will prioritise the 2027 budget and the Imposto Seletivo MP before the 23 Dec recess. If the MP lapses, Congress must issue a decree regulating legal relations created during its validity; absent that, the extinction of authorisations arguably stands as a consummated act even though Law 14.790 would revive. Whichever path, no licensed operator can expect to be live in Brazil before H2-2027 at the earliest."
+        ],
+        "table": {
+          "note": "Prohibition timeline & enforcement metrics",
+          "columns": [
+            "Date",
+            "Event / rule",
+            "Metric"
+          ],
+          "rows": [
+            {
+              "label": "Publication",
+              "kind": "emphasis",
+              "cells": [
+                "25 Sep 2026",
+                "MP 1.394 in DOU Extra-A; deposits banned; ads to be removed within 10 days",
+                "188 brands / 85 authorisations affected"
+              ]
+            },
+            {
+              "label": "Shutdown",
+              "cells": [
+                "5–6 Oct 2026",
+                "Voluntary withdrawals close; sites/apps offline (Art. 7)",
+                "187 of 188 sites dark on 6 Oct; 1 blocked"
+              ]
+            },
+            {
+              "label": "Refund data",
+              "cells": [
+                "by 7 Oct 2026",
+                "CPF-level balance lists to banks and SPA (Art. 8)",
+                "R$1,325m (~$245m); ~26.5m bettors; 86.2m accounts <R$1 = R$15.5m (~$2.9m)"
+              ]
+            },
+            {
+              "label": "Bank refunds",
+              "cells": [
+                "9–14 Oct 2026",
+                "Banks/PIs return funds (Art. 9); residuals to Caixa",
+                "Residual at Caixa: n/a (not published)"
+              ]
+            },
+            {
+              "label": "Extinction",
+              "cells": [
+                "25 Oct 2026",
+                "All federal and state authorisations extinguished (Arts. 2, 4)",
+                "Outorga non-refundable; same day Lula re-elected (51.79%)"
+              ]
+            },
+            {
+              "label": "Blocking drive",
+              "cells": [
+                "25 Sep–6 Oct 2026",
+                "CiberLab/SPA referrals to Anatel/CGI.br",
+                "13,241 sites (~1,103/day); 3,552 social assets; ~17.2m users reached"
+              ]
+            },
+            {
+              "label": "Platform liability",
+              "cells": [
+                "Ongoing",
+                "Duty of care; fines up to 10% Brazil revenue, cap R$50m (~$9.3m) per infraction (Art. 22)",
+                "Applied by MJSP"
+              ]
+            },
+            {
+              "label": "STF",
+              "cells": [
+                "3 Nov / ~16 Nov 2026",
+                "Public hearing (ADI 8027 et al.); nationwide stay of lower-court cases",
+                "19 federal suits, 0 injunctions in force"
+              ]
+            },
+            {
+              "label": "Congress",
+              "cells": [
+                "11 Nov 2026 → 4 Mar 2027",
+                "MP extended 60 days; joint committee not installed",
+                "41/52 members; 99 amendments; vote pushed to 2027"
+              ]
+            },
+            {
+              "label": "Enforcement opacity",
+              "cells": [
+                "25 Nov 2026",
+                "Casa Civil LAI reply: blocked funds and illegal-site counts unknown",
+                "525 clone sites using 100 ex-licensed brands"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Shutdown and refunds",
+            "takeaway": "A 10-day transition closed 187 of 188 licensed sites by 6 Oct, with R$1.325bn (~$245m) still to refund to ~26.5m bettors.",
+            "points": [
+              "No new deposits from 25 Sep; withdrawals closed 5 Oct 23:59; sites, apps and listings unavailable from 6 Oct 'under penalty of blocking' (Art. 7).",
+              "By 7 Oct operators had to guarantee liquidity and deliver CPF-level lists to banks and SPA (Art. 8); banks had 9–14 Oct to return funds (Art. 9).",
+              "Unreturnable sums go to a dedicated Caixa account; non-compliance carries a R$200,000 (~$37k) daily fine.",
+              "86.2m accounts held under R$1 (R$15.5m, ~$2.9m); high-balance accounts flagged for AML review.",
+              "No post-14 Oct reconciliation published; residual held at Caixa is n/a."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Supply-side enforcement",
+            "takeaway": "Domain blocking, platform duties and payment denial back the ban, with 13,241 sites referred for blocking in twelve days.",
+            "points": [
+              "MF and MJSP order blocking via Anatel and CGI.br (Art. 23); platforms must remove betting content on notice and app stores must delist (Arts. 19–21).",
+              "Fines up to 10% of Brazilian group revenue (or R$10–1,000 per user), capped at R$50m (~$9.3m) per infraction; Brazilian branches jointly liable (Art. 22).",
+              "CiberLab and SPA sought removal of 3,552 social-media assets reaching ~17.2m users.",
+              "igaming.news reported on 30 Nov a cumulative target of more than 86,000 digital assets [headline only, detail not verified]."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Effectiveness evidence",
+            "takeaway": "Counter-evidence is accumulating: 525 clone sites within two months and a parallel economy moving R$4.3bn (~$796m).",
+            "points": [
+              "Casa Civil told BNLData it cannot state money blocked, accounts hit or illegal site count; measures 'do not constitute definitive sanctions'.",
+              "LegitBet found 525 active sites cloning 100 ex-licensed brands.",
+              "Federal Police 24 Nov operations (Narco Azimut III, Narco Oriente, Narco Alicerce) authorised blocks up to R$1.1bn (~$204m) and R$3.2bn (~$593m).",
+              "The ANJL's reading that prohibition 'does not end betting' is, on October data, correct."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "STF litigation",
+            "takeaway": "Four ADIs sit with Justice Fux, who suspended all lower-court proceedings; judicial rescue of the industry is improbable.",
+            "points": [
+              "ADIs 8024, 8027, 8028 and 8035 join Fux's existing 2024 challenges (ADIs 7721/7723/7749).",
+              "Second public hearing 3 Nov 2026 heard 28 entities; clubs sought 'modulation'; PGR had not yet opined.",
+              "Around 16 Nov injunction suspended nationwide lower-court cases; Yogonet counted 19 federal suits, none with a live injunction.",
+              "STF will not realistically rule before Congress's deadline; Fux has stated concern about gambling harms."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Legislative clock",
+            "takeaway": "The MP expires 4 Mar 2027 unless Congress acts, and no licensed operator can expect to be live before H2-2027 at the earliest.",
+            "points": [
+              "Senate President Alcolumbre extended the 60-day MP once on 11 Nov to 4 Mar 2027.",
+              "Joint committee not installed: 41 of 52 members named, no chair or rapporteur, 99 amendments filed; legislature ends 31 Jan 2027.",
+              "On 2 Dec the government prioritised the 2027 budget and Imposto Seletivo MP before the 23 Dec recess.",
+              "If the MP lapses, extinction of authorisations arguably stands as consummated even though Law 14.790 would revive."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Lottery & retail — Caixa, state lotteries and the Imposto Seletivo",
+        "headline": "The only regulated gambling left: Caixa lottery sales +5.4% to R$12.19bn in H1-26, social transfers +25%, with a 0.5% selective tax arriving in February 2027.",
+        "narrative": [
+          "Brazil's retail gambling footprint is the Caixa Econômica Federal lottery network (lotéricas) plus Caixa's online lottery channel. Caixa reported R$12.19bn (~$2.26bn) of lottery stakes in H1-2026, up 5.4% from R$11.57bn (~$2.14bn), with Q2 at R$6.23bn (~$1.15bn), +2.6% YoY and +4.3% QoQ. Statutory social transfers rose 25% to R$5.53bn (~$1.02bn) — social security R$2.05bn (~$380m), public security R$1.16bn (~$215m), sport R$891m (~$165m), culture R$341m (~$63m), education R$168m (~$31m) — and income tax on prizes rose 31.8% to R$1.37bn (~$254m), for ~R$6.9bn (~$1.28bn) of public-purpose money from lotteries alone. Note the two markets are measured differently: Caixa reports stakes, SPA reported GGR; they cannot be summed or compared directly.",
+          "Whether the ban is lifting lottery sales is not yet evidenced. Caixa management has spoken of an 'expectation' of uplift at its results briefing without giving numbers, and BNLData has requested data. Blask's category data suggest the betting audience largely did not convert to lottery in October (unbranded betting demand -58%; lottery not reported as a gainer). Caixa also holds a paid fixed-odds outorga it never activated — an asset now worthless unless the regime returns, and a reminder that even the state bank saw fixed-odds as a growth adjacency.",
+          "State lotteries — which from 2024 had licensed fixed-odds operators under their own regimes (Rio de Janeiro's Loterj being the most aggressive, later confined by the STF to state territory) — lose that product entirely: MP Art. 2 extinguishes state and DF fixed-odds concessions on the same 30-day timetable and Art. 26 obliges states to adopt implementing measures, with Art. 27 cooperation agreements. Traditional state lottery products (instant, numeric) continue. For a B2B supplier this leaves lottery-system contracts with Caixa or state lotteries as the only regulated gambling procurement channel in Brazil.",
+          "Tax reform adds a new head: MP 1.399/2026 (DOU Extra-B, 4 Nov 2026) fixes the Imposto Seletivo on 'concursos de prognósticos' at 0.5% for 2027, effective 2 Feb 2027, within the gradual implementation of the IBS/CBS reform (Complementary Law 214/2025 Art. 244). The same MP sets 2.6% on sugary drinks, 4.2% on beer and 66.7% on cigarettes — placing lotteries, nominally, in the 'sin' basket at a token rate. Had fixed-odds survived, the IS would have been a further layer on GGR; any re-regulation debate in 2027 will start from that premise."
+        ],
+        "table": {
+          "note": "Lottery (Caixa) — R$ m (~USD at 5.40)",
+          "columns": [
+            "H1-2025",
+            "H1-2026",
+            "YoY",
+            "Note"
+          ],
+          "rows": [
+            {
+              "label": "Lottery stakes (sales, not GGR)",
+              "kind": "emphasis",
+              "cells": [
+                "11,570 (~$2.14bn)",
+                "12,190 (~$2.26bn)",
+                "+5.4%",
+                "Q2-26: 6,230 (~$1.15bn), +2.6% YoY"
+              ]
+            },
+            {
+              "label": "Social transfers (statutory)",
+              "cells": [
+                "4,420 (~$819m)",
+                "5,530 (~$1.02bn)",
+                "+25%",
+                "Social security 2,050; public security 1,160; sport 891"
+              ]
+            },
+            {
+              "label": "Income tax on prizes",
+              "cells": [
+                "n/a",
+                "1,370 (~$254m)",
+                "+31.8%",
+                "—"
+              ]
+            },
+            {
+              "label": "Total public-purpose take",
+              "cells": [
+                "n/a",
+                "~6,900 (~$1.28bn)",
+                "—",
+                "Transfers + IR on prizes"
+              ]
+            },
+            {
+              "label": "Imposto Seletivo",
+              "cells": [
+                "—",
+                "—",
+                "—",
+                "0.5% on prognósticos from 2 Feb 2027 (MP 1.399/2026)"
+              ]
+            },
+            {
+              "label": "State fixed-odds concessions",
+              "cells": [
+                "Active (e.g., Loterj)",
+                "Active to 25 Oct 2026",
+                "—",
+                "Extinguished by MP Art. 2"
+              ]
+            },
+            {
+              "label": "Caixa fixed-odds outorga",
+              "cells": [
+                "Paid, unused",
+                "Paid, unused",
+                "—",
+                "Worthless unless regime returns"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Caixa lottery performance",
+            "takeaway": "Caixa lottery stakes rose 5.4% to R$12.19bn (~$2.26bn) in H1-2026 with social transfers up 25% to R$5.53bn (~$1.02bn).",
+            "points": [
+              "H1-2025 stakes R$11.57bn (~$2.14bn); Q2-2026 R$6.23bn (~$1.15bn), +2.6% YoY and +4.3% QoQ.",
+              "Transfers: social security R$2.05bn (~$380m), public security R$1.16bn (~$215m), sport R$891m (~$165m), culture R$341m (~$63m), education R$168m (~$31m).",
+              "Income tax on prizes rose 31.8% to R$1.37bn (~$254m); ~R$6.9bn (~$1.28bn) public-purpose money from lotteries.",
+              "Caixa reports stakes and SPA reported GGR; the two cannot be summed or compared directly."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Ban uplift unproven",
+            "takeaway": "There is no evidence yet that the ban is lifting lottery sales.",
+            "points": [
+              "Caixa management spoke of an 'expectation' of uplift without numbers; BNLData has requested data.",
+              "Blask: unbranded betting demand -58% in October; lottery not reported as a gainer.",
+              "Caixa's paid, never-activated fixed-odds outorga is now worthless unless the regime returns."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "State lotteries",
+            "takeaway": "State lotteries lose fixed-odds entirely, leaving lottery-system contracts as the only regulated gambling procurement channel.",
+            "points": [
+              "Rio's Loterj was most aggressive from 2024, later confined by the STF to state territory.",
+              "MP Art. 2 extinguishes state and DF concessions on the same 30-day timetable; Art. 26 obliges implementing measures; Art. 27 cooperation agreements.",
+              "Traditional instant and numeric products continue."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Imposto Seletivo",
+            "takeaway": "MP 1.399/2026 sets a 0.5% Imposto Seletivo on 'concursos de prognósticos' from 2 Feb 2027, placing lotteries nominally in the sin basket.",
+            "points": [
+              "Published DOU Extra-B, 4 Nov 2026, under Complementary Law 214/2025 Art. 244 and the IBS/CBS reform.",
+              "Same MP: 2.6% sugary drinks, 4.2% beer, 66.7% cigarettes.",
+              "Any 2027 re-regulation debate will start from the premise that IS is a further layer on GGR."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Payments, advertising & responsible gambling",
+        "headline": "Pix made Brazil the fastest-funding market on earth; the MP turns the same rails into the enforcement perimeter and bans every form of marketing.",
+        "narrative": [
+          "Under the licensed regime, SPA rules confined deposits and withdrawals to electronic transfers from accounts held in the bettor's own name at BCB-authorised institutions — no cash, no credit cards, no crypto — which in practice meant Pix for the overwhelming majority of flows [share not disclosed by SPA]. Operators held player funds in segregated transactional accounts, and banks/payment institutions had to report suspected transfers to unlicensed operators: by end-2025, 54 financial and payment institutions had filed 1,255 reports on 1,687 persons, leading to 550 account closures (265 confirmed illegal). The MP keeps the segregation logic for wind-down (Art. 8 §1) and makes the rails themselves the choke-point: Art. 14 forbids banks, payment institutions and payment-arrangement owners — explicitly including instant payments — from processing, settling or enabling fixed-odds transactions, requires arrangement rules binding even non-BCB-authorised participants with exclusion for breach, and preserves the Law 14.790 Art. 21-A account-blocking powers; Art. 15 instructs the Banco Central to build an electronic communication system for rejecting and returning such transfers in real time. Art. 28 then allows forfeiture of blocked balances to the National Public Security Fund by administrative process with no prior judicial step. The BCB's implementing regulation had not been located at the time of writing [status n/a].",
+          "Enforcement by payments is only as good as merchant identification. The Exposição de Motivos itself blames 'integration with instant-settlement payment means' for the market's reach, yet the clone sites catalogued by LegitBet two months after the MP advertise Pix deposits with CPF-only onboarding, and the Casa Civil cannot quantify blocked funds. Expect the BCB to lean on acquirers and payment-arrangement owners (and possibly Pix key/merchant-category screening) through 2027; expect offshore operators to route through layered payment intermediaries and crypto, as the PF's R$4.3bn (~$796m) Narco Oriente/Azimut cases already illustrate. For a licensed operator contemplating re-entry, the payments compliance bar in any new regime will be set by the BCB rather than SPA.",
+          "Advertising moved from restriction to prohibition. The licensed regime had SPA's responsible-gambling and advertising rules (self-exclusion, 18+ verification, deposit limits, no bonus inducements, Conar co-regulation) and a Senate bill advancing national advertising restrictions. MP Art. 16 bans every communication, advertising, propaganda, marketing and sponsorship action for fixed-odds in any physical or digital medium directed at the Brazilian public, regardless of format or remuneration, with removal of material and sponsorship signage within 10 days; Art. 17 spares only incidental pre-existing content. Breaches are deemed 'abusive advertising' under the Consumer Defence Code (Art. 37 §2 CDC), with Art. 56 sanctions including counter-advertising, enforced by the consumer-protection system, and precautionary takedown orders. Influencer and affiliate content is caught by the 'facilitates access' language.",
+          "The sponsorship economy has already broken. By Flamengo's count, betting companies paid Brazil's 20 largest clubs R$1.14bn (~$211m) in 2025; Betano suspended its Flamengo master sponsorship on 17 Nov 2026 until 31 Mar 2027 at the latest (the deal ran to end-2028), and Flamengo removed more than R$600m (~$111m) of contracted shirt revenue for 2027–28 from its budget. Clubs argued at the STF hearing for 'modulation' to soften the hit; the leiemcampo analysis notes the Imposto Seletivo MP and the ban were not coordinated, leaving clubs and confederations without a 2027 planning basis. If the MP lapses, Betano's suspension ends with it — which tells you how operators are pricing the lapse scenario: as real but not base case.",
+          "On player protection the MP's logic is prohibition-as-harm-reduction: the EM cites tens of billions of reais of net household transfers to platforms in 2025, gambling-disorder evidence and exposure of minors, and concludes that 'mere improvement of regulatory mechanisms' is insufficient. Post-ban, there is no regulated self-exclusion register, no deposit limits and no RTP disclosure for the 91% of demand now served offshore — the standard channelisation critique, which the ANJL and IBJR (whose simulation projects +101% illegal-market revenue if 70% of regulated activity migrates) are making to the STF and Congress."
+        ],
+        "table": {
+          "note": "Payments, advertising & RG — rule set",
+          "columns": [
+            "Licensed regime (to 25 Sep 2026)",
+            "MP 1.394/2026",
+            "Evidence / metric"
+          ],
+          "rows": [
+            {
+              "label": "Deposit methods",
+              "kind": "emphasis",
+              "cells": [
+                "Electronic transfer from account in bettor's name (Pix dominant); no cash/cards/crypto",
+                "Banks, PIs, arrangements incl. Pix must refuse fixed-odds transactions (Art. 14); BCB rejection/return system (Art. 15)",
+                "Clone sites still advertise Pix + CPF sign-up"
+              ]
+            },
+            {
+              "label": "Player funds",
+              "cells": [
+                "Segregated transactional accounts",
+                "Segregated for refunds; residuals to Caixa (Arts. 8–9)",
+                "R$1,325m (~$245m) owed at 6 Oct"
+              ]
+            },
+            {
+              "label": "Suspicious-flow reporting",
+              "cells": [
+                "IF/IP reports to SPA; 1,255 reports, 1,687 persons, 550 closures (2025)",
+                "Reports to COAF on irregular operators (Art. 21-A III); administrative forfeiture to FNSP (§2-A)",
+                "Blocked totals: n/a (Casa Civil cannot state)"
+              ]
+            },
+            {
+              "label": "Advertising",
+              "cells": [
+                "Permitted with SPA/Conar restrictions; Senate restriction bill pending",
+                "Total ban, all media, incl. influencers/affiliates; removal in 10 days; CDC 'abusive advertising' sanctions (Arts. 16–18)",
+                "—"
+              ]
+            },
+            {
+              "label": "Sponsorship",
+              "cells": [
+                "Permitted; top-20 clubs received R$1,140m (~$211m) in 2025",
+                "Banned (Art. 16); platforms' duty of care (Arts. 19–22)",
+                "Betano–Flamengo suspended to 31 Mar 2027; >R$600m (~$111m) cut from 2027–28 budget"
+              ]
+            },
+            {
+              "label": "Responsible gambling",
+              "cells": [
+                "Self-exclusion, 18+, limits, no bonuses, RTP rules",
+                "None applicable to offshore supply",
+                "Offshore = 91% of demand (Blask)"
+              ]
+            },
+            {
+              "label": "Platform/app-store duties",
+              "cells": [
+                "Takedown on SPA request",
+                "Statutory duty of care; delisting; fines ≤10% Brazil revenue, cap R$50m (~$9.3m)",
+                "3,552 social assets flagged in first 12 days"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Payment rails",
+            "takeaway": "Pix-based licensed funding is now the enforcement perimeter: Art. 14 bars banks and payment institutions from processing fixed-odds transactions.",
+            "points": [
+              "Licensed regime: own-name electronic transfers only, no cash, credit cards or crypto; Pix share not disclosed by SPA.",
+              "By end-2025, 54 institutions filed 1,255 reports on 1,687 persons, leading to 550 account closures (265 confirmed illegal).",
+              "Art. 15 instructs the Banco Central to build real-time rejection and return; Art. 28 allows administrative forfeiture of blocked balances with no prior judicial step.",
+              "BCB implementing regulation not located at time of writing [status n/a]."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Payments enforcement limits",
+            "takeaway": "Enforcement by payments is only as good as merchant identification, and clone sites still advertise Pix deposits with CPF-only onboarding.",
+            "points": [
+              "Exposição de Motivos blames 'integration with instant-settlement payment means'; Casa Civil cannot quantify blocked funds.",
+              "Expect BCB pressure on acquirers and arrangement owners through 2027; offshore operators will use layered intermediaries and crypto, as PF's R$4.3bn (~$796m) cases show.",
+              "For re-entry, the payments compliance bar will be set by the BCB rather than SPA."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Advertising ban",
+            "takeaway": "MP Art. 16 bans all fixed-odds communication, advertising and sponsorship in any medium, with removal within 10 days.",
+            "points": [
+              "Licensed regime had self-exclusion, 18+ verification, deposit limits, no bonus inducements, Conar co-regulation and a pending Senate bill.",
+              "Art. 17 spares only incidental pre-existing content; breaches are 'abusive advertising' under CDC Art. 37 §2 with Art. 56 sanctions.",
+              "Influencer and affiliate content caught by 'facilitates access' language."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Sponsorship collapse",
+            "takeaway": "Betting companies paid the 20 largest clubs R$1.14bn (~$211m) in 2025; that economy has already broken.",
+            "points": [
+              "Betano suspended its Flamengo master sponsorship on 17 Nov 2026 until 31 Mar 2027 at the latest; deal ran to end-2028.",
+              "Flamengo removed more than R$600m (~$111m) of contracted shirt revenue for 2027–28 from its budget.",
+              "leiemcampo notes the IS MP and ban were not coordinated, leaving clubs without a 2027 planning basis.",
+              "Betano's suspension ending if the MP lapses shows operators price lapse as real but not base case."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Player protection",
+            "takeaway": "The MP frames prohibition as harm reduction, yet 91% of demand now sits offshore with no self-exclusion, deposit limits or RTP disclosure.",
+            "points": [
+              "EM cites tens of billions of reais of net household transfers in 2025, gambling-disorder evidence and minors' exposure.",
+              "IBJR simulation projects +101% illegal-market revenue if 70% of regulated activity migrates; ANJL and IBJR argue channelisation to STF and Congress."
+            ],
+            "quote": {
+              "text": "mere improvement of regulatory mechanisms",
+              "speaker": "Exposição de Motivos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Offshore/illegal market & demand migration",
+        "headline": "Onshore demand -99.5%, offshore -6%: the ban removed the licensed sector, not the customers, and handed brand leadership to 1win.",
+        "narrative": [
+          "Blask's search-based index is a demand proxy, not revenue or handle, but its October reading is unambiguous. Brazil's index fell 94.6% from September (which itself closed 6% below August with the ban in force for six days) — the steepest monthly drop in a series beginning January 2016 and almost twice the April 2020 pandemic shock. Demand for licensed brands fell 99.5% versus August while offshore brands slipped only 6%, lifting the offshore share from 5% to 91%. Brazil dropped from first among 142 countries — a position it had held every month since at least January 2025 — to 32nd, 3% below Greece and 3% above Serbia; in August its index was 22 times Greece's. October's level is the lowest since June 2020 and 4% of the July 2024 peak. Unbranded category demand fell 37.9% to its lowest since April 2020, driven by online betting (-58%), while online casino, poker and live-dealer demand rose 2–8%.",
+          "Brand leadership has changed hands. Betano (32%), Bet365 and Superbet — 49% of August demand between them — are absent from October's ranking; 1win, an offshore brand, grew more than sevenfold since August to lead with 30%, with Bingo Em Casa and Melbet among the other gainers per Blask's 12 Oct note. These are the operators that will own Brazilian customer relationships, affiliates and payment workarounds for however long prohibition lasts, and they will be entrenched competitors — with no sunk outorga and no compliance cost — against any re-licensed operator in 2027–28.",
+          "Pre-ban estimates of the illegal share were already high and should be read as context for the EM's logic. Gaming Compliance International put illegal operators at 74% of Brazilian GGR in Q3-2026 before the MP (one source; methodology not reviewed; unverified), and the IBJR's simulation projects illegal-market revenue up 101% if 70% of regulated activity migrates. SPA's own 2025 balance recorded ~25,000 illegal sites blocked in the year; the MP's first twelve days produced 13,241 referrals. The supply side is adapting faster than the state can count it: 525 sites cloning 100 ex-licensed brands within two months, Fortune-style slots, referral bonuses promising 'R$1m per invite', and the Casa Civil unable to state how many illegal sites exist.",
+          "For B2Tech the migration data cut two ways. They prove that the Brazilian customer base (25.2m licensed bettors in 2025) is intact and reachable, which underpins the re-opening option value; they also show that the grey-market operators who ignore the MP are capturing it now, which means any future licensed entrant will face a channelisation problem — and a tax and advertising regime designed by a government that just won re-election on, in part, an anti-bets platform. Operating offshore into Brazil is expressly prohibited by Art. 1 (including foreign agents serving persons in Brazil) and exposes platforms, payments partners and Brazilian branches to Arts. 14–23 sanctions; it is not a strategy a licensed-market operator can run."
+        ],
+        "table": {
+          "note": "Demand migration — Blask index and enforcement (Oct-26 vs Aug-26 unless stated)",
+          "columns": [
+            "Aug-2026",
+            "Sep-2026",
+            "Oct-2026",
+            "Note"
+          ],
+          "rows": [
+            {
+              "label": "Brazil Blask index (MoM)",
+              "kind": "emphasis",
+              "cells": [
+                "Rank #1 of 142",
+                "-6% MoM (ban in force 6 days)",
+                "-94.6% MoM; rank #32",
+                "Lowest since Jun-20; 4% of Jul-24 peak"
+              ]
+            },
+            {
+              "label": "Onshore (licensed) brands",
+              "cells": [
+                "100 (base)",
+                "n/a",
+                "-99.5% vs Aug",
+                "Betano/Bet365/Superbet absent from ranking"
+              ]
+            },
+            {
+              "label": "Offshore brands",
+              "cells": [
+                "5% of demand",
+                "n/a",
+                "91% of demand; -6% vs Aug",
+                "1win 30% (7x growth); Bingo Em Casa, Melbet gainers"
+              ]
+            },
+            {
+              "label": "Category demand (unbranded)",
+              "cells": [
+                "—",
+                "—",
+                "-37.9% MoM; betting -58%; casino/poker/live +2–8%",
+                "Lowest since Apr-20"
+              ]
+            },
+            {
+              "label": "Illegal share of GGR (GCI estimate)",
+              "cells": [
+                "—",
+                "74% (Q3-26, pre-MP) [unverified]",
+                "n/a",
+                "Single source"
+              ]
+            },
+            {
+              "label": "Clone sites of ex-licensed brands",
+              "cells": [
+                "—",
+                "—",
+                "525 sites / 100 brands (late Nov)",
+                "LegitBet screening"
+              ]
+            },
+            {
+              "label": "Sites referred for blocking",
+              "cells": [
+                "~25,000 (FY-2025)",
+                "13,241 (25 Sep–6 Oct)",
+                "n/a",
+                "Casa Civil: totals unknown"
+              ]
+            },
+            {
+              "label": "PF enforcement (24 Nov)",
+              "cells": [
+                "—",
+                "—",
+                "R$4.3bn (~$796m) traced; blocks up to R$1.1bn (~$204m) + R$3.2bn (~$593m)",
+                "Narco Azimut III / Oriente / Alicerce"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "October demand collapse",
+            "takeaway": "Blask's index fell 94.6% from September; licensed-brand demand fell 99.5% while offshore slipped only 6%, lifting offshore share from 5% to 91%.",
+            "points": [
+              "September closed 6% below August; October drop is steepest since January 2016, almost twice the April 2020 shock.",
+              "Brazil fell from first of 142 countries to 32nd, 3% below Greece; in August its index was 22 times Greece's.",
+              "October level is lowest since June 2020 and 4% of the July 2024 peak.",
+              "Unbranded demand fell 37.9%, driven by online betting (-58%); casino, poker and live-dealer rose 2–8%."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Brand leadership",
+            "takeaway": "Offshore 1win grew more than sevenfold since August to lead with 30%, while Betano, Bet365 and Superbet vanished from the ranking.",
+            "points": [
+              "The three held 49% of August demand (Betano 32%); Bingo Em Casa and Melbet also gained per Blask's 12 Oct note.",
+              "These operators will own customer relationships, affiliates and payment workarounds with no sunk outorga or compliance cost against re-licensed entrants in 2027–28."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Illegal market scale",
+            "takeaway": "Supply is adapting faster than the state can count it, with illegal share already estimated at 74% of GGR pre-ban.",
+            "points": [
+              "Gaming Compliance International Q3-2026 figure is one source; methodology not reviewed; unverified.",
+              "SPA blocked ~25,000 illegal sites in 2025; the MP's first twelve days produced 13,241 referrals.",
+              "525 clone sites within two months, Fortune-style slots and referral bonuses promising 'R$1m per invite'; Casa Civil cannot count illegal sites."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Implications for B2Tech",
+            "takeaway": "The 25.2m customer base is intact, supporting re-opening option value, but grey-market capture creates a channelisation problem for any licensed entrant.",
+            "points": [
+              "Future regime will be designed by a government re-elected partly on an anti-bets platform.",
+              "Operating offshore into Brazil is prohibited by Art. 1 and exposes platforms, payments partners and branches to Arts. 14–23 sanctions.",
+              "It is not a strategy a licensed-market operator can run."
+            ],
+            "quote": null
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "text": "Re-opening option is real and binary: if MP 1.394 lapses on 4 March 2027 (joint committee uninstalled, government deprioritising the vote) or is converted with amendments, Law 14.790 revives in some form and a market that was running at ~R$40bn (~$7.4bn) annualised GGR (H1-26 x2, estimate) reopens with far fewer licensed competitors than the 82 companies of July 2026.",
+        "tag": "structural"
+      },
+      {
+        "text": "The customer base is intact: 25.2m licensed bettors in 2025, 100.8m accounts, and October demand for casino/poker/live dealer actually rose 2–8% — the demand did not leave, the supply did. Brand equity of ex-licensed names remains valuable (525 clones are trading on it).",
+        "tag": "structural"
+      },
+      {
+        "text": "The government's own fiscal arithmetic — R$5.15bn (~$954m) of lost tax in 2027 per the EM, and SPA's R$8.8bn (~$1.63bn) of 2025 collections — plus R$1.14bn (~$211m) of club sponsorship income create a strong coalition (Finance, sport, states, Congress centrão) for re-regulation on tougher terms rather than permanent prohibition.",
+        "tag": "mixed"
+      },
+      {
+        "text": "Lottery is growing and untouched: Caixa stakes +5.4% to R$12.19bn (~$2.26bn) in H1-26, social transfers +25%; state lotteries continue. B2B lottery technology, retail terminals and Caixa's online channel are the only regulated gambling procurement in Brazil for 2027.",
+        "tag": "structural"
+      },
+      {
+        "text": "Compliance-technology demand is rising: BCB transaction-rejection systems (Art. 15), platform duty-of-care tooling, domain blocking at Anatel/CGI.br scale (13,241 referrals in 12 days) and AML forensics are now statutory obligations for banks, payment arrangements and platforms.",
+        "tag": "early"
+      },
+      {
+        "text": "Timing catalysts for a re-regulated market exist: the FIFA Women's World Cup in Brazil in 2027 (whose betting carve-out the MP revoked) and the 2027 Imposto Seletivo framework give Congress a concrete calendar to legislate against.",
+        "tag": "watch"
+      }
+    ],
+    "lowlights": [
+      {
+        "text": "Total prohibition is in force with the full weight of law: all 85 authorisations/188 brands extinguished 25 Oct 2026, R$30m (~$5.6m) outorgas expressly non-refundable, no new authorisations, pending applications void, state regimes closed. Brazil has shown that an authorisation carries no protection against policy reversal.",
+        "tag": "structural"
+      },
+      {
+        "text": "Political alignment is against the industry: the president who issued the MP was re-elected on 25 Oct 2026 (51.79%), the MP is a flagship public-health measure, and the STF rapporteur has publicly stressed gambling harms and frozen all lower-court challenges.",
+        "tag": "governance"
+      },
+      {
+        "text": "Lapse ≠ reinstatement: even if the MP dies on 4 March 2027, extinguished authorisations do not automatically revive, Congress must regulate transitional legal relations, and SPA re-licensing timing is unknown — a 2027 revenue contribution from Brazil should be modelled at zero.",
+        "tag": "structural"
+      },
+      {
+        "text": "Offshore entrenchment: with offshore brands at 91% of demand and 1win at 30% share, any future licensed market inherits a channelisation problem against operators with no sunk cost, no tax and no advertising constraint; GCI's (unverified) 74% pre-ban illegal share suggests the problem predates the MP.",
+        "tag": "structural"
+      },
+      {
+        "text": "Payments liability now sits with banks and payment arrangements (Pix included), with administrative forfeiture of blocked funds and 10%-of-revenue platform fines — any Brazilian entity, partner or branch of a group serving Brazilians offshore is exposed under Arts. 14–23.",
+        "tag": "structural"
+      },
+      {
+        "text": "Commercial collateral damage: sponsorship and media contracts are void or suspended (Betano–Flamengo; >R$600m (~$111m) of club revenue cut), affiliates face CDC sanctions, and clubs' lobbying may yield a narrow 'modulation' for sport rather than market re-opening.",
+        "tag": "one-off"
+      },
+      {
+        "text": "Data blackout: SPA has not published Q3-26 or product-split data, the Casa Civil cannot quantify blocked funds, and the EM's loss figures do not reconcile with SPA's 2025 collections — sizing any re-entry case relies on H1-26 and 2025 data that are already stale.",
+        "tag": "watch"
+      }
+    ],
+    "forecast": {
+      "intro": "The bridge is from a growing, fully regulated online market to zero licensed supply in a single quarter. FY-2025 regulated GGR was R$36.96bn (~$6.84bn); H1-2026 ran at R$20.07bn (~$3.72bn), +15.3%, implying ~R$40bn+ annualised had the regime continued. MP 1.394 (25 Sep 2026) halted deposits, took 188 brands offline on 6 Oct and extinguished all authorisations on 25 Oct, so Q4-2026 and — on the base case — all of 2027 regulated GGR is zero; the government's own EM books the tax loss at R$1.541bn (~$285m) for 2026 and R$5.15bn (~$954m) for 2027. The only division growing is lottery (Caixa H1-26 stakes +5.4%), which also picks up a 0.5% Imposto Seletivo from 2 Feb 2027. The moving parts are legislative (vote or lapse by 4 Mar 2027), judicial (ADI 8027 et al. with Fux) and administrative (BCB payment-blocking and SPA's handling of residual balances).",
+      "bridge": [
+        {
+          "title": "FY-2025 regulated GGR (SPA)",
+          "value": "R$36.96bn (~$6.84bn)",
+          "change": "base year"
+        },
+        {
+          "title": "H1-2026 regulated GGR (SPA via LAI)",
+          "value": "R$20.07bn (~$3.72bn)",
+          "change": "+15.3% YoY; June lowest month"
+        },
+        {
+          "title": "Oct-2026 onwards — MP 1.394 ban",
+          "value": "≈R$0 regulated GGR",
+          "change": "188 brands offline 6 Oct; authorisations extinguished 25 Oct"
+        },
+        {
+          "title": "2027 regulated GGR — base case",
+          "value": "R$0 (estimate)",
+          "change": "Unless MP lapses/amended by 4 Mar 2027 and SPA re-licenses"
+        }
+      ],
+      "view": "Our independent view is that **prohibition persists through at least H1-2027 under every scenario**, because even a lapse on 4 March 2027 does not restore extinguished authorisations and SPA would need months to re-license. We weight the outcomes roughly **45% conversion into law (possibly with sport-revenue 'modulation' and a casino ban kept), 35% lapse by congressional inertia, 20% conversion with substantive re-regulation** (higher GGR levy — the 18% previously sought — total ad ban, casino carve-out, tighter payments). **Regulated GGR: R$0 in 2027 base case; a re-regulated 2028 market would plausibly re-attain R$25–35bn (~$4.6–6.5bn) only with casino included** (estimate; casino appears to be the majority of demand). **Margins in any new regime will be structurally lower** than under Law 14.790 (higher levy, Imposto Seletivo, no bonuses, no advertising, offshore competition at 91% of demand today). **Leverage direction for the sector is negative**: outorga write-offs (R$30m per authorisation across 85 authorisations ≈ R$2.55bn, ~$472m, of sunk fees — derived), sponsorship break costs and wind-down compliance with no revenue. For B2Tech: **no capital deployment; retain the Brazilian entity and data in good standing (Arts. 10–11 obligations), monitor the three triggers below, and treat Caixa/state-lottery B2B and compliance tooling as the only 2027 revenue adjacency.**",
+      "watch": [
+        "4 Mar 2027 MP deadline: installation of the joint committee, choice of rapporteur, and whether the government whips a conversion vote or lets the MP lapse — and any transitional decree on extinguished authorisations.",
+        "STF ADI 8027/8024/8028/8035: PGR opinion, any modulation for clubs, and whether Fux's nationwide stay converts into a merits ruling in 2027.",
+        "BCB implementing regulation under MP Art. 15 (Pix rejection/return system) and first published figures on blocked funds — the test of whether offshore channelisation (91% of demand) can be dented.",
+        "SPA release of Jan–Sep 2026 GGR and any product split; Caixa reconciliation of the R$1.325bn (~$245m) refund pool and residual balances.",
+        "Offshore leader behaviour (1win, Melbet) and clone-site counts (525 at end-Nov); PF money-laundering operations as a proxy for the size of the grey market.",
+        "Club and confederation lobbying ahead of the 2027 Women's World Cup; any revived sponsorship (Betano–Flamengo suspension ends if the MP lapses).",
+        "Imposto Seletivo treatment of fixed-odds in any re-regulation bill and whether the 12%→18% GGR levy returns as the price of re-opening."
+      ]
+    },
+    "confidence": "MEDIUM",
+    "confidenceNote": "Legal texts (MP 1.394/2026, EM 2114/2026, Law 14.790, Law 15.421 Art. 68) and the MJSP 6 Oct shutdown notice were read in full from official portals — HIGH confidence on rules, dates and government fiscal estimates. Market-size data (2025 GGR R$36.96bn; H1-26 GGR R$20.07bn, RTP 92.2%; Q1-26 R$7.6bn; 25.2m bettors; 82/85/188 licence counts) are SPA/MF figures relayed through LAI responses and SPA releases reported by BNLData, Meio & Mensagem, Goal/Metrópoles — corroborated across ≥2 outlets but not read on gov.br directly (research-tool budget exhausted). NOT VERIFIED / n/a: sports-vs-casino GGR split; Q3-26 GGR; Pix share of deposits; BCB implementing rule under Art. 15; post-14 Oct refund reconciliation; GCI's 74% illegal-share estimate (single source); Entain/Flutter Brazil write-downs (headlines only); the 20% Brazilian-shareholder rule and the lapsed MP 1.303 (background knowledge). Implied turnover (~R$257bn H1-26), 12% destinations for 2025 (~R$4.4bn), sector outorga total (~R$2.55bn) and 2026–28 GGR scenarios are derived/estimates and labelled as such. FX: USD/BRL 5.40 ASSUMED for Oct 2026 — the spot rate could not be looked up before the tool budget ran out; all ~USD figures are indicative and scale linearly with the true rate. Blask figures measure search demand, not revenue or handle.",
+    "sources": [
+      {
+        "label": "MP 1.394/2026 — full text, Câmara dos Deputados (DOU Seção 1 Extra-A, 25 Sep 2026)",
+        "kind": "primary",
+        "url": "https://www2.camara.leg.br/legin/fed/medpro/2026/medidaprovisoria-1394-25-setembro-2026-800020-publicacaooriginal-181483-pe.html"
+      },
+      {
+        "label": "MP 1.394/2026 — Exposição de Motivos EM 2114/2026 (fiscal-loss estimates)",
+        "kind": "primary",
+        "url": "https://www2.camara.leg.br/legin/fed/medpro/2026/medidaprovisoria-1394-25-setembro-2026-800020-exposicaodemotivos-181492-pe.html"
+      },
+      {
+        "label": "MJSP notice 6 Oct 2026 — 'Bets fora do ar': 188 sites, R$1.325bn refunds, 13,241 blocks",
+        "kind": "primary",
+        "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/bets-fora-do-ar-plataformas-cumprem-determinacao-e-encerram-apostas-no-brasil"
+      },
+      {
+        "label": "Congresso Nacional — MPV 1394/2026 dossier (amendments, deadlines)",
+        "kind": "primary",
+        "url": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871/pdf"
+      },
+      {
+        "label": "Law 14.790/2023 (consolidated) — outorga, 15% IRPF, fiscalisation fee",
+        "kind": "primary",
+        "url": "https://normas.leg.br/?14790%402025-10-14=&urn=urn%3Alex%3Abr%3Afederal%3Alei%3A2023-12-29"
+      },
+      {
+        "label": "Law 15.421/2026 Art. 68 — FIFA fixed-odds carve-out (revoked by MP)",
+        "kind": "primary",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15421-1-junho-2026-799207-publicacaooriginal-179649-pl.html"
+      },
+      {
+        "label": "STF news 3 Nov 2026 — public hearing on MP 1.394 (ADIs 8024/8027/8028/8035)",
+        "kind": "primary",
+        "url": "https://noticias.stf.jus.br/postsnoticias/proibicao-das-bets-governo-defende-medida-e-setor-esportivo-alerta-para-prejuizos/"
+      },
+      {
+        "label": "STF news 3 Nov 2026 — hearing: health risks and illegal-market growth",
+        "kind": "primary",
+        "url": "https://noticias.stf.jus.br/postsnoticias/proibicao-das-bets-autoridades-e-especialistas-discutem-riscos-a-saude-e-avanco-do-mercado-ilegal/"
+      },
+      {
+        "label": "MPPR (state prosecutor) note — Fux suspends all suits on MP 1.394 nationwide (16 Nov 2026)",
+        "kind": "primary",
+        "url": "https://site.mppr.mp.br/consumidor/Noticia/STF-suspende-em-todo-o-pais-acoes-judiciais-que-questionam-MP-que-proibe-bets"
+      },
+      {
+        "label": "Blask — Brazil falls from 1st to 32nd after betting ban (18 Nov 2026)",
+        "kind": "secondary",
+        "url": "https://blask.com/en/news/2026-11-18/brazil-betting-ban-blask-index-ranking/"
+      },
+      {
+        "label": "TheGamblest — Brazil drops to 32nd in Blask ranking; Betano–Flamengo (1 Dec 2026)",
+        "kind": "secondary",
+        "url": "https://www.thegamblest.com/brazil-drops-to-32nd-in-blasks-global-igaming-demand-ranking-after-betting-ban/"
+      },
+      {
+        "label": "iGaming.News — Caixa H1-26 lottery results and SPA H1-26 GGR R$20.07bn via BNLData (10 Sep 2026)",
+        "kind": "secondary",
+        "url": "https://igaming.news/news/2026-09-10/receita-das-loterias-caixa-cresce-5-4-e-repasses-sociais-chegam-a-r-5-53-bilhoes"
+      },
+      {
+        "label": "BNLData — FactCheck: Bradesco BBI overstates Brazil GGR 2.5x; SPA H1-26 data via LAI",
+        "kind": "secondary",
+        "url": "https://bnldata.com.br/factcheck-relatorio-do-bradesco-bbi-superestima-em-25x-o-ggr-das-bets-no-brasil/"
+      },
+      {
+        "label": "BNLData — Q1-26: 15.2m CPFs, GGR R$7.6bn (SPA)",
+        "kind": "secondary",
+        "url": "https://bnldata.com.br/brasileiros-fazem-152-mi-de-apostas-em-bets-reguladas-no-1o-tri-de-2026/"
+      },
+      {
+        "label": "BNLData — June 2026 lowest monthly GGR (SPA via LAI)",
+        "kind": "secondary",
+        "url": "https://bnldata.com.br/ceo-yduqs-atribui-queda-em-matriculas-a-apostas-mas-dados-da-propria-empresa-e-arrecadacao-contradizem/"
+      },
+      {
+        "label": "BNLData — SPA/MF consultation 3/2026 on new authorisation rules (27 Jul–9 Sep 2026)",
+        "kind": "secondary",
+        "url": "https://bnldata.com.br/fazenda-abre-consulta-para-novas-regras-de-apostas-de-quota-fixa-no-pais/"
+      },
+      {
+        "label": "BNLData — MP risks lapsing; joint committee not installed",
+        "kind": "secondary",
+        "url": "https://bnldata.com.br/mp-das-bets-corre-risco-de-caducar-sem-que-o-congresso-sequer-instale-a-comissao-mista/"
+      },
+      {
+        "label": "BNLData — Caixa holds unused fixed-odds outorga; no uplift data",
+        "kind": "secondary",
+        "url": "https://bnldata.com.br/caixa-entra-no-rodizio-parece-expectativa-e-nenhum-numero/"
+      },
+      {
+        "label": "Meio & Mensagem — SPA 2025 balance: R$37bn GGR, 79 operators, 25.2m bettors, R$8.8bn taxes, 25k sites blocked",
+        "kind": "secondary",
+        "url": "https://www.meioemensagem.com.br/marketing/regulacao-das-bets-25-mil-sites-bloqueados-e-receita-de-r-37-bi"
+      },
+      {
+        "label": "Diário do Comércio — 2025 GGR R$37bn and 12% destinations",
+        "kind": "secondary",
+        "url": "https://diariodocomercio.com.br/legislacao/mercado-apostas-fecha-2025-r-37-bilhoes-receita/"
+      },
+      {
+        "label": "Mossoró Hoje — SPA 2025 balance: 100.8m accounts; casino provider shares",
+        "kind": "secondary",
+        "url": "https://mossorohoje.com.br/noticias/56476-apostas-online-movimentam-r-37-bilhoes-no-brasil-em-2025-primeiro-ano-completo-de-regulamentacao"
+      },
+      {
+        "label": "Goal.com — SPA list 15 Jul 2026: 82 companies / 85 authorisations / 188 brands / 185 domains",
+        "kind": "secondary",
+        "url": "https://www.goal.com/br/apostas/sites-de-apostas-legais/blt9d67b6dec0affbaa"
+      },
+      {
+        "label": "Metrópoles — 188 brands / 85 licensed companies",
+        "kind": "secondary",
+        "url": "https://www.metropoles.com/apostas/casas-de-apostas/bets-autorizadas"
+      },
+      {
+        "label": "Focus Gaming News — government to leave MP vote to 2027 (2 Dec 2026)",
+        "kind": "secondary",
+        "url": "https://focusgn.com/brasil/mp-bets-votacao-congresso"
+      },
+      {
+        "label": "Focus Gaming News — joint committee 41/52 members, 99 amendments",
+        "kind": "secondary",
+        "url": "https://focusgn.com/brasil/mp-bets-comissao-mista-parlamentares"
+      },
+      {
+        "label": "Focus Gaming News — GCI: illegal market 74% of GGR in Q3-26 (unverified estimate)",
+        "kind": "secondary",
+        "url": "https://focusgn.com/brasil/bets-ilegais-74-receita-brasil-estudo-gci"
+      },
+      {
+        "label": "O Tempo — Alcolumbre extends MP 60 days; deadline 4 Mar 2027 (11 Nov 2026)",
+        "kind": "secondary",
+        "url": "https://www.otempo.com.br/politica/congresso/2026/11/11/alcolumbre-prorroga-proibicao-das-bets-por-mais-60-dias-prazo-vai-ate-marco-de-2027"
+      },
+      {
+        "label": "Yogonet — none of 19 federal suits has an injunction (28 Oct 2026)",
+        "kind": "secondary",
+        "url": "https://www.yogonet.com/brasil/noticias/2026/10/28/10699-nenhuma-das-19-acoes-contra-a-proibicao-das-bets-tem-liminar-em-vigor-na-justica-federal"
+      },
+      {
+        "label": "Yogonet — Casa Civil cannot quantify blocked funds/illegal sites (25 Nov 2026)",
+        "kind": "secondary",
+        "url": "https://www.yogonet.com/brasil/noticias/2026/11/25/10952-governo-nao-sabe-quanto-dinheiro-bloqueou-nem-quantos-sites-ilegais-existem-apos-mp-das-bets"
+      },
+      {
+        "label": "Yogonet — 525 clone sites using 100 ex-licensed brands (25 Nov 2026)",
+        "kind": "secondary",
+        "url": "https://www.yogonet.com/brasil/noticias/2026/11/25/10951-dois-meses-apos-mp-das-bets-525-sites-ainda-clonam-marcas-de-apostas"
+      },
+      {
+        "label": "Yogonet — PF operations: R$4.3bn via illegal bets (25 Nov 2026)",
+        "kind": "secondary",
+        "url": "https://www.yogonet.com/brasil/noticias/2026/11/25/10941-pf-mira-grupo-suspeito-de-usar-bets-ilegais-em-esquema-bilionario"
+      },
+      {
+        "label": "Hub Político — TSE 2026 runoff result: Lula 51.79%",
+        "kind": "secondary",
+        "url": "https://hubpolitico.com.br/eleicoes/2026/apuracao"
+      },
+      {
+        "label": "Comsefaz — MP 1.399/2026 Imposto Seletivo rates 2027 (0.5% prognósticos)",
+        "kind": "secondary",
+        "url": "https://comsefaz.org.br/novo/mp-1-399-2026-institui-imposto-seletivo-para-2027-com-aliquotas-de-ate-667-e-reducao-da-referencia-da-cbs/"
+      },
+      {
+        "label": "Lei em Campo — IBJR simulation (+101% illegal revenue if 70% migrates); IS paradox",
+        "kind": "secondary",
+        "url": "https://leiemcampo.substack.com/p/proibicao-das-bets-levantamento-do"
+      },
+      {
+        "label": "iGaming.News — DigiPlus evaluating action to recover Brazil licence fee (30 Nov 2026, headline)",
+        "kind": "secondary",
+        "url": "https://igaming.news/news/2026-11-30/digiplus-avalia-medidas-juridicas-para-recuperar-taxa-de-licenciamento-de-apostas-no-brasi"
+      }
+    ],
+    "docType": "regulator"
+  }
+}

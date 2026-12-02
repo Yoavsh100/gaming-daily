@@ -1,0 +1,1588 @@
+{
+  "company": {
+    "name": "Macau",
+    "ticker": "",
+    "exchange": ""
+  },
+  "period": "NOVEMBER 2026",
+  "model": "claude-fable-5-1",
+  "usage": {
+    "input": 1250247,
+    "output": 42572,
+    "searches": 15,
+    "fetches": 10,
+    "uncached": 66,
+    "cacheRead": 1176934,
+    "cacheWrite": 73247,
+    "turns": 1
+  },
+  "prepared": "2 Dec 2026",
+  "report": {
+    "releaseDate": "1 Dec 2026",
+    "currency": "MOP (Macanese pataca); tables in MOP millions unless stated; ~USD at USD/MOP 8.06",
+    "verdict": "Macau's November 2026 casino GGR of MOP 18.77bn (~$2.33bn) fell 11.0% YoY and 13.4% MoM — the sixth consecutive annual decline — leaving Jan–Nov at MOP 227.57bn (~$28.2bn), +0.5%. The market is a closed, six-concession, 100%-land-based oligopoly taxed at an effective 40% of GGR with zero online channel, a near-total gambling-advertising ban from 1 Jan 2027 and a regulator/Beijing axis that is tightening, not loosening. For B2Tech the only door is B2B equipment/ETG supply into a mass-market that is now shrinking; there is no B2C route and none is coming before the concessions expire in 2032.",
+    "kpis": [
+      {
+        "label": "Nov-26 casino GGR",
+        "value": "MOP 18.77bn (~$2.33bn)",
+        "delta": "-11.0% YoY / -13.4% MoM",
+        "dir": "down"
+      },
+      {
+        "label": "Jan–Nov 26 GGR",
+        "value": "MOP 227.57bn (~$28.2bn)",
+        "delta": "+0.5% YoY; 96.4% of MOP 236bn target",
+        "dir": "up"
+      },
+      {
+        "label": "Q3-26 mass baccarat GGR",
+        "value": "MOP 33.61bn (~$4.17bn)",
+        "delta": "-7.9% YoY / -4.4% QoQ",
+        "dir": "down"
+      },
+      {
+        "label": "Q3-26 slot GGR",
+        "value": "MOP 4.09bn (~$0.51bn)",
+        "delta": "+18.8% YoY; 6.8% share",
+        "dir": "up"
+      },
+      {
+        "label": "Gaming tax take Jan–Oct 26",
+        "value": "MOP 81.53bn (~$10.1bn)",
+        "delta": "+5.2% YoY; 88.1% of budget",
+        "dir": "up"
+      },
+      {
+        "label": "Licensed casinos",
+        "value": "20 (6 concessionaires)",
+        "delta": "from 30 after satellite phase-out 31 Dec 25",
+        "dir": "down"
+      }
+    ],
+    "summary": [
+      "**Sixth straight monthly decline, and the second-worst of the year.** DICJ data released 1 Dec 2026 put November casino GGR at MOP 18,774m (~$2.33bn), -11.0% YoY from MOP 21,088m (~$2.62bn) and -13.4% MoM from October's MOP 21,680m (~$2.69bn). Only June (-12.1%) was worse in 2026.",
+      "**Year-to-date is still fractionally positive, but only because of a strong Q1.** Jan–Nov GGR is MOP 227,570m (~$28.2bn), +0.5% vs MOP 226,515m (~$28.1bn). Summing the DICJ monthly prints: Q1 +14.3%, Q2 -0.1%, Q3 -3.8%, Q4-to-date (Oct+Nov) -10.5%. The deceleration is demand-led; supply (6,000 tables / 12,000 machines) is unchanged.",
+      "**The government's MOP 236bn (~$29.3bn) 2026 GGR target will be met arithmetically, not substantively.** Jan–Nov equals 96.4% of target; December needs only MOP 8.43bn (~$1.05bn), roughly 40% of the 2026 monthly average. On Citi's cut December forecast of MOP 20.5bn (~$2.54bn) full-year 2026 lands near MOP 248bn (~$30.8bn), +0.3% on 2025's MOP 247.4bn (~$30.7bn) — i.e. a flat year after +9.1% in 2025 (estimate).",
+      "**Base effect explains part, not all, of November.** DICJ (via TDM) pointed to Macau's co-hosting of the National Games in November 2025 inflating the comparator. But Seaport Research estimates November VIP GGR fell ~20% and mass 7–9%, with low VIP hold, and cites weaker China macro, a falling A-share market and PRC tax enforcement on offshore trusts hitting high-end play — structural, not calendar, drivers.",
+      "**Mass baccarat — the market's core — is the line that is breaking.** DICJ Q3-26 by-game data: mass/premium-mass baccarat MOP 33,612m (~$4.17bn), -7.9% YoY and -4.4% QoQ, 55.8% of GGR; VIP baccarat MOP 16,906m (~$2.10bn), +0.1% YoY (+6.3% QoQ after an 18.8% Q2 fall), 28.1% share; slots MOP 4,091m (~$0.51bn), +18.8% YoY, 6.8% share on a flat 12,000-machine base. Total mass incl. slots MOP 43,310m (~$5.37bn), -5.2%. Baccarat was 85.1% of 2025 GGR across 16 permitted games.",
+      "**Online penetration is 0% by law, and the direction is toward harder prohibition.** No online gaming licences exist or are contemplated; concessions are casino-only. Law 20/2024 (illegal gambling crimes, in force 29 Oct 2024) created a specific online-gambling offence and criminalised unlicensed currency exchange for gambling. The DICJ homepage carries a standing 'illegal website' notice. Horse racing (Macau Jockey Club) ended in 2024; the sports-lottery concession (Macau Slot) is immaterial to market size [figures n/a this cycle].",
+      "**Regulator and framework.** The Gaming Inspection and Coordination Bureau (DICJ) regulates under Law 16/2001 (Legal Framework for the Operations of Casino Games of Fortune) as amended by Law 7/2022. Six concessions (Sands China, Galaxy, SJM Resorts, Melco, Wynn Macau, MGM China) run 1 Jan 2023–31 Dec 2032; there is no mechanism for additional licences during the term. Chief Executive Dispatch 161/2022 caps the market at 6,000 gaming tables and 12,000 gaming machines.",
+      "**Tax is 40% of GGR, effectively, on a GGR base — the highest headline casino tax among major jurisdictions.** The special gaming tax is 35% of GGR; concessionaires also pay contributions of up to 5% of GGR to the Macao Foundation and to urban-development/tourism/social-security funds, giving the 40% effective rate cited by the Financial Services Bureau (DSF) reporting. Fixed and per-table/machine premiums apply on top [premium amounts not re-verified this cycle].",
+      "**Tax take is running ahead of GGR because of the one-month lag.** DSF data: gaming tax Jan–Oct 2026 MOP 81.53bn (~$10.1bn), +5.2% YoY (vs +5.9% through September), equal to 88.1% of the MOP 92.53bn (~$11.5bn) 2026 budget. October alone was MOP 6.96bn (~$0.86bn), -17% MoM and -1.4% YoY, reflecting September's weak GGR. Gaming tax was 84.1% of current government revenue (MOP 96.94bn / ~$12.0bn) and 83% of total revenue (MOP 98.2bn / ~$12.2bn) — fiscal dependence is near-total.",
+      "**Supply has been consolidated, not expanded.** The Law 7/2022 three-year transition for third-party-owned 'satellite' casinos expired 31 Dec 2025; all 11 remaining (9 SJM, 1 Galaxy, 1 Melco; ~480 tables per DICJ) closed, cutting the casino count from 30 to 20. SJM intends to acquire the Ponte 16 and L'Arc properties and re-open them as directly-managed casinos. The 6,000/12,000 caps were left intact, so tables migrate to concessionaire-owned floors rather than disappearing.",
+      "**Operator landscape — six integrated-resort groups with government-fixed capacity.** Approved maxima from 2023: Venetian/Sands China 1,680 tables & 3,700 machines; SJM 1,250 & 1,700; Galaxy 1,000 & 1,700; MGM 750 & 1,700; Melco 750 & 2,100; Wynn 570 & 1,100. Sands and Galaxy are the structural share leaders in mass; Q3-26 GGR shares by operator were not obtained this cycle [n/a].",
+      "**Advertising: near-total ban from 1 Jan 2027.** Law 7/2026 (Advertising Law), passed 28 Apr 2026, gazetted 11 May 2026, replaces the 1989 law and prohibits dissemination of gambling advertising 'by any means' (art. 19(1)), explicitly covering websites, apps and social networks. Carve-outs: concessionaires inside their own gaming areas/venues and authorised official websites, and gaming-equipment trade exhibitions. Fines MOP 5,000–80,000 (~$620–9,900) per breach for advertiser, agency and publisher; MOP 2,000–50,000 (~$250–6,200) for brand ambassadors and live-streamers.",
+      "**Responsible gambling is statute-based, not operator-discretionary.** Minimum casino entry age is 21 and off-duty casino employees are barred from gaming floors (Law 10/2012 as amended); Law 7/2022 embedded responsible-gambling duties in the concession regime; DICJ runs a self-exclusion scheme and publishes exclusion/entry rules [details not re-read this cycle].",
+      "**Enforcement and political direction of travel is unambiguously restrictive.** Beijing's cross-border-gambling campaign, PRC capital controls, Law 16/2022 junket reforms (single-concessionaire, commission-only), Law 20/2024, the satellite phase-out and the 2027 ad ban form one trajectory: fewer intermediaries, more direct concessionaire accountability, zero tolerance for online or offshore solicitation. There is no visible constituency for liberalisation.",
+      "**Labour is contracting with the market.** Gaming-sector employment of local residents fell to 62,100 in Q3 2026, the lowest since comparable quarterly records began in 2013 — consistent with satellite closures, ETG substitution and a shrinking mass floor.",
+      "**Sell-side has capitulated on 2027.** CLSA cut its 2027 GGR forecast by 8.1% to MOP 238.27bn (~$29.6bn), below the government's own 2027 target [exact official figure unverified]; Seaport sees Q4-26 -7.8% and FY26 +0.3%; Citi trimmed December to MOP 20.5bn (~$2.54bn).",
+      "**Payments reality: HKD-denominated chips, PRC capital controls, criminalised informal FX.** Play is in HKD (MOP pegged at 1 HKD = 1.03 MOP, per DICJ); mainland visitors face annual FX quotas and card-withdrawal limits, and Law 20/2024 criminalised the 'money-changer' channel that financed premium-mass play. No mobile-money or e-wallet betting exists because there is no online or remote channel. [Transaction-level data n/a.]",
+      "**Read-through for B2Tech.** Macau offers no B2C entry and no online optionality through 2032. The addressable opportunity is B2B — slot/ETG hardware, systems and LMG stadiums into a 12,000-machine cap where slots are the only growing line (+18.8%) and the ad law exempts equipment exhibitions. But a flat-to-falling mass market, 40% GGR tax and operator capex discipline mean procurement cycles will be price-led. Treat Macau as a reference market for Asian product design, not a revenue market."
+    ],
+    "groupTable": {
+      "note": "Macau market summary (MOP m unless stated)",
+      "columns": [
+        "Value (MOP)",
+        "~USD",
+        "YoY / vs comparator",
+        "Period",
+        "Source"
+      ],
+      "rows": [
+        {
+          "label": "Casino gross gaming revenue (GGR)",
+          "kind": "group"
+        },
+        {
+          "label": "Monthly casino GGR",
+          "indent": true,
+          "cells": [
+            "18,774",
+            "~$2.33bn",
+            "-11.0% YoY; -13.4% MoM",
+            "Nov 2026",
+            "DICJ (1 Dec 2026)"
+          ]
+        },
+        {
+          "label": "Cumulative casino GGR",
+          "indent": true,
+          "cells": [
+            "227,570",
+            "~$28.2bn",
+            "+0.5% YoY (vs 226,515)",
+            "Jan–Nov 2026",
+            "DICJ"
+          ]
+        },
+        {
+          "label": "Government GGR forecast",
+          "indent": true,
+          "cells": [
+            "236,000",
+            "~$29.3bn",
+            "96.4% achieved; Dec needs 8,430",
+            "FY2026 budget",
+            "DSF / govt"
+          ]
+        },
+        {
+          "label": "Full-year casino GGR",
+          "indent": true,
+          "cells": [
+            "247,400",
+            "~$30.7bn",
+            "+9.1% YoY",
+            "FY2025",
+            "DICJ"
+          ]
+        },
+        {
+          "label": "Quarterly casino GGR",
+          "indent": true,
+          "cells": [
+            "60,215",
+            "~$7.47bn",
+            "-3.8% YoY; -1.3% QoQ",
+            "Q3 2026",
+            "DICJ quarterly"
+          ]
+        },
+        {
+          "label": "GGR by product (Q3 2026)",
+          "kind": "group"
+        },
+        {
+          "label": "VIP baccarat",
+          "indent": true,
+          "cells": [
+            "16,906",
+            "~$2.10bn",
+            "+0.1% YoY; 28.1% share",
+            "Q3 2026",
+            "DICJ"
+          ]
+        },
+        {
+          "label": "Mass + premium-mass baccarat",
+          "indent": true,
+          "cells": [
+            "33,612",
+            "~$4.17bn",
+            "-7.9% YoY; 55.8% share",
+            "Q3 2026",
+            "DICJ"
+          ]
+        },
+        {
+          "label": "Slot machines",
+          "indent": true,
+          "cells": [
+            "4,091",
+            "~$0.51bn",
+            "+18.8% YoY; 6.8% share",
+            "Q3 2026",
+            "DICJ"
+          ]
+        },
+        {
+          "label": "Total mass market incl. slots",
+          "indent": true,
+          "cells": [
+            "43,310",
+            "~$5.37bn",
+            "-5.2% YoY; 71.9% share",
+            "Q3 2026",
+            "DICJ"
+          ]
+        },
+        {
+          "label": "Channel split",
+          "kind": "group"
+        },
+        {
+          "label": "Retail (land-based casino) share of GGR",
+          "indent": true,
+          "cells": [
+            "100%",
+            "—",
+            "unchanged",
+            "2026",
+            "Law 16/2001; Law 20/2024"
+          ]
+        },
+        {
+          "label": "Online penetration",
+          "indent": true,
+          "cells": [
+            "0% (prohibited)",
+            "—",
+            "no licences; online offence",
+            "2026",
+            "Law 20/2024"
+          ]
+        },
+        {
+          "label": "Tax regime",
+          "kind": "group"
+        },
+        {
+          "label": "Special gaming tax (base: GGR)",
+          "indent": true,
+          "cells": [
+            "35% of GGR",
+            "—",
+            "unchanged since 2001",
+            "2023–2032 concessions",
+            "Law 16/2001 as amended"
+          ]
+        },
+        {
+          "label": "Statutory contributions (base: GGR)",
+          "indent": true,
+          "cells": [
+            "up to 5% of GGR",
+            "—",
+            "→ 40% effective rate",
+            "2023–2032",
+            "Law 7/2022; DSF"
+          ]
+        },
+        {
+          "label": "Gaming tax take",
+          "indent": true,
+          "cells": [
+            "81,530",
+            "~$10.1bn",
+            "+5.2% YoY; 88.1% of budget",
+            "Jan–Oct 2026",
+            "DSF"
+          ]
+        },
+        {
+          "label": "Gaming tax budget",
+          "indent": true,
+          "cells": [
+            "92,530",
+            "~$11.5bn",
+            "—",
+            "FY2026",
+            "DSF"
+          ]
+        },
+        {
+          "label": "Gaming tax share of current govt revenue",
+          "indent": true,
+          "cells": [
+            "84.1%",
+            "—",
+            "of 96,940 (~$12.0bn)",
+            "Jan–Oct 2026",
+            "DSF"
+          ]
+        },
+        {
+          "label": "Licensing & supply",
+          "kind": "group"
+        },
+        {
+          "label": "Concessionaires",
+          "indent": true,
+          "cells": [
+            "6",
+            "—",
+            "no new licences to 2032",
+            "1 Jan 2023–31 Dec 2032",
+            "Law 7/2022"
+          ]
+        },
+        {
+          "label": "Licensed casinos",
+          "indent": true,
+          "cells": [
+            "20",
+            "—",
+            "from 30 (11 satellites closed)",
+            "31 Dec 2025",
+            "DICJ / gov.mo"
+          ]
+        },
+        {
+          "label": "Gaming tables (cap)",
+          "indent": true,
+          "cells": [
+            "6,000",
+            "—",
+            "cap unchanged",
+            "2026",
+            "CE Dispatch 161/2022"
+          ]
+        },
+        {
+          "label": "Gaming machines (cap)",
+          "indent": true,
+          "cells": [
+            "12,000",
+            "—",
+            "cap unchanged",
+            "2026",
+            "CE Dispatch 161/2022"
+          ]
+        },
+        {
+          "label": "Concession premium / licence fees",
+          "indent": true,
+          "cells": [
+            "n/a [unverified this cycle]",
+            "—",
+            "fixed + per-table/machine",
+            "2023–2032",
+            "Concession contracts"
+          ]
+        },
+        {
+          "label": "Gaming employment (local residents)",
+          "indent": true,
+          "cells": [
+            "62,100",
+            "—",
+            "lowest since 2013",
+            "Q3 2026",
+            "DSEC via press"
+          ]
+        }
+      ]
+    },
+    "segments": [
+      {
+        "name": "Monthly GGR run-rate & the November print",
+        "headline": "Six straight YoY declines; Q4-to-date -10.5%; the 2026 target survives only on Q1's +14.3%.",
+        "narrative": [
+          "The DICJ figure for November 2026 is MOP 18,774m (~$2.33bn), down 11.0% from MOP 21,088m (~$2.62bn) in November 2025 and 13.4% below October's MOP 21,680m (~$2.69bn). Cumulative Jan–Nov GGR of MOP 227,570m (~$28.2bn) is 0.5% ahead of the MOP 226,515m (~$28.1bn) recorded a year earlier. The eleven monthly prints sum to MOP 227,567m, within rounding of the regulator's cumulative figure, which gives confidence that the secondary-source monthly series reproduced below is faithful to DICJ.",
+          "The shape of the year matters more than the headline. January (+24.0%), March (+15.0%) and May (+6.7%) carried the first five months; from June every month has been negative (-12.1%, -8.4%, -1.2%, -1.2%, -10.0%, -11.0%). Aggregating: Q1 MOP 65,872m (+14.3%), Q2 MOP 61,027m (-0.1%), Q3 MOP 60,214m (-3.8%), Q4-to-date MOP 40,454m (-10.5%). October's Golden Week and November's post-National-Games comparator both failed to arrest the trend, so the decline is now broad across the calendar rather than event-specific.",
+          "DICJ itself, responding to TDM, cited the November 2025 National Games (co-hosted by Macau) as an unfavourable base. That is legitimate but partial: Seaport Research estimates November VIP GGR down roughly 20% and mass down 7–9%, with low VIP hold, and attributes the weakness to mainland macro conditions, a falling stock market and PRC tax enforcement on offshore trusts affecting high-end customers. Those are the same factors cited for June's -12.1%, before any base effect existed.",
+          "The government's FY2026 GGR forecast of MOP 236bn (~$29.3bn) is 96.4% achieved; December needs only MOP 8,430m (~$1.05bn), around 40% of the 2026 monthly average, so the target is safe. The more meaningful benchmark is December 2025's MOP 20,885m (~$2.59bn): Citi has cut its December forecast to MOP 20.5bn (~$2.54bn) and Seaport models -2%, which would leave FY2026 at roughly MOP 248bn (~$30.8bn), +0.3% on 2025 (estimate). After +9.1% in 2025, Macau has effectively stalled at ~85% of the 2019 peak.",
+          "For an operator the implication is that Macau's demand is a function of mainland Chinese household wealth and policy, not of marketing or product. There is no lever — advertising, bonusing, online — available to a concessionaire to offset a mainland downturn, and from 1 January 2027 even in-market promotion outside casino premises is illegal."
+        ],
+        "table": {
+          "note": "Monthly casino GGR (MOP m)",
+          "columns": [
+            "2026",
+            "2025",
+            "YoY",
+            "~USD bn (2026)"
+          ],
+          "rows": [
+            {
+              "label": "January",
+              "cells": [
+                "22,633",
+                "18,254",
+                "+24.0%",
+                "~$2.81bn"
+              ]
+            },
+            {
+              "label": "February",
+              "cells": [
+                "20,627",
+                "19,744",
+                "+4.5%",
+                "~$2.56bn"
+              ]
+            },
+            {
+              "label": "March",
+              "cells": [
+                "22,612",
+                "19,659",
+                "+15.0%",
+                "~$2.81bn"
+              ]
+            },
+            {
+              "label": "Q1",
+              "kind": "emphasis",
+              "cells": [
+                "65,872",
+                "57,657",
+                "+14.3%",
+                "~$8.17bn"
+              ]
+            },
+            {
+              "label": "April",
+              "cells": [
+                "19,894",
+                "18,858",
+                "+5.5%",
+                "~$2.47bn"
+              ]
+            },
+            {
+              "label": "May",
+              "cells": [
+                "22,611",
+                "21,193",
+                "+6.7%",
+                "~$2.81bn"
+              ]
+            },
+            {
+              "label": "June",
+              "cells": [
+                "18,522",
+                "21,064",
+                "-12.1%",
+                "~$2.30bn"
+              ]
+            },
+            {
+              "label": "Q2",
+              "kind": "emphasis",
+              "cells": [
+                "61,027",
+                "61,115",
+                "-0.1%",
+                "~$7.57bn"
+              ]
+            },
+            {
+              "label": "July",
+              "cells": [
+                "20,260",
+                "22,125",
+                "-8.4%",
+                "~$2.51bn"
+              ]
+            },
+            {
+              "label": "August",
+              "cells": [
+                "21,891",
+                "22,156",
+                "-1.2%",
+                "~$2.72bn"
+              ]
+            },
+            {
+              "label": "September",
+              "cells": [
+                "18,063",
+                "18,289",
+                "-1.2%",
+                "~$2.24bn"
+              ]
+            },
+            {
+              "label": "Q3",
+              "kind": "emphasis",
+              "cells": [
+                "60,214",
+                "62,570",
+                "-3.8%",
+                "~$7.47bn"
+              ]
+            },
+            {
+              "label": "October",
+              "cells": [
+                "21,680",
+                "24,086",
+                "-10.0%",
+                "~$2.69bn"
+              ]
+            },
+            {
+              "label": "November",
+              "cells": [
+                "18,774",
+                "21,088",
+                "-11.0%",
+                "~$2.33bn"
+              ]
+            },
+            {
+              "label": "Q4-to-date (Oct–Nov)",
+              "kind": "emphasis",
+              "cells": [
+                "40,454",
+                "45,174",
+                "-10.5%",
+                "~$5.02bn"
+              ]
+            },
+            {
+              "label": "Jan–Nov (DICJ cumulative)",
+              "kind": "emphasis",
+              "cells": [
+                "227,570",
+                "226,515",
+                "+0.5%",
+                "~$28.2bn"
+              ]
+            },
+            {
+              "label": "December",
+              "cells": [
+                "n/a (due 1–3 Jan 2027)",
+                "20,885",
+                "—",
+                "—"
+              ]
+            },
+            {
+              "label": "Full year",
+              "kind": "emphasis",
+              "cells": [
+                "~248,000 (est.)",
+                "247,400",
+                "~+0.3% (est.)",
+                "~$30.8bn"
+              ],
+              "footnote": "FY2026 estimate assumes December ≈ MOP 20.5bn (Citi). Monthly 2026/2025 figures from DICJ as reproduced by World Casino Directory; sums reconcile to DICJ cumulative totals within rounding."
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "November print",
+            "takeaway": "November 2026 GGR of MOP 18,774m (~$2.33bn) fell 11.0% YoY and 13.4% MoM; Jan–Nov is only 0.5% ahead of 2025.",
+            "points": [
+              "November 2025 comparator was MOP 21,088m (~$2.62bn); October 2026 was MOP 21,680m (~$2.69bn).",
+              "Cumulative Jan–Nov GGR MOP 227,570m (~$28.2bn) versus MOP 226,515m (~$28.1bn) a year earlier.",
+              "Eleven monthly prints sum to MOP 227,567m, within rounding of DICJ's cumulative figure, confirming the monthly series is faithful."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Shape of the year",
+            "takeaway": "Six straight YoY declines since June; Q4-to-date is -10.5% and the decline is now broad across the calendar, not event-specific.",
+            "points": [
+              "January (+24.0%), March (+15.0%) and May (+6.7%) carried the first five months.",
+              "From June every month negative: -12.1%, -8.4%, -1.2%, -1.2%, -10.0%, -11.0%.",
+              "Q1 MOP 65,872m (+14.3%), Q2 MOP 61,027m (-0.1%), Q3 MOP 60,214m (-3.8%), Q4-to-date MOP 40,454m (-10.5%).",
+              "October's Golden Week and November's post-National-Games comparator both failed to arrest the trend."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Drivers of weakness",
+            "takeaway": "The National Games base effect is legitimate but partial; mainland macro, falling stocks and PRC tax enforcement drove weakness before any base effect existed.",
+            "points": [
+              "DICJ, responding to TDM, cited the November 2025 National Games (co-hosted by Macau) as an unfavourable base.",
+              "Seaport Research estimates November VIP GGR down roughly 20% and mass down 7–9%, with low VIP hold.",
+              "Seaport attributes weakness to mainland macro conditions, a falling stock market and PRC tax enforcement on offshore trusts affecting high-end customers.",
+              "The same factors were cited for June's -12.1%."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "FY2026 outlook",
+            "takeaway": "The MOP 236bn (~$29.3bn) government target is safe at 96.4% achieved, but FY2026 is tracking roughly +0.3% on 2025 (estimate).",
+            "points": [
+              "December needs only MOP 8,430m (~$1.05bn), around 40% of the 2026 monthly average.",
+              "More meaningful benchmark is December 2025's MOP 20,885m (~$2.59bn); Citi cut its December forecast to MOP 20.5bn (~$2.54bn), Seaport models -2%.",
+              "That leaves FY2026 at roughly MOP 248bn (~$30.8bn), +0.3% on 2025 (estimate).",
+              "After +9.1% in 2025, Macau has effectively stalled at ~85% of the 2019 peak."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Operator implication",
+            "takeaway": "Macau demand is a function of mainland household wealth and policy; no operator lever can offset a mainland downturn.",
+            "points": [
+              "No lever — advertising, bonusing, online — is available to a concessionaire to offset a mainland downturn.",
+              "From 1 January 2027 even in-market promotion outside casino premises is illegal."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Product mix — VIP, mass baccarat and slots (DICJ Q3 2026 by-game data)",
+        "headline": "Mass baccarat -7.9% is the whole problem; VIP is flat at a low base; slots +18.8% are the only growth line but just 6.8% of GGR.",
+        "narrative": [
+          "DICJ's quarterly statistics by game type put Q3 2026 casino GGR at MOP 60,215m (~$7.47bn), -3.8% YoY from MOP 62,570m (~$7.76bn) and -1.3% QoQ. The 'Baccarat' line — which Inside Asian Gaming and others confirm aggregates mass and premium-mass tables — generated MOP 33,612m (~$4.17bn), down 7.9% from MOP 36,496m (~$4.53bn) and 4.4% below Q2. That MOP 2.88bn (~$357m) annual decline exceeds the fall in total GGR, meaning every other line in aggregate grew. Mass baccarat's share is 55.8%; the broader mass segment including slots and electronic products was MOP 43,310m (~$5.37bn), -5.2% YoY, 71.9% of the total.",
+          "VIP baccarat was MOP 16,906m (~$2.10bn), +0.1% YoY and +6.3% QoQ, 28.1% of GGR (27.0% a year earlier). The sequential bounce follows an 18.8% Q2 collapse and leaves VIP 13.6% below Q1. Nine-month VIP baccarat was MOP 52,380m (~$6.50bn), +9.9% YoY, decelerating from +15.2% at the half-year. Two caveats: DICJ classifies VIP by table segmentation inside the resorts, so it reports a materially higher VIP share than the concessionaires themselves (who treat most of this as premium mass); and post-Law 16/2022, 'VIP' is overwhelmingly direct premium play rather than junket-rolled volume. Seaport's estimate of ~-20% VIP in November implies Q4 will reverse the Q3 stabilisation.",
+          "Slots are the one unambiguous growth story: MOP 4,091m (~$0.51bn), +18.8% YoY (-0.5% QoQ), lifting share to 6.8% from 5.5%, on an unchanged 12,000-machine cap. The residual (total less VIP baccarat, mass baccarat and slots) of roughly MOP 5.6bn (~$0.70bn, 9.3%) covers the other permitted table games plus live multi-game (LMG) and electronic table terminals — Q3 2025 LMG alone was MOP 1.24bn (~$0.15bn). Operators are using LMG stadiums (e.g. Grand Lisboa's 60-terminal U2 floor opened December 2024) to serve lower-value mass players at lower labour cost, which also helps explain why local gaming employment has fallen to a 2013 low of 62,100.",
+          "For 2025 as a whole DICJ reported baccarat at 85.1% of GGR across 16 permitted games; nothing in 2026 has changed that concentration. The commercial read is that Macau's mass floor is now shrinking in real terms with no structural offset other than machine substitution, and that machine growth of ~MOP 0.65bn a quarter cannot replace a MOP 2.9bn quarterly loss in mass baccarat. Product innovation on the table side (side bets, progressive baccarat, smart tables) is where concessionaires will look for yield, which is the one area where a B2B supplier has a conversation to have."
+        ],
+        "table": {
+          "note": "Q3 2026 GGR by product (MOP m)",
+          "columns": [
+            "Q3-26",
+            "QoQ",
+            "YoY",
+            "Share of GGR",
+            "Q3-25",
+            "9M-26",
+            "9M YoY"
+          ],
+          "rows": [
+            {
+              "label": "VIP baccarat",
+              "cells": [
+                "16,906",
+                "+6.3%",
+                "+0.1%",
+                "28.1%",
+                "16,900",
+                "52,380",
+                "+9.9%"
+              ]
+            },
+            {
+              "label": "Mass + premium-mass baccarat",
+              "cells": [
+                "33,612",
+                "-4.4%",
+                "-7.9%",
+                "55.8%",
+                "36,496",
+                "n/a",
+                "n/a"
+              ]
+            },
+            {
+              "label": "Slot machines",
+              "cells": [
+                "4,091",
+                "-0.5%",
+                "+18.8%",
+                "6.8%",
+                "3,440",
+                "n/a",
+                "n/a"
+              ]
+            },
+            {
+              "label": "Other table games, LMG & ETG (derived residual)",
+              "cells": [
+                "~5,606",
+                "n/a",
+                "n/a",
+                "~9.3%",
+                "n/a",
+                "n/a",
+                "n/a"
+              ],
+              "footnote": "Residual = total less the three disclosed lines; Q3-25 LMG alone was MOP 1,240m."
+            },
+            {
+              "label": "Total mass market incl. slots",
+              "kind": "emphasis",
+              "cells": [
+                "43,310",
+                "-4.0%",
+                "-5.2%",
+                "71.9%",
+                "~45,690",
+                "n/a",
+                "n/a"
+              ]
+            },
+            {
+              "label": "Total casino GGR",
+              "kind": "emphasis",
+              "cells": [
+                "60,215",
+                "-1.3%",
+                "-3.8%",
+                "100%",
+                "62,570",
+                "187,113",
+                "+3.2%"
+              ],
+              "footnote": "9M-26 total is the sum of DICJ monthly prints; one secondary source quotes MOP 187.66bn for 9M — the 0.3% gap is unexplained and the monthly-derived figure is used."
+            },
+            {
+              "label": "Gaming tables (period-end)",
+              "cells": [
+                "6,000 (cap)",
+                "flat",
+                "flat",
+                "—",
+                "6,000",
+                "—",
+                "—"
+              ]
+            },
+            {
+              "label": "Gaming machines (period-end)",
+              "cells": [
+                "12,000 (cap)",
+                "flat",
+                "flat",
+                "—",
+                "12,000",
+                "—",
+                "—"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Mass baccarat",
+            "takeaway": "Mass baccarat of MOP 33,612m (~$4.17bn), -7.9% YoY, is the whole problem; its MOP 2.88bn decline exceeds the fall in total GGR.",
+            "points": [
+              "Q3 2026 casino GGR MOP 60,215m (~$7.47bn), -3.8% YoY from MOP 62,570m (~$7.76bn) and -1.3% QoQ.",
+              "The 'Baccarat' line aggregates mass and premium-mass tables; down from MOP 36,496m (~$4.53bn) and 4.4% below Q2.",
+              "The MOP 2.88bn (~$357m) annual decline means every other line in aggregate grew.",
+              "Mass baccarat share 55.8%; broader mass including slots and electronic products MOP 43,310m (~$5.37bn), -5.2% YoY, 71.9% of total."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "VIP baccarat",
+            "takeaway": "VIP baccarat was flat at MOP 16,906m (~$2.10bn), +0.1% YoY, and Seaport's ~-20% November estimate implies Q4 reverses the Q3 stabilisation.",
+            "points": [
+              "+6.3% QoQ after an 18.8% Q2 collapse, still 13.6% below Q1; share 28.1% versus 27.0% a year earlier.",
+              "Nine-month VIP baccarat MOP 52,380m (~$6.50bn), +9.9% YoY, decelerating from +15.2% at the half-year.",
+              "DICJ classifies VIP by table segmentation, so it reports a materially higher VIP share than concessionaires, who treat most as premium mass.",
+              "Post-Law 16/2022, 'VIP' is overwhelmingly direct premium play rather than junket-rolled volume."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Slots and residual",
+            "takeaway": "Slots are the only unambiguous growth line at MOP 4,091m (~$0.51bn), +18.8% YoY, but just 6.8% of GGR.",
+            "points": [
+              "-0.5% QoQ; share up from 5.5% on an unchanged 12,000-machine cap.",
+              "Residual of roughly MOP 5.6bn (~$0.70bn, 9.3%) covers other permitted table games plus LMG and electronic table terminals; Q3 2025 LMG alone was MOP 1.24bn (~$0.15bn).",
+              "Operators use LMG stadiums (Grand Lisboa's 60-terminal U2 floor opened December 2024) to serve lower-value mass players at lower labour cost.",
+              "This helps explain why local gaming employment has fallen to a 2013 low of 62,100."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Commercial read",
+            "takeaway": "The mass floor is shrinking in real terms; machine growth of ~MOP 0.65bn a quarter cannot replace a MOP 2.9bn quarterly mass baccarat loss.",
+            "points": [
+              "For 2025 DICJ reported baccarat at 85.1% of GGR across 16 permitted games; nothing in 2026 has changed that concentration.",
+              "No structural offset other than machine substitution.",
+              "Table-side product innovation (side bets, progressive baccarat, smart tables) is where concessionaires will look for yield — the one area for a B2B supplier conversation."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Licensing, concessions & supply structure",
+        "headline": "Six 10-year casino concessions to 2032, 6,000-table/12,000-machine caps, satellites gone, 20 casinos: a fixed-capacity oligopoly with no entry path.",
+        "narrative": [
+          "Macau's framework is Law 16/2001, the Legal Framework for the Operations of Casino Games of Fortune, substantively rewritten by Law 7/2022 ahead of the 2022 public tender. The tender awarded six concessions — to Sands China (Venetian Macau S.A.), Galaxy Casino S.A., SJM Resorts S.A., Melco Resorts (Macau) S.A., Wynn Resorts (Macau) S.A. and MGM Grand Paradise S.A. — effective 1 January 2023 for ten years to 31 December 2032. The amended law abolished the sub-concession structure, fixed the maximum number of concessions, raised minimum share capital, requires a Macau-permanent-resident managing director with a meaningful shareholding, and gives the Chief Executive power to set table and machine caps, which CE Dispatch 161/2022 did at 6,000 tables and 12,000 machines market-wide [capital and shareholding thresholds not re-read this cycle]. The concession contracts also impose minimum annual GGR per table and per machine with a tax top-up if missed, and non-gaming investment commitments that were the decisive tender criterion [amounts unverified this cycle].",
+          "Capacity is allocated administratively, not competitively. Published operator maxima from 2023: Venetian/Sands 1,680 tables and 3,700 machines; SJM 1,250 and 1,700; Galaxy 1,000 and 1,700; MGM 750 and 1,700; Melco 750 and 2,100; Wynn 570 and 1,100. Sands alone holds 28% of tables and 31% of machines. These allocations have not changed through 2026, and the market has operated at the cap (6,000/12,000 at end-2025 and through Q3 2026) versus 6,739 tables and 17,009 machines pre-pandemic — the machine count in particular has been structurally cut by a third.",
+          "Law 7/2022 also ended the 'satellite' model, under which casinos in third-party-owned hotels operated under a concessionaire's licence on revenue-share. A three-year transition expired on 31 December 2025. SJM (nine venues including Grandview, Legend Palace, Fortuna, Landmark, Ponte 16, Le Royal Arc, Emperor Palace, Kam Pek Paradise and Casa Real), Galaxy (Waldo) and Melco (Grand Dragon) notified closure of all 11 remaining satellites; DICJ director Ng Wai Han put their combined capacity at around 480 tables. The casino count fell from 30 to 20. SJM is acquiring the Ponte 16 and L'Arc properties to re-license them as directly-managed casinos, and the government required concessionaires to retain satellite staff. Mocha slot lounges were also rationalised. The 6,000/12,000 caps were not cut, so the satellites' tables are redeployable to concessionaire floors — this is reallocation, not contraction.",
+          "Junkets, once the engine of VIP, were separately re-regulated by Law 16/2022 (in force 1 January 2023): gaming promoters may serve only one concessionaire, revenue-sharing is prohibited in favour of capped commissions, and promoters cannot operate their own rooms. Combined with mainland prosecutions of the largest junket groups, this has turned 'VIP' into a direct premium business owned by the concessionaires — which is why DICJ's 28% VIP share overstates what operators themselves classify as VIP.",
+          "Commercially, the regime admits no new operator, no online licence and no sub-licensing before 2033 at the earliest, and the government's non-gaming diversification agenda (the 2024–2028 Economic Diversification Plan linked from the DICJ homepage) sets the political frame for any mid-term review of concession performance. For B2Tech the only licence-bearing route is as a gaming-equipment supplier approved by DICJ, selling into six buyers who collectively control a fixed 12,000-machine and 6,000-table estate."
+        ],
+        "table": {
+          "note": "Licensing & supply parameters",
+          "columns": [
+            "Detail",
+            "Basis / source"
+          ],
+          "rows": [
+            {
+              "label": "Regulator",
+              "cells": [
+                "Gaming Inspection and Coordination Bureau (DICJ); fiscal data via Financial Services Bureau (DSF)",
+                "Law 16/2001; DICJ website"
+              ]
+            },
+            {
+              "label": "Enabling law",
+              "cells": [
+                "Law 16/2001 as amended by Law 7/2022 (casino concessions); Law 16/2022 (gaming promoters); Law 20/2024 (illegal gambling crimes); Law 7/2026 (advertising, from 1 Jan 2027)",
+                "Official Gazette; DICJ legislation page"
+              ]
+            },
+            {
+              "label": "Licence type / count",
+              "cells": [
+                "Casino concession only; 6 concessionaires; no sub-concessions; no online licences",
+                "Law 7/2022; 2022 tender"
+              ]
+            },
+            {
+              "label": "Term",
+              "cells": [
+                "10 years, 1 Jan 2023 – 31 Dec 2032",
+                "Concession contracts"
+              ]
+            },
+            {
+              "label": "Market-wide caps",
+              "cells": [
+                "6,000 gaming tables; 12,000 gaming machines (in force; at cap end-2025 and Q3-26)",
+                "CE Dispatch 161/2022"
+              ]
+            },
+            {
+              "label": "Sands China (Venetian Macau S.A.)",
+              "indent": true,
+              "cells": [
+                "1,680 tables / 3,700 machines",
+                "Operator disclosures 2022"
+              ]
+            },
+            {
+              "label": "SJM Resorts",
+              "indent": true,
+              "cells": [
+                "1,250 tables / 1,700 machines",
+                "Operator disclosures 2022"
+              ]
+            },
+            {
+              "label": "Galaxy Casino",
+              "indent": true,
+              "cells": [
+                "1,000 tables / 1,700 machines",
+                "Operator disclosures 2022"
+              ]
+            },
+            {
+              "label": "MGM Grand Paradise",
+              "indent": true,
+              "cells": [
+                "750 tables / 1,700 machines",
+                "Operator disclosures 2022"
+              ]
+            },
+            {
+              "label": "Melco Resorts (Macau)",
+              "indent": true,
+              "cells": [
+                "750 tables / 2,100 machines",
+                "Operator disclosures 2022"
+              ]
+            },
+            {
+              "label": "Wynn Resorts (Macau)",
+              "indent": true,
+              "cells": [
+                "570 tables / 1,100 machines",
+                "Operator disclosures 2022"
+              ]
+            },
+            {
+              "label": "Casinos in operation",
+              "cells": [
+                "20 (from 30; 11 satellites closed by 31 Dec 2025, ~480 tables)",
+                "DICJ / gov.mo press release 9 Jun 2025"
+              ]
+            },
+            {
+              "label": "Pre-pandemic comparator",
+              "cells": [
+                "6,739 tables / 17,009 machines; 22 satellite casinos at peak",
+                "Press citing DICJ"
+              ]
+            },
+            {
+              "label": "Minimum GGR per table / machine",
+              "cells": [
+                "Statutory minimum with tax top-up if unmet [amounts unverified this cycle]",
+                "Law 7/2022"
+              ]
+            },
+            {
+              "label": "Concession premium / fees",
+              "cells": [
+                "Fixed annual premium + variable per table/machine [amounts unverified this cycle]",
+                "Concession contracts"
+              ]
+            },
+            {
+              "label": "Q3-26 operator GGR shares",
+              "cells": [
+                "n/a — not obtained this cycle",
+                "—"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Legal framework",
+            "takeaway": "Six 10-year concessions run 1 January 2023 to 31 December 2032 under Law 16/2001 as rewritten by Law 7/2022, with sub-concessions abolished.",
+            "points": [
+              "Concessionaires: Sands China (Venetian Macau S.A.), Galaxy Casino S.A., SJM Resorts S.A., Melco Resorts (Macau) S.A., Wynn Resorts (Macau) S.A., MGM Grand Paradise S.A.",
+              "Amended law fixed the maximum number of concessions, raised minimum share capital, and requires a Macau-permanent-resident managing director with a meaningful shareholding [thresholds not re-read this cycle].",
+              "CE Dispatch 161/2022 set caps at 6,000 tables and 12,000 machines market-wide.",
+              "Contracts impose minimum annual GGR per table and machine with a tax top-up if missed, and non-gaming investment commitments that were the decisive tender criterion [amounts unverified this cycle]."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Capacity allocation",
+            "takeaway": "Capacity is allocated administratively; the market operates at the 6,000/12,000 cap versus 6,739 tables and 17,009 machines pre-pandemic.",
+            "points": [
+              "2023 maxima: Venetian/Sands 1,680 tables and 3,700 machines; SJM 1,250/1,700; Galaxy 1,000/1,700; MGM 750/1,700; Melco 750/2,100; Wynn 570/1,100.",
+              "Sands alone holds 28% of tables and 31% of machines; allocations unchanged through 2026.",
+              "Market at cap at end-2025 and through Q3 2026; machine count structurally cut by a third."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Satellite closures",
+            "takeaway": "The satellite model ended 31 December 2025; 11 venues with around 480 tables closed and the casino count fell from 30 to 20, but this is reallocation, not contraction.",
+            "points": [
+              "SJM closed nine venues (Grandview, Legend Palace, Fortuna, Landmark, Ponte 16, Le Royal Arc, Emperor Palace, Kam Pek Paradise, Casa Real); Galaxy (Waldo) and Melco (Grand Dragon) one each.",
+              "DICJ director Ng Wai Han put combined capacity at around 480 tables.",
+              "SJM is acquiring Ponte 16 and L'Arc to re-license them as directly-managed casinos; government required retention of satellite staff; Mocha slot lounges rationalised.",
+              "Caps were not cut, so satellite tables are redeployable to concessionaire floors."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Junket regulation",
+            "takeaway": "Law 16/2022 turned 'VIP' into a direct premium business owned by concessionaires, so DICJ's 28% VIP share overstates operator-classified VIP.",
+            "points": [
+              "In force 1 January 2023: promoters may serve only one concessionaire, revenue-sharing prohibited in favour of capped commissions, no promoter-run rooms.",
+              "Mainland prosecutions of the largest junket groups compounded the shift."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Commercial implications",
+            "takeaway": "No new operator, online licence or sub-licensing before 2033 at the earliest; B2Tech's only route is as a DICJ-approved equipment supplier to six buyers.",
+            "points": [
+              "The 2024–2028 Economic Diversification Plan sets the political frame for any mid-term review of concession performance.",
+              "Six buyers collectively control a fixed 12,000-machine and 6,000-table estate."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Tax regime & fiscal dependence",
+        "headline": "40% effective on GGR; MOP 81.5bn (~$10.1bn) collected in ten months; gaming is 84% of government current revenue.",
+        "narrative": [
+          "The tax base is gross gaming revenue — stakes less winnings paid, before any operating cost, commission or promotional allowance. The special gaming tax under Law 16/2001 is 35% of GGR. Law 7/2022 preserved the additional contributions of up to 2% of GGR to a public foundation for cultural, social, scientific and charitable purposes and up to 3% for urban development, tourism promotion and social security, giving the 40% effective rate that the Financial Services Bureau and all press reporting use. There is no player-level withholding on winnings and no VAT on gaming. Concessionaires pay a further fixed annual premium plus per-table and per-machine variable premiums, and are liable for a tax top-up if a table or machine falls short of the statutory minimum GGR [premium and minimum amounts not re-verified this cycle]. Macau does not levy corporate profits tax on gaming income by virtue of concession-period exemptions renewed by the Chief Executive, which is why the 40% is effectively the all-in rate.",
+          "DSF's central-account budget execution data show gaming tax of MOP 81.53bn (~$10.1bn) for January–October 2026, +5.2% YoY, decelerating from +5.9% through September. October's MOP 6.96bn (~$0.86bn) was -1.4% YoY and -17% below September's MOP 8.39bn (~$1.04bn), tracking September GGR of MOP 18.06bn (~$2.24bn) because tax is paid the month after the revenue is earned. On that lag, November's MOP 18.77bn and the weak December that Citi models imply January and February 2027 collections of roughly MOP 7.5bn (~$0.93bn) each (estimate), i.e. year-on-year declines after a full year of growth.",
+          "Fiscal dependence is the political fact that governs everything else. Gaming tax was 84.1% of MOP 96.94bn (~$12.0bn) current revenue and 83% of MOP 98.2bn (~$12.2bn) total revenue in the ten months; the FY2026 budget assumes MOP 92.53bn (~$11.5bn) of gaming tax on MOP 236bn GGR (a 39.2% implied ratio) and the ten-month take is 88.1% of that. A full-year outturn near MOP 96–97bn (~$11.9–12.0bn) looks achievable (estimate), beating budget even as GGR flatlines, because the January–May GGR surge is still flowing through.",
+          "For an operator, the arithmetic is simple and unforgiving: a 40% GGR tax leaves 60 cents on the dollar before a 100%-commission-free premium-mass reinvestment rate that in practice runs at double-digit percentages of GGR, before non-gaming investment commitments, and before the labour-retention obligations the government attached to the satellite closures. Margins are protected by scale and the absence of marketing cost — which the 2027 advertising ban will reinforce by law."
+        ],
+        "table": {
+          "note": "Tax regime and take (MOP m)",
+          "columns": [
+            "Rate / value",
+            "~USD",
+            "Comparator",
+            "Period"
+          ],
+          "rows": [
+            {
+              "label": "Special gaming tax",
+              "cells": [
+                "35% of GGR",
+                "—",
+                "unchanged since 2001",
+                "2023–2032"
+              ]
+            },
+            {
+              "label": "Public foundation contribution",
+              "cells": [
+                "up to 2% of GGR",
+                "—",
+                "—",
+                "2023–2032"
+              ]
+            },
+            {
+              "label": "Urban development / tourism / social security contribution",
+              "cells": [
+                "up to 3% of GGR",
+                "—",
+                "—",
+                "2023–2032"
+              ]
+            },
+            {
+              "label": "Effective rate on GGR",
+              "kind": "emphasis",
+              "cells": [
+                "40%",
+                "—",
+                "highest among major casino hubs",
+                "2023–2032"
+              ]
+            },
+            {
+              "label": "Player withholding on winnings",
+              "cells": [
+                "none",
+                "—",
+                "—",
+                "—"
+              ]
+            },
+            {
+              "label": "Gaming tax take, Jan–Oct 2026",
+              "cells": [
+                "81,530",
+                "~$10.1bn",
+                "+5.2% YoY",
+                "Jan–Oct 2026"
+              ]
+            },
+            {
+              "label": "Gaming tax take, October 2026",
+              "indent": true,
+              "cells": [
+                "6,960",
+                "~$0.86bn",
+                "-1.4% YoY; -17% MoM",
+                "Oct 2026 (on Sep GGR)"
+              ]
+            },
+            {
+              "label": "Gaming tax take, September 2026",
+              "indent": true,
+              "cells": [
+                "8,390",
+                "~$1.04bn",
+                "—",
+                "Sep 2026 (on Aug GGR)"
+              ]
+            },
+            {
+              "label": "FY2026 gaming tax budget",
+              "cells": [
+                "92,530",
+                "~$11.5bn",
+                "88.1% collected at 10 months",
+                "FY2026"
+              ]
+            },
+            {
+              "label": "FY2026 GGR assumption",
+              "cells": [
+                "236,000",
+                "~$29.3bn",
+                "96.4% achieved at 11 months",
+                "FY2026"
+              ]
+            },
+            {
+              "label": "Gaming tax as % of current revenue",
+              "cells": [
+                "84.1%",
+                "of 96,940 (~$12.0bn)",
+                "—",
+                "Jan–Oct 2026"
+              ]
+            },
+            {
+              "label": "Gaming tax as % of total revenue",
+              "cells": [
+                "83.0%",
+                "of 98,200 (~$12.2bn)",
+                "—",
+                "Jan–Oct 2026"
+              ]
+            },
+            {
+              "label": "Implied FY2026 gaming tax (estimate)",
+              "cells": [
+                "~96,000–97,000",
+                "~$11.9–12.0bn",
+                "above budget",
+                "FY2026 est."
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Tax structure",
+            "takeaway": "The effective rate is 40% of GGR with no corporate profits tax on gaming income, making 40% the all-in rate.",
+            "points": [
+              "Base is gross gaming revenue — stakes less winnings, before operating cost, commission or promotional allowance.",
+              "Special gaming tax 35% under Law 16/2001, plus up to 2% to a public foundation and up to 3% for urban development, tourism and social security.",
+              "No player-level withholding on winnings and no VAT on gaming.",
+              "Fixed annual premium plus per-table and per-machine variable premiums, and a tax top-up if statutory minimum GGR is missed [amounts not re-verified this cycle]."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Collections",
+            "takeaway": "Gaming tax of MOP 81.53bn (~$10.1bn) for January–October 2026 was +5.2% YoY, but the lag implies YoY declines in early 2027.",
+            "points": [
+              "Growth decelerated from +5.9% through September.",
+              "October's MOP 6.96bn (~$0.86bn) was -1.4% YoY and -17% below September's MOP 8.39bn (~$1.04bn), tracking September GGR of MOP 18.06bn (~$2.24bn).",
+              "November's MOP 18.77bn and the weak December Citi models imply January and February 2027 collections of roughly MOP 7.5bn (~$0.93bn) each (estimate)."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Fiscal dependence",
+            "takeaway": "Gaming tax was 84.1% of current revenue in ten months; a full-year outturn near MOP 96–97bn (~$11.9–12.0bn) looks achievable (estimate), beating budget.",
+            "points": [
+              "84.1% of MOP 96.94bn (~$12.0bn) current revenue and 83% of MOP 98.2bn (~$12.2bn) total revenue.",
+              "FY2026 budget assumes MOP 92.53bn (~$11.5bn) gaming tax on MOP 236bn GGR (39.2% implied ratio); ten-month take is 88.1% of that.",
+              "Budget beat even as GGR flatlines because the January–May surge is still flowing through.",
+              "Fiscal dependence is the political fact that governs everything else."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Operator margins",
+            "takeaway": "A 40% GGR tax leaves 60 cents on the dollar before double-digit reinvestment, non-gaming commitments and labour obligations; margins rest on scale and absent marketing cost.",
+            "points": [
+              "Premium-mass reinvestment is 100%-commission-free but runs at double-digit percentages of GGR in practice.",
+              "Labour-retention obligations were attached to the satellite closures.",
+              "The 2027 advertising ban will reinforce the absence of marketing cost by law."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Online, advertising, responsible gambling, payments & enforcement",
+        "headline": "Zero online channel, a near-total ad ban from 1 Jan 2027, criminalised informal FX and a Beijing-aligned enforcement posture.",
+        "narrative": [
+          "Macau has never licensed online or remote gambling and the concessions are expressly for casino games of fortune on licensed premises. Law 20/2024 on illegal gambling crimes, in force since 29 October 2024, replaced the 1996 regime, added a specific offence for operating or promoting online gambling, and criminalised the unlicensed exchange of currency for gambling purposes — the 'money-changer' trade that financed much mainland premium-mass play. DICJ's homepage carries a permanent warning against illegal gambling websites that misuse concessionaire branding. Horse racing ceased with the Macau Jockey Club's 2024 closure and greyhound racing ended in 2018; the Macau Slot football/basketball lottery concession survives but is immaterial [turnover n/a this cycle]. Online penetration is therefore 0% and there is no legislative proposal to change that.",
+          "Advertising moves from restrictive to prohibitive on 1 January 2027. Law 7/2026, approved 28 April and gazetted 11 May 2026, replaces Law 7/89/M. Article 19(1) forbids dissemination of gambling advertising by any means; article 3 brings internet pages, applications and social networks within 'advertising media', so the ban reaches influencer and live-stream marketing. The 1989 law had only caught advertising whose 'essential target' was gambling; the new text catches anything that draws attention to or evokes gambling. Exemptions after industry pushback: concessionaires may communicate inside their own gaming areas and venues and on authorised official websites, and gaming-equipment manufacturers may promote at conventions and exhibitions. Penalties are MOP 5,000–80,000 (~$620–9,900) per breach for advertisers, agencies and publishers and MOP 2,000–50,000 (~$250–6,200) for ambassadors and streamers, with suspension and disqualification available. Licensing of advertising moves from IAM to DSEDT; existing licences valid at 31 December 2026 roll over. The law is silent on responsible-gambling messaging and does not define 'advertising of gambling', so implementing instructions due before year-end are the key watch item.",
+          "Responsible-gambling rules are statutory: casino entry and employment age 21, a ban on off-duty casino workers entering gaming floors, DICJ-administered self- and third-party exclusion, and responsible-gambling duties written into the concession regime by Law 7/2022 [specific statute references not re-read this cycle]. Smoking is confined to approved lounges. The practical effect is that RG compliance in Macau is a licence condition policed by DICJ inspectors on the floor, not a marketing-side function.",
+          "Payments are the hidden constraint on demand. Table play is denominated in HKD (DICJ publishes GGR at 1 HKD = 1.03 MOP); mainland visitors are subject to PRC annual FX quotas and card-withdrawal limits, and the criminalisation of informal exchange has removed the workaround. There are no e-wallets, mobile-money or account-based wagering because there is no remote channel; chips, cash and casino credit (direct or via licensed promoters) are the only instruments. Beijing's cross-border-gambling campaign, PRC scrutiny of offshore trusts flagged by Seaport, and the National Security Law revision (first conviction in November 2026) all sit in the same direction. Enforcement is coordinated with Guangdong and Hong Kong police; the DICJ's own supervisory capacity (ISO-certified, visible on its homepage) is directed at AML, equipment approval and concession compliance rather than consumer marketing.",
+          "The operator takeaway is that Macau's rules are converging on 'gambling exists but may not be seen': no online, no advertising, no intermediaries, no informal money. That reduces customer-acquisition cost to near zero for incumbents and makes brand, loyalty infrastructure and physical product the only differentiators. It also means a supplier's go-to-market is confined to trade shows (G2E Asia, MGS) and direct concessionaire procurement — which the ad law specifically preserved."
+        ],
+        "table": {
+          "note": "Rules — online, advertising, RG, payments, enforcement",
+          "columns": [
+            "Rule / status",
+            "Effective",
+            "Penalty / detail"
+          ],
+          "rows": [
+            {
+              "label": "Online / remote gambling",
+              "cells": [
+                "Prohibited; no licence category; specific online offence",
+                "Law 20/2024, 29 Oct 2024",
+                "Criminal; DICJ illegal-website warnings"
+              ]
+            },
+            {
+              "label": "Unlicensed currency exchange for gambling",
+              "cells": [
+                "Criminalised",
+                "Law 20/2024, 29 Oct 2024",
+                "Criminal [tariff unverified]"
+              ]
+            },
+            {
+              "label": "Gambling advertising (all media incl. online/social)",
+              "cells": [
+                "Banned 'by any means'; exemptions for concessionaire premises, official websites, equipment exhibitions",
+                "Law 7/2026 art. 19, 1 Jan 2027",
+                "MOP 5,000–80,000 (~$620–9,900) per breach; suspension/disqualification"
+              ]
+            },
+            {
+              "label": "Influencers / ambassadors / live-streamers",
+              "cells": [
+                "Liable for gambling-ad breaches",
+                "1 Jan 2027",
+                "MOP 2,000–50,000 (~$250–6,200)"
+              ]
+            },
+            {
+              "label": "Advertising licensing authority",
+              "cells": [
+                "Moves from IAM to DSEDT; licences valid at 31 Dec 2026 roll over",
+                "1 Jan 2027",
+                "—"
+              ]
+            },
+            {
+              "label": "Minimum age (entry & employment)",
+              "cells": [
+                "21",
+                "Law 10/2012 as amended",
+                "Entry ban; fines on operator"
+              ]
+            },
+            {
+              "label": "Off-duty casino staff on gaming floors",
+              "cells": [
+                "Prohibited",
+                "Law 10/2012 as amended",
+                "—"
+              ]
+            },
+            {
+              "label": "Self-exclusion / third-party exclusion",
+              "cells": [
+                "DICJ-administered scheme",
+                "In force",
+                "—"
+              ]
+            },
+            {
+              "label": "Gaming promoters (junkets)",
+              "cells": [
+                "One concessionaire per promoter; commission only, no revenue share",
+                "Law 16/2022, 1 Jan 2023",
+                "Licence revocation"
+              ]
+            },
+            {
+              "label": "Satellite casinos",
+              "cells": [
+                "Abolished after 3-year transition",
+                "Law 7/2022; 31 Dec 2025",
+                "11 closed; 30→20 casinos"
+              ]
+            },
+            {
+              "label": "Gaming currency",
+              "cells": [
+                "HKD chips; MOP pegged 1 HKD = 1.03 MOP",
+                "—",
+                "—"
+              ]
+            },
+            {
+              "label": "Mobile money / e-wallet wagering",
+              "cells": [
+                "None (no remote channel)",
+                "—",
+                "—"
+              ]
+            },
+            {
+              "label": "Sports lottery / horse racing",
+              "cells": [
+                "Macau Slot concession (football/basketball) immaterial; horse racing ended 2024",
+                "—",
+                "Turnover n/a this cycle"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Online channel",
+            "takeaway": "Online penetration is 0%; Macau has never licensed remote gambling and Law 20/2024 criminalised online gambling promotion and informal currency exchange.",
+            "points": [
+              "Law 20/2024, in force since 29 October 2024, replaced the 1996 regime and criminalised the 'money-changer' trade that financed mainland premium-mass play.",
+              "DICJ's homepage carries a permanent warning against illegal gambling websites misusing concessionaire branding.",
+              "Horse racing ceased with the Macau Jockey Club's 2024 closure; greyhound racing ended in 2018; Macau Slot football/basketball lottery is immaterial [turnover n/a this cycle].",
+              "No legislative proposal to change this."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Advertising ban",
+            "takeaway": "Law 7/2026 imposes a near-total gambling advertising ban from 1 January 2027, reaching internet, apps, social networks and streamers; implementing instructions are the key watch item.",
+            "points": [
+              "Approved 28 April, gazetted 11 May 2026, replacing Law 7/89/M; article 19(1) forbids dissemination by any means and catches anything that evokes gambling.",
+              "Exemptions: concessionaires may communicate inside gaming areas, venues and authorised official websites; equipment manufacturers may promote at conventions and exhibitions.",
+              "Penalties MOP 5,000–80,000 (~$620–9,900) per breach for advertisers, agencies and publishers; MOP 2,000–50,000 (~$250–6,200) for ambassadors and streamers, plus suspension and disqualification.",
+              "Licensing moves from IAM to DSEDT; licences valid at 31 December 2026 roll over; law is silent on responsible-gambling messaging and does not define 'advertising of gambling'."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Responsible gambling",
+            "takeaway": "RG compliance is a statutory licence condition policed by DICJ inspectors on the floor, not a marketing-side function.",
+            "points": [
+              "Casino entry and employment age 21; off-duty casino workers banned from gaming floors.",
+              "DICJ-administered self- and third-party exclusion; RG duties written into the concession regime by Law 7/2022 [statute references not re-read this cycle].",
+              "Smoking confined to approved lounges."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Payments and enforcement",
+            "takeaway": "Payments are the hidden constraint on demand: PRC FX quotas bind, informal exchange is criminalised, and enforcement is Beijing-aligned.",
+            "points": [
+              "Table play denominated in HKD (DICJ publishes GGR at 1 HKD = 1.03 MOP); mainland visitors face annual FX quotas and card-withdrawal limits.",
+              "No e-wallets, mobile-money or account-based wagering; chips, cash and casino credit are the only instruments.",
+              "Beijing's cross-border-gambling campaign, PRC scrutiny of offshore trusts and the National Security Law revision (first conviction November 2026) sit in the same direction.",
+              "Enforcement coordinated with Guangdong and Hong Kong police; DICJ's ISO-certified capacity targets AML, equipment approval and concession compliance."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Operator takeaway",
+            "takeaway": "Rules are converging on 'gambling exists but may not be seen', cutting incumbent acquisition cost to near zero and leaving brand, loyalty and physical product as the only differentiators.",
+            "points": [
+              "No online, no advertising, no intermediaries, no informal money.",
+              "A supplier's go-to-market is confined to trade shows (G2E Asia, MGS) and direct concessionaire procurement, which the ad law specifically preserved."
+            ],
+            "quote": null
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "text": "Slots and electronic gaming are the only growing line: Q3-26 slot GGR MOP 4,091m (~$0.51bn), +18.8% YoY, share up to 6.8% from 5.5% on a flat 12,000-machine cap — a yield-per-unit story that favours suppliers of higher-performing cabinets, LMG stadiums and ETG terminals.",
+        "tag": "structural"
+      },
+      {
+        "text": "The 2027 Advertising Law carves out gaming-equipment exhibitions and conventions, preserving the B2B go-to-market (G2E Asia / MGS) even as B2C promotion is extinguished — supplier marketing in Macau is legally protected while operator marketing is not.",
+        "tag": "structural"
+      },
+      {
+        "text": "Satellite closures reallocated ~480 tables and the 20 remaining casinos are all concessionaire-owned integrated resorts: procurement decisions now sit with six sophisticated buyers with fixed, fully-utilised capacity, which simplifies B2B account coverage and raises the premium on floor optimisation technology.",
+        "tag": "structural"
+      },
+      {
+        "text": "Fiscal visibility is exceptional: gaming tax of MOP 81.53bn (~$10.1bn) in ten months is 88.1% of budget and 84% of government revenue, so the government has every incentive to keep the six concessions healthy, protect their margins (no ad spend, no junket leakage) and avoid tax increases — the 40% rate has been stable since 2001.",
+        "tag": "structural"
+      },
+      {
+        "text": "Mass-market table yield remains world-class even in decline: Q3-26 mass baccarat of MOP 33.6bn (~$4.17bn) across ~6,000 tables implies well over MOP 20k (~$2.5k) per table per day in that segment alone, a density that makes smart-table, side-bet and progressive-baccarat products commercially meaningful.",
+        "tag": "mixed"
+      },
+      {
+        "text": "The December 2026 comparator is easy (Dec-25 MOP 20.9bn, ~$2.59bn, was a weak month) and Chinese New Year falls mid-February 2027, so Q1-27 optics could improve against a 2026 base that itself peaked in January (+24%) — a timing, not a demand, point.",
+        "tag": "one-off"
+      }
+    ],
+    "lowlights": [
+      {
+        "text": "Demand is contracting: six consecutive YoY declines, Q4-to-date -10.5%, mass baccarat -7.9% in Q3 and Seaport's estimate of VIP -20% / mass -7–9% in November. Mainland macro, equity-market weakness and PRC tax enforcement on offshore trusts are the drivers, and no in-market lever exists to offset them.",
+        "tag": "structural"
+      },
+      {
+        "text": "No B2C entry path of any kind: six casino concessions fixed to 31 Dec 2032, no sub-concessions, no online licence category, online gambling criminalised under Law 20/2024. Macau is addressable only as an equipment/systems supplier.",
+        "tag": "structural"
+      },
+      {
+        "text": "Effective 40% tax on GGR plus fixed and variable premiums and non-gaming investment commitments: the highest fiscal burden among major casino jurisdictions, with gaming supplying 83–84% of government revenue — any shortfall will be recovered from operators, not taxpayers.",
+        "tag": "structural"
+      },
+      {
+        "text": "Advertising ban from 1 Jan 2027 (Law 7/2026) with undefined scope ('advertising of gambling' is not defined), penalties up to MOP 80,000 (~$9,900) per breach and liability extending to publishers and influencers; implementing instructions are still pending, creating compliance risk for any supplier whose product imagery appears in public media.",
+        "tag": "governance"
+      },
+      {
+        "text": "Sell-side forecasts are being cut into 2027: CLSA 2027 GGR MOP 238.27bn (~$29.6bn), an 8.1% cut and below the government's own target; Citi December MOP 20.5bn (~$2.54bn); Seaport Q4-26 -7.8%. Operator capex and procurement budgets will be set against a flat-to-down revenue line.",
+        "tag": "watch"
+      },
+      {
+        "text": "Policy direction is one-way: junket abolition (2023), satellite abolition (2025), criminalised informal FX (2024), ad ban (2027), National Security Law enforcement (first conviction Nov 2026). Each step reduces intermediaries and channels; none adds optionality for new entrants.",
+        "tag": "structural"
+      },
+      {
+        "text": "Labour and social sensitivity: gaming employment of locals at 62,100 in Q3-26 is the lowest since 2013; the government has tied satellite closures to employee retention, so automation-led productivity gains (ETG substitution) carry political risk for operators and, by extension, for the suppliers enabling them.",
+        "tag": "watch"
+      }
+    ],
+    "forecast": {
+      "intro": "The official 2026 GGR forecast of MOP 236bn (~$29.3bn) is 96.4% achieved after eleven months and will be met with a December of only MOP 8.43bn (~$1.05bn) required; the real bridge is from 2025's MOP 247.4bn (~$30.7bn) to a 2026 outturn of roughly MOP 248bn (~$30.8bn, +0.3%, estimate) assuming December near Citi's MOP 20.5bn. The year was made by a mass- and VIP-led Q1 (+14.3%) and lost by mass baccarat from June onward (Q3 -7.9%), with VIP flat and slots (+18.8%) too small to matter. On the regulatory side, nothing moved in November itself; the moving parts are the 1 January 2027 advertising ban (Law 7/2026) and its pending implementing instructions, the 2027 budget's GGR and gaming-tax assumptions, and the first full-year read on the post-satellite 20-casino estate.",
+      "bridge": [
+        {
+          "title": "FY2025 actual casino GGR",
+          "value": "MOP 247.4bn (~$30.7bn)",
+          "change": "+9.1% YoY"
+        },
+        {
+          "title": "Jan–Nov 2026 actual",
+          "value": "MOP 227.57bn (~$28.2bn)",
+          "change": "+0.5% YoY; Q4td -10.5%"
+        },
+        {
+          "title": "December 2026 (Citi forecast)",
+          "value": "MOP 20.5bn (~$2.54bn)",
+          "change": "c.-2% vs Dec-25 MOP 20.9bn"
+        },
+        {
+          "title": "FY2026 estimate / govt target",
+          "value": "~MOP 248bn (~$30.8bn) / MOP 236bn",
+          "change": "~+0.3% YoY; target exceeded by ~5%"
+        }
+      ],
+      "view": "Our independent view: **2027 GGR flat to -4%** (MOP 238–248bn, ~$29.5–30.8bn, estimate), bracketing CLSA's MOP 238.27bn, with the mix continuing to rotate from premium mass to base mass and machines — **slots/ETG share rising toward 7.5–8%** of GGR (estimate) on yield rather than unit growth. **Gaming tax take will still print a 2026 record of ~MOP 96–97bn (~$11.9–12.0bn)** on the lag, then decline in H1-27; the 40% rate will not change because the government cannot afford to disturb the six concessionaires, but **pressure will shift to non-gaming investment delivery and labour retention** as the political quid pro quo. Regulatory direction stays restrictive: the ad ban lands on schedule, DICJ guidance will narrow rather than widen exemptions, and no online or new-licence discussion will occur before the concession mid-term. Swing factors are mainland policy (stimulus, capital-control enforcement, offshore-trust taxation), Hengqin/visa facilitation, and VIP hold volatility. **For B2Tech the correct posture is B2B-only: certify equipment with DICJ, sell ETG/LMG and table-yield products into a procurement cycle that will be price-led, and use Macau as the Asian product reference rather than a P&L line.**",
+      "watch": [
+        "December 2026 GGR (DICJ release 1–3 Jan 2027): a print below MOP 20.5bn would confirm a seventh decline and a ~flat FY2026; watch the VIP vs mass split in DICJ's Q4 by-game table.",
+        "2027 Macau SAR budget: official GGR and gaming-tax assumptions (CLSA's MOP 238.27bn is already below the government's number) and any change to premium or minimum-GGR-per-table parameters.",
+        "Implementing instructions for Law 7/2026 before 1 Jan 2027: definition of 'advertising of gambling', treatment of gaming-equipment imagery, responsible-gambling messaging and official-website scope; enforcement cases in Q1-27.",
+        "DICJ reallocation of the ~480 former satellite tables and any adjustment to the 6,000/12,000 caps; SJM's re-licensing of Ponte 16 and L'Arc as directly-managed casinos.",
+        "Mainland China signals: A-share performance, enforcement on offshore trusts and cross-border gambling, Guangdong visa/IVS policy and Hengqin integration — the only variables that move Macau demand.",
+        "Q4-26 and Q1-27 DSF gaming-tax prints (one-month lag) for the first YoY tax declines since 2023; gaming-employment data for Q4-26 against the 62,100 low.",
+        "Any mid-term review of concession performance and non-gaming investment commitments, and the next DICJ quarterly statistics (Q4-26) for the slot/ETG trajectory."
+      ]
+    },
+    "confidence": "MEDIUM",
+    "confidenceNote": "FX: USD/MOP 8.06 as of 1 Dec 2026 (MOP pegged to HKD at 1 HKD = 1.03 MOP per DICJ; rate implied by the regulator-sourced press conversions of MOP 18.774bn = US$2.33bn). HIGH confidence on headline GGR (monthly, Q3 by-game, FY2025), tax take and budget figures: all are DICJ/DSF-sourced, corroborated across 5+ independent outlets, and the eleven monthly prints sum to within rounding of DICJ's cumulative MOP 227,570m. The DICJ statistics page itself loads its table via an embedded frame that could not be parsed, so the regulator's numbers were taken from outlets quoting it verbatim. MEDIUM on the regulatory framework (laws, caps, ad-ban terms and penalties corroborated via Lexology, gov.mo and trade press; concession premium amounts, minimum GGR per table/machine, capital/shareholding thresholds and Law 10/2012 specifics were not re-read this cycle and are flagged). LOW / n/a on Q3-26 operator market shares, visitor arrivals, sports-lottery turnover and the government's exact 2027 GGR target, none of which were obtained before the research budget was exhausted. The 9M-26 total shows a 0.3% gap between the monthly-derived MOP 187.1bn and one secondary source's MOP 187.66bn; the monthly-derived figure is used. FY2026 and 2027 figures labelled 'estimate' are the analyst's own.",
+    "sources": [
+      {
+        "label": "DICJ — Monthly Gross Revenue from Games of Fortune (statistics index; next update 1–3 Jan 2027)",
+        "kind": "primary",
+        "url": "https://www.dicj.gov.mo/web/en/information/DadosEstat_mensal/index.html"
+      },
+      {
+        "label": "DICJ — Monthly Gross Revenue from Games of Fortune in 2026 (table rendered in embedded frame)",
+        "kind": "primary",
+        "url": "https://www.dicj.gov.mo/web/en/information/DadosEstat_mensal/2026/index.html"
+      },
+      {
+        "label": "DICJ — Monthly Gross Revenue from Games of Fortune in 2025 (1 HKD = 1.03 MOP note)",
+        "kind": "primary",
+        "url": "https://www.dicj.gov.mo/web/en/information/DadosEstat_mensal/2025/index.html"
+      },
+      {
+        "label": "Macao SAR Government press release — Termination of operation of 'satellite casinos' by end-2025 under Law 7/2022",
+        "kind": "primary",
+        "url": "https://www.gov.mo/en/news/360247/"
+      },
+      {
+        "label": "GCS — Statistics on gross revenue of games of fortune to be released monthly (DICJ release protocol)",
+        "kind": "primary",
+        "url": "https://www.gcs.gov.mo/news/detail/en/N10GBu0932"
+      },
+      {
+        "label": "DICJ — Legislation: Games of Fortune (Portuguese)",
+        "kind": "primary",
+        "url": "https://www.dicj.gov.mo/web/pt/legislation/FortunaAzar/index.html"
+      },
+      {
+        "label": "Yogonet — Macau casino revenue falls 11% in November, extending decline to six months (lead article)",
+        "kind": "secondary",
+        "url": "https://www.yogonet.com/international/news/2026/12/01/127573-macau-casino-revenue-falls-11-in-november-extending-decline-to-six-months"
+      },
+      {
+        "label": "GGRAsia — Macau monthly GGR marks six straight months of y-o-y decline, down 11pct in Nov",
+        "kind": "secondary",
+        "url": "https://www.ggrasia.com/macau-monthly-ggr-marks-6-straight-months-of-y-o-y-decline-down-11pct-in-nov-at-us2-3bln"
+      },
+      {
+        "label": "Inside Asian Gaming — November GGR falls 11.0% to MOP$18.8 billion",
+        "kind": "secondary",
+        "url": "https://asgam.com/2026/12/01/macau-gaming-revenues-continue-recent-slide-as-november-ggr-falls-11-0-to-mop18-8-billion/"
+      },
+      {
+        "label": "Macau Business — November gaming revenue down 11 pct in sixth straight y-o-y monthly drop",
+        "kind": "secondary",
+        "url": "https://macaubusiness.com/macau-gaming-revenue-falls-11-pct-in-november-extending-six-month-slide/"
+      },
+      {
+        "label": "Macau Daily Times — November GGR falls for sixth consecutive month",
+        "kind": "secondary",
+        "url": "https://macaudailytimes.com.mo/november-ggr-falls-for-sixth-consecutive-month.html"
+      },
+      {
+        "label": "Allin News — November GGR MOP 18.774bn; DICJ National Games base-effect comment; Citi December cut",
+        "kind": "secondary",
+        "url": "https://www.allinmedia.com.hk/2026/12/02/macao-november-gross-gaming-revenue-drops-11-yoy-to-mop-18-774-billion-citi-cuts-december-forecast-to-mop-20-5-billion/"
+      },
+      {
+        "label": "Focus Gaming News — Macau GGR drops 11% in November (Seaport commentary)",
+        "kind": "secondary",
+        "url": "https://focusgn.com/asia-pacific/macau-ggr-november-revenue-decline"
+      },
+      {
+        "label": "World Casino Directory — Macau monthly GGR table 2026 vs 2025 (DICJ-sourced)",
+        "kind": "secondary",
+        "url": "https://news.worldcasinodirectory.com/world/asia/macau-casino-news"
+      },
+      {
+        "label": "Wisevoter — Seaport Research: VIP -20%, mass -7–9% in November; FY26 +0.3%",
+        "kind": "secondary",
+        "url": "https://wisevoter.com/world/2026/12/02/macau-casino-revenue-growth-slowing-2026"
+      },
+      {
+        "label": "Yogonet — Macau Q3 casino revenue slips 3.8% on weaker mass baccarat (DICJ by-game data)",
+        "kind": "secondary",
+        "url": "https://www.yogonet.com/international/news/2026/10/20/126913-macau-third-quarter-casino-revenue-slips-38-on-weaker-mass-baccarat"
+      },
+      {
+        "label": "AGB — Macau 3Q26 casino GGR falls 3.8% as mass baccarat slides 7.9%",
+        "kind": "secondary",
+        "url": "https://agbrief.com/news/macau/22/10/2026/macau-3q26-casino-ggr-falls-3-8-as-mass-baccarat-slides-7-9/"
+      },
+      {
+        "label": "iGaming Times — Q3 by-game detail incl. MOP 33,612m mass baccarat, 12,000 machines",
+        "kind": "secondary",
+        "url": "https://igaming-times.com/news/corporate/macaus-mass-baccarat-slump-drove-q3-ggr-decline"
+      },
+      {
+        "label": "Focus Gaming News — Macau VIP baccarat revenue Q3 2025 (comparatives incl. LMG MOP 1.24bn)",
+        "kind": "secondary",
+        "url": "https://focusgn.com/asia-pacific/macau-vip-baccarat-revenue-up-29-in-q3"
+      },
+      {
+        "label": "GGRAsia — Macau gaming tax revenue US$10.1bn in first 10 months of 2026 (DSF data)",
+        "kind": "secondary",
+        "url": "https://www.ggrasia.com/macau-gaming-tax-revenue-at-us10-1bln-in-first-10-months-of-2026-up-5pct-y-o-y"
+      },
+      {
+        "label": "Inside Asian Gaming — gaming tax take above US$10bn; October tax MOP 6.96bn",
+        "kind": "secondary",
+        "url": "https://asgam.com/2026/11/12/macau-gaming-tax-take-moves-above-us10-billion-in-2026-despite-october-tax-falling-1-4-year-on-year-to-us861-million/"
+      },
+      {
+        "label": "Focus Gaming News — Macau collects US$10.1bn in gaming taxes (DSF, 11 Nov 2026)",
+        "kind": "secondary",
+        "url": "https://focusgn.com/asia-pacific/macau-collects-us10-1bn-in-gaming-taxes-in-first-10-months"
+      },
+      {
+        "label": "China Daily HK — Macao casino receipts rise 9.1% in 2025; 6,000 tables / 12,000 machines; baccarat 85%",
+        "kind": "secondary",
+        "url": "https://www.chinadailyhk.com/hk/article/626396"
+      },
+      {
+        "label": "Macau Post Daily — February 2026 GGR; baccarat 85.1% of 2025 GGR; end-2025 tables/machines",
+        "kind": "secondary",
+        "url": "https://macaupostdaily.com/news/27542"
+      },
+      {
+        "label": "Focus Gaming News — per-operator table and slot maxima (Sands 1,680/3,700 etc.); CE order 6,000/12,000",
+        "kind": "secondary",
+        "url": "https://focusgn.com/asia-pacific/macau-announces-table-and-slot-numbers-for-each-casino"
+      },
+      {
+        "label": "AGB — Macau's 11 satellite casinos to shut by year-end (DICJ: ~480 tables)",
+        "kind": "secondary",
+        "url": "https://agbrief.com/intel/deep-dive/09/06/2025/macaus-11-satellite-casinos-to-shut-by-year-end-authorities-dismiss-impact-on-overall-ggr/"
+      },
+      {
+        "label": "Macau Daily Times — Casino Landmark to close at year-end (satellite phase-out)",
+        "kind": "secondary",
+        "url": "https://macaudailytimes.com.mo/casino-landmark-to-close-at-year-end.html"
+      },
+      {
+        "label": "iGaming Times — Macau gambling licence and regulation (2026): timeline incl. Law 20/2024, 30→20 casinos, Law 7/2026 terms and fines",
+        "kind": "secondary",
+        "url": "https://igaming-times.com/countries/macau"
+      },
+      {
+        "label": "Lexology — Macau's New Advertising Law (Law 7/2026): passage, gazette, effective date, scope",
+        "kind": "secondary",
+        "url": "https://www.lexology.com/library/detail.aspx?g=603310d7-4f2e-40d1-99c9-276988b33a09"
+      },
+      {
+        "label": "Casino Life — Macau's new gambling advertising law: art. 19(1) 'by any means'",
+        "kind": "secondary",
+        "url": "https://www.casinolifemagazine.com/blog/macau%E2%80%99s-new-gambling-advertising-law-why-2027-ban-could-silence-casino-industry"
+      },
+      {
+        "label": "Mondaq / GALA — Macau plans ad rules shake-up targeting gambling and influencer marketing",
+        "kind": "secondary",
+        "url": "https://www.mondaq.com/china/gaming/1656108/macau-plans-ad-rules-shake-up-targeting-gambling-and-influencer-marketing"
+      },
+      {
+        "label": "iGamist — Macau considers targeted exemptions to ad ban (equipment exhibitions)",
+        "kind": "secondary",
+        "url": "https://igamist.com/news/macau-considers-targeted-exemptions-to-ad-ban"
+      },
+      {
+        "label": "Wikipedia — 2026 in Macau (National Security Law first conviction, Nov 2026)",
+        "kind": "secondary",
+        "url": "https://en.wikipedia.org/wiki/2026_in_Macau"
+      }
+    ],
+    "docType": "regulator"
+  }
+}

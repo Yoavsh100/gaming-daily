@@ -1,0 +1,1521 @@
+{
+  "company": {
+    "name": "Rhode Island",
+    "ticker": "",
+    "exchange": ""
+  },
+  "period": "OCTOBER 2026",
+  "model": "claude-fable-5-1",
+  "usage": {
+    "input": 765677,
+    "output": 40771,
+    "searches": 15,
+    "fetches": 10,
+    "uncached": 54,
+    "cacheRead": 707719,
+    "cacheWrite": 57904,
+    "turns": 1
+  },
+  "prepared": "2 Dec 2026",
+  "report": {
+    "releaseDate": "c. 1 Dec 2026 (Rhode Island Lottery October 2026 sports book & iGaming monthly data; first relayed by RG.org on 1 Dec 2026 and Gaming Intelligence on 2 Dec 2026)",
+    "currency": "USD (market reports natively in US dollars; tables in $ millions unless stated)",
+    "verdict": "October 2026 confirms Rhode Island as a tiny, state-run, high-take market whose growth engine is online casino (iGaming wagers +15% YoY to $149.9m), while the single-app sportsbook keeps shrinking (handle −14.7% YoY to $37.3m, online −20%) and only a lucky 10.7% hold lifted GGR +30% to $3.97m. The structural story is the 1 Dec 2026 launch of Bally Bet as the second online sportsbook — the first competitor to IGT since 2019 — against a backdrop of a 51% state revenue share, a constitutional server-location rule, and a Lottery that is openly hostile to the DraftKings/FanDuel-backed push for four to six apps.",
+    "kpis": [
+      {
+        "label": "Sports betting handle (Oct-26)",
+        "value": "$37.3m",
+        "delta": "−14.7% YoY",
+        "dir": "down"
+      },
+      {
+        "label": "Sports betting GGR (Oct-26)",
+        "value": "$3.97m",
+        "delta": "+30.0% YoY",
+        "dir": "up"
+      },
+      {
+        "label": "Sportsbook hold (Oct-26)",
+        "value": "10.66%",
+        "delta": "+3.7pp vs 7.0%",
+        "dir": "up"
+      },
+      {
+        "label": "State share of sports GGR, 51% (Oct-26)",
+        "value": "$2.03m",
+        "delta": "+30.0% YoY",
+        "dir": "up"
+      },
+      {
+        "label": "iGaming wagers (Oct-26)",
+        "value": "$149.9m",
+        "delta": "+15% YoY",
+        "dir": "up"
+      },
+      {
+        "label": "Online sportsbooks live",
+        "value": "2 (from 1 Dec 2026)",
+        "delta": "IGT monopoly ended; Bally Bet added",
+        "dir": "up"
+      }
+    ],
+    "summary": [
+      "**Market structure — a state-operated monopoly, not a licensed market.** All sports wagering and online casino is conducted by the Rhode Island Lottery (a division of the Department of Revenue) through contracted vendors: IGT (Sportsbook Rhode Island, online + retail since 2018/19), Bally's (host of the state's only two casinos at Lincoln and Tiverton; exclusive iGaming vendor since 5 Mar 2024; and from 1 Dec 2026 the second online sportsbook). There is no open licensing window and no published licence-fee schedule — entry is by procurement.",
+      "**October 2026 sports betting: handle $37.27m (−14.7% YoY), GGR $3.97m (+30.0%), hold 10.66%.** The state's 51% share was $2.03m vs $1.56m in Oct 2025. Revenue growth was entirely hold-driven (Oct 2025 hold was 7.0%); underlying volumes fell.",
+      "**Online sports handle is contracting hard: −20.2% YoY; retail +21.1%.** Derived from the Lottery's reported channel changes, online handle was ~$30.3m (81% of total, down from 87% a year ago) and retail at the two Bally's books ~$7.0m. The single-app IGT product is losing share to Massachusetts (7 apps, 20% tax) and Connecticut (3 apps).",
+      "**iGaming is the growth engine: October wagers $149.9m, +15% YoY (c.$130m in Oct 2025).** Online casino now represents ~80% of combined online+retail wagering ($187m combined in Oct-26, ~+7.5% YoY by our derivation). Per RG.org, Rhode Island's online casino revenue ran at roughly twice sports-betting revenue over Jan–Sep 2026. October iGaming GGR and the state's share were not retrievable from the primary PDF in this exercise — n/a.",
+      "**Calendar-2025 baseline: sports handle $443.7m (−8.3% YoY), GGR $40.75m (+7.1%), hold 9.18%, state take $20.78m.** One secondary source quotes ~$480m handle for 2025; the Lottery-derived series used by RG.org and USBetting ($443.7m) is preferred. Cumulative since the Nov 2018 launch (to Jan 2026): handle $2.90bn, GGR $253.5m, state share $129.7m.",
+      "**Fiscal-year read: FY2025 sports betting transferred $18.6m to the general fund, −3.2%**, which the Auditor General attributed primarily to competition from neighbouring states. Sports betting is only ~0.32% of Rhode Island's quarterly tax revenue (US Census ranking: 8th highest share nationally).",
+      "**Tax regime is a revenue-share, not a tax, and it is the harshest in the US for sportsbooks.** Base = gross sports wagering revenue (GGR, after winnings). Split: State 51% / online vendor 32% / host casino 17% (IGT arrangement). Under Bally's new deal Bally's keeps the full 49% non-state share. Rhode Island ties with NH, NY and OR at a 51% state take.",
+      "**iGaming revenue share: State 61% of online slot net revenue; 15.5% of online table-game net revenue** (secondary sources variously cite 15%; statute text not re-verified here). Bally's retains the balance. The heavy skew toward slots in the state's favour makes product mix the key margin lever.",
+      "**Second online sportsbook finally live.** The Lottery ran an RFP after IGT's exclusivity/contract horizon (Nov 2026); only two bidders appeared (DraftKings, FanDuel, BetMGM stayed away, citing the 51% take). Bally's was tentatively awarded in May 2026; Bally Bet launched 1 Dec 2026 with a shared wallet across sportsbook, online slots and live dealer. The Lottery itself said it would add only one app, not the four to six demanded by the industry.",
+      "**Constitutional constraint is structural.** Rhode Island's constitution requires voter approval (statewide and host-community) for gambling expansion; online sports wagering was only permitted because servers that initiate and receive bets must be physically located inside the Bally's casinos. Any multi-operator, out-of-state-server model would need to navigate this — the 2025 Spectrum Gaming study for the Lottery flagged the legal hurdles.",
+      "**Political direction: industry pressure vs Lottery resistance.** The Sports Betting Alliance (DraftKings, FanDuel, Fanatics, BetMGM) says Rhode Island accounts placed 4.23m bets in MA, CT and NY over a year and is preparing a fresh 2027 push for 4–6 apps at a lower state share; the Lottery called the 2026 version 'financially detrimental'. WJAR comparison: RI collected ~$18m from online sports betting in a year vs Massachusetts $170m at a 20% rate.",
+      "**Operator landscape is a duopoly of incumbents.** IGT (lottery/VLT central-system and sportsbook vendor under a master contract extended to 2043) and Bally's (casino operator, iGaming exclusive, now sportsbook) capture the whole regulated market; retail is two Bally's properties (Bally's Twin River Lincoln; Bally's Tiverton). September 2026 retail handle: Twin River $4.33m (+15.7%), Tiverton $1.93m (+8.8%).",
+      "**Minimum age is 18 for lottery, casino, sports betting and iGaming**, lower than the 21 standard in neighbouring MA and CT — a modest demand advantage but a reputational/RG sensitivity.",
+      "**Responsible-gambling tooling is embedded by the Lottery as operator:** the Lottery's own platform shows a system-wide, regulation-mandated lifetime deposit limit, session timers, KYC document verification and one-time-passcode login; self-exclusion and deposit/time limits apply across Sportsbook RI and Bally Casino. Statutory advertising rules specific to betting could not be verified (n/a) — standards are embedded in Lottery vendor contracts.",
+      "**Payments: standard US regulated rails (bank transfer/ACH, debit, e-wallet, casino cage); no mobile-money dimension.** Rhode Island-specific prohibitions (e.g. on credit-card funding) were not verified in this exercise — treat as n/a.",
+      "**Seasonality and hold volatility dominate monthly prints.** With ~$37m/month handle, a 3–4pp hold swing moves GGR ±$1.3m (±35%); October's +30% revenue growth should not be annualised.",
+      "**Read-through for B2Tech: this is not an enterable market today.** The only route to Rhode Island is a Lottery procurement or a B2B supply relationship with IGT or Bally's; even a successful 2027 bill would likely cap the market at 4–6 apps with a state share well above the US median. The commercially relevant question is the platform/content supply opportunity (iGaming content, live dealer, sportsbook pricing) into Bally's and IGT, and tracking the 2027 session for a change in the revenue-share formula.",
+      "**Data transparency is good but patchy in our retrieval.** The Lottery publishes monthly sports book and iGaming revenue by facility and the DOR issues monthly revenue reports; the primary PDFs could not be opened here (fetch quota), so October figures rely on outlets transcribing the Lottery report, cross-checked for internal consistency (hold, 51% state share, YoY bases)."
+    ],
+    "groupTable": {
+      "note": "US $ (Rhode Island Lottery data via RG.org/PBN/BettingNews unless stated)",
+      "columns": [
+        "Oct-26",
+        "Oct-25",
+        "YoY",
+        "Sep-26",
+        "CY2025"
+      ],
+      "rows": [
+        {
+          "label": "Sports betting (online + retail)",
+          "kind": "group",
+          "cells": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "Handle / turnover",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "$37.27m",
+            "$43.7m",
+            "−14.7%",
+            "$36.09m",
+            "$443.70m"
+          ]
+        },
+        {
+          "label": "of which online (derived)",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "~$30.3m",
+            "~$37.9m",
+            "−20.2%",
+            "~$29.8m",
+            "n/a"
+          ],
+          "footnote": "Derived from Lottery-reported channel changes (online −20.19%, retail +21.12%); Oct-25 online base per Covers."
+        },
+        {
+          "label": "of which retail, 2 Bally's books (derived)",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "~$7.0m",
+            "~$5.8m",
+            "+21.1%",
+            "$6.26m",
+            "n/a"
+          ],
+          "footnote": "Sep-26 retail = Twin River $4.33m + Tiverton $1.93m (BettingNews)."
+        },
+        {
+          "label": "Sports GGR (gross, pre-share)",
+          "kind": "emphasis",
+          "indent": true,
+          "cells": [
+            "$3.97m",
+            "$3.06m",
+            "+30.0%",
+            "$3.10m",
+            "$40.75m"
+          ]
+        },
+        {
+          "label": "Hold %",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "10.66%",
+            "7.0%",
+            "+3.7pp",
+            "8.60%",
+            "9.18%"
+          ]
+        },
+        {
+          "label": "State share (51% of GGR)",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "$2.03m",
+            "$1.56m",
+            "+30.0%",
+            "~$1.58m",
+            "$20.78m"
+          ]
+        },
+        {
+          "label": "Online casino (iGaming)",
+          "kind": "group",
+          "cells": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "iGaming wagers",
+          "kind": "emphasis",
+          "indent": true,
+          "cells": [
+            "$149.9m",
+            "~$130.3m",
+            "+15%",
+            "$132.9m",
+            "n/a"
+          ]
+        },
+        {
+          "label": "iGaming GGR / state share",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "n/a",
+            "n/a",
+            "n/a",
+            "n/a",
+            "n/a"
+          ],
+          "footnote": "Not retrievable from the Lottery PDF in this exercise; RG.org: online casino revenue ≈ 2× sports revenue over Jan–Sep 2026."
+        },
+        {
+          "label": "Combined wagers (sports + iGaming, derived)",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "~$187.2m",
+            "~$174.0m",
+            "~+7.5%",
+            "$169m",
+            "n/a"
+          ]
+        },
+        {
+          "label": "Online penetration (sports handle, derived)",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "~81%",
+            "~87%",
+            "−6pp",
+            "~83%",
+            "n/a"
+          ]
+        },
+        {
+          "label": "Fiscal-year transfers",
+          "kind": "group",
+          "cells": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "Sports betting transfer to general fund (FY, Jul–Jun)",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "n/a",
+            "n/a",
+            "n/a",
+            "n/a",
+            "$18.6m (FY25, −3.2%)"
+          ]
+        },
+        {
+          "label": "Cumulative since Nov-2018 launch (to Jan-26)",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "Handle $2.90bn",
+            "GGR $253.5m",
+            "State $129.7m",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "Regime",
+          "kind": "group",
+          "cells": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "Sports betting revenue share (base = GGR)",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "State 51% / vendor 32% / host casino 17%",
+            "",
+            "",
+            "Bally Bet: state 51% / Bally's 49%",
+            ""
+          ]
+        },
+        {
+          "label": "iGaming revenue share (base = net gaming revenue)",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "State 61% slots / 15.5% tables (15% per some sources)",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "Online sportsbooks live",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "1 (IGT)",
+            "1",
+            "—",
+            "1",
+            "1 → 2 from 1 Dec 2026"
+          ]
+        },
+        {
+          "label": "iGaming operators / retail casinos",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "1 (Bally's) / 2",
+            "1 / 2",
+            "—",
+            "1 / 2",
+            "1 / 2"
+          ]
+        },
+        {
+          "label": "Licence fees",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "n/a — procurement/contract model; no published fee schedule",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "Minimum age",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "18 (lottery, casino, sports, iGaming)",
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    "segments": [
+      {
+        "name": "Sports betting (online Sportsbook RI + retail Bally's books)",
+        "headline": "Handle keeps leaking to MA/CT (−14.7% YoY; online −20%) and only a 10.7% hold rescued October GGR; Bally Bet's 1 Dec launch ends IGT's seven-year monopoly but does not change the 51% state take.",
+        "narrative": [
+          "The Lottery's October 2026 sports book data show handle of $37,268,728, down 14.73% from roughly $43.7m in October 2025, with revenue of $3,974,038, up 29.96% from ~$3.06m. The hold of 10.66% compares with 7.0% a year earlier and 8.60% in September 2026; in other words, the entire revenue gain was margin, not volume. The state's 51% share was $2,026,759 against $1,559,540 in October 2025. On RG.org's transcription of the report, online (app) handle fell 20.19% while retail handle at the two Bally's properties grew 21.12%; backing those changes out of the October 2025 split (online ~$37.9m, retail ~$5.8m) gives October 2026 online handle of ~$30.3m and retail of ~$7.0m — online penetration of ~81%, down from ~87%.",
+          "September 2026 tells the same story: handle $36,087,136 (−7.2% vs $38,875,550), revenue $3,102,469 (+8.77%) as hold rose from 7.34% to 8.60%; Bally's Twin River Lincoln retail took $4.33m (+15.7%) and Bally's Tiverton $1.93m (+8.8%). Retail growth while the app shrinks is unusual for a US market seven years post-launch and is consistent with an uncompetitive single-app product (pricing, promotions, markets) rather than a cyclical lull. Calendar 2025 closed with handle of $443.7m (−8.3%), GGR $40.75m (+7.1%), a 9.18% hold and $20.78m to the state; cumulative since the November 2018 launch (to January 2026) the state has collected $129.7m on $2.90bn of handle and $253.5m of GGR. Note one secondary outlet quotes 2025 handle of ~$480m; we use the Lottery-derived $443.7m series.",
+          "The commercial structure is a Lottery-operated book: the state keeps 51% of GGR, the online vendor (IGT, operating Sportsbook Rhode Island) 32%, and the host casino (Bally's) 17%. Bally's new Bally Bet contract, tentatively awarded in May 2026 and live on 1 December 2026, lets Bally's keep the whole 49% non-state share because it is both vendor and host. The Lottery received only two bids in its RFP; DraftKings, FanDuel and BetMGM did not participate, and Lottery officials have acknowledged the 51% take likely deterred interest. A secondary source cites a Lottery estimate of an incremental $8–12m in state revenue in Bally Bet's first full year — we have not seen that estimate in a primary document and treat it as unverified; on our arithmetic it would require sports GGR to rise by $16–24m (40–60%) which looks aggressive for a second app in a ~$450m-handle market.",
+          "Leakage is the central strategic fact. The Sports Betting Alliance says Rhode Island-registered accounts placed more than 4.23m bets in Massachusetts, Connecticut and New York over a year; Massachusetts (seven apps, 20% tax) collected ~$170m in online sports betting tax over a period in which Rhode Island collected ~$18m. For a would-be entrant the arithmetic is unattractive at 51%: a 9% hold on $450m handle is $40m GGR, of which $20m goes to the state before marketing, platform and payments — the vendor's 32% (~$13m) must fund the entire product. That is why the market is contested by incumbents with sunk Rhode Island infrastructure rather than national brands.",
+          "Looking at FY2027 (July 2026–June 2027), the Lottery's base case is for modest growth from the second app; the swing factors are (i) whether Bally Bet's shared-wallet cross-sell from Bally Casino (its exclusive iGaming base) converts casino players into bettors, (ii) hold normalisation back toward 8–9% after October's outlier, and (iii) the NFL/college calendar. Our view is that Rhode Island sports handle stabilises rather than recovers in 2027 (est. $430–480m), with state take of $21–25m (est.) at a 9–10% blended hold — labelled estimates, not Lottery guidance."
+        ],
+        "table": {
+          "note": "Sports betting, US $",
+          "columns": [
+            "Oct-26",
+            "Oct-25",
+            "YoY",
+            "Sep-26",
+            "CY2025"
+          ],
+          "rows": [
+            {
+              "label": "Handle (total)",
+              "kind": "emphasis",
+              "cells": [
+                "$37,268,728",
+                "~$43.7m",
+                "−14.7%",
+                "$36,087,136",
+                "$443,702,026"
+              ]
+            },
+            {
+              "label": "Online handle (derived)",
+              "kind": "line",
+              "indent": true,
+              "cells": [
+                "~$30.3m",
+                "~$37.9m",
+                "−20.2%",
+                "~$29.8m",
+                "n/a"
+              ]
+            },
+            {
+              "label": "Retail handle (derived)",
+              "kind": "line",
+              "indent": true,
+              "cells": [
+                "~$7.0m",
+                "~$5.8m",
+                "+21.1%",
+                "$6.26m",
+                "n/a"
+              ]
+            },
+            {
+              "label": "Bally's Twin River Lincoln retail",
+              "kind": "line",
+              "indent": true,
+              "cells": [
+                "n/a",
+                "n/a",
+                "n/a",
+                "$4.33m (+15.7%)",
+                "n/a"
+              ]
+            },
+            {
+              "label": "Bally's Tiverton retail",
+              "kind": "line",
+              "indent": true,
+              "cells": [
+                "n/a",
+                "n/a",
+                "n/a",
+                "$1.93m (+8.8%)",
+                "n/a"
+              ]
+            },
+            {
+              "label": "GGR",
+              "kind": "emphasis",
+              "cells": [
+                "$3,974,038",
+                "~$3,057,900",
+                "+30.0%",
+                "$3,102,469",
+                "$40,750,057"
+              ]
+            },
+            {
+              "label": "Hold %",
+              "kind": "line",
+              "cells": [
+                "10.66%",
+                "7.0%",
+                "+3.7pp",
+                "8.60%",
+                "9.18%"
+              ]
+            },
+            {
+              "label": "State share (51%)",
+              "kind": "line",
+              "cells": [
+                "$2,026,759",
+                "$1,559,540",
+                "+30.0%",
+                "~$1,582,000",
+                "$20,782,529"
+              ]
+            },
+            {
+              "label": "Vendor share (32%) — implied",
+              "kind": "line",
+              "cells": [
+                "~$1.27m",
+                "~$0.98m",
+                "+30.0%",
+                "~$0.99m",
+                "~$13.0m"
+              ]
+            },
+            {
+              "label": "Host casino share (17%) — implied",
+              "kind": "line",
+              "cells": [
+                "~$0.68m",
+                "~$0.52m",
+                "+30.0%",
+                "~$0.53m",
+                "~$6.9m"
+              ]
+            },
+            {
+              "label": "Online sportsbooks live",
+              "kind": "line",
+              "cells": [
+                "1 (IGT Sportsbook RI)",
+                "1",
+                "—",
+                "1",
+                "1 (2 from 1 Dec 2026)"
+              ]
+            },
+            {
+              "label": "Oct-24 comparator (handle / GGR / state)",
+              "kind": "line",
+              "cells": [
+                "$49.4m / $2.12m / $1.08m",
+                "",
+                "",
+                "",
+                ""
+              ],
+              "footnote": "Covers tracker; shows two consecutive October handle declines (−11.5% then −14.7%)."
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "October 2026 results",
+            "takeaway": "October handle fell 14.73% to $37,268,728 while revenue rose 29.96% to $3,974,038; the entire gain was margin, not volume.",
+            "points": [
+              "Hold of 10.66% compares with 7.0% a year earlier and 8.60% in September 2026.",
+              "State's 51% share was $2,026,759 against $1,559,540 in October 2025.",
+              "Online (app) handle fell 20.19%; retail handle at the two Bally's properties grew 21.12%.",
+              "Derived October 2026 online handle ~$30.3m and retail ~$7.0m; online penetration ~81%, down from ~87%."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "September and 2025 trend",
+            "takeaway": "September handle fell 7.2% to $36,087,136 with revenue up 8.77%; retail growth while the app shrinks points to an uncompetitive single-app product.",
+            "points": [
+              "September revenue $3,102,469 as hold rose from 7.34% to 8.60%; Lincoln retail $4.33m (+15.7%), Tiverton $1.93m (+8.8%).",
+              "Calendar 2025: handle $443.7m (−8.3%), GGR $40.75m (+7.1%), 9.18% hold, $20.78m to the state.",
+              "Since November 2018 launch (to January 2026) the state collected $129.7m on $2.90bn handle and $253.5m GGR.",
+              "One secondary outlet quotes 2025 handle of ~$480m; we use the Lottery-derived $443.7m series."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Bally Bet contract",
+            "takeaway": "Bally Bet, awarded May 2026 and live 1 December 2026, lets Bally's keep the full 49% non-state share but the 51% state take is unchanged.",
+            "points": [
+              "Split: state 51% of GGR, online vendor IGT 32%, host casino Bally's 17%.",
+              "Lottery received only two bids; DraftKings, FanDuel and BetMGM did not participate; officials acknowledged the 51% take likely deterred interest.",
+              "A secondary source cites a Lottery estimate of $8–12m incremental state revenue in year one; unverified in primary documents.",
+              "That would require sports GGR to rise $16–24m (40–60%), which looks aggressive for a second app in a ~$450m-handle market."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Leakage economics",
+            "takeaway": "Leakage is the central strategic fact: Rhode Island accounts placed more than 4.23m bets in MA, CT and NY over a year.",
+            "points": [
+              "Massachusetts (seven apps, 20% tax) collected ~$170m in online sports betting tax while Rhode Island collected ~$18m.",
+              "At 9% hold on $450m handle, $40m GGR yields $20m to the state; the vendor's 32% (~$13m) must fund the entire product.",
+              "Market is contested by incumbents with sunk Rhode Island infrastructure rather than national brands."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "FY2027 outlook",
+            "takeaway": "We expect handle to stabilise rather than recover in 2027 at an estimated $430–480m, with state take of $21–25m.",
+            "points": [
+              "Lottery base case is modest growth from the second app.",
+              "Swing factors: Bally Bet shared-wallet cross-sell from Bally Casino, hold normalisation toward 8–9%, and the NFL/college calendar.",
+              "Estimates assume a 9–10% blended hold; these are our estimates, not Lottery guidance."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Online casino (iGaming — Bally Casino, exclusive)",
+        "headline": "Wagers +15% YoY to $149.9m — now ~80% of all regulated online+retail wagering — but Rhode Island remains a one-operator market with a 61% state share on slots.",
+        "narrative": [
+          "October 2026 iGaming wagers reached $149.9m, up 15% year on year per Gaming Intelligence's reading of the Lottery data, implying an October 2025 base of ~$130m. The sequential path is steady: $132.9m in September 2026 and an August combined sports+iGaming print of ~$175m. Online casino has therefore become the dominant online product by volume (c. 5× sports handle) and, per RG.org's seven-state compilation for January–September 2026, Rhode Island's online casino revenue was roughly twice its sports-betting revenue — making it the smallest and newest of the seven US iGaming states but one where the product mix already mirrors New Jersey and Pennsylvania. October iGaming GGR and the state's share could not be retrieved from the Lottery's PDF in this exercise and are shown as n/a; at a typical 4–5% online-casino hold on wagers the implied GGR would be in the mid-single-digit millions per month, but that is our inference, not a reported figure.",
+          "The legal design is distinctive. The June 2023 legislation (S 948 / H 6348, signed by Governor McKee) authorised the Lottery to offer iGaming with Bally's as the sole vendor, launched 5 March 2024; servers and the live-dealer studio sit at the Bally's casinos to satisfy the constitutional requirement that casino gaming occur within the licensed facilities. The state's share is 61% of online slot net revenue and 15.5% of online table-game net revenue (several secondary sources say 15%); Bally's retains the remainder and funds platform, content, marketing and payments. A secondary source reports $14.4m of state iGaming receipts in the first 11 months, which we have not been able to confirm against the Lottery's monthly series.",
+          "For an operator the mix lever is everything: a slot-heavy book sends 61 cents of every net dollar to the state, while live dealer and RNG table games send 15.5 cents. Bally's integration of Bally Bet into the Bally Casino app (single login, shared wallet, live streaming) on 1 December 2026 is as much about moving casino customers toward lower-share products and cross-selling as it is about sports. Expect promotional spend to be concentrated on tables/live dealer where the operator's economics are best.",
+          "There is no path for a second iGaming operator without new legislation and, very likely, a voter referendum under the constitution's expansion clause. iGaming is therefore a B2B opportunity only — content aggregation, live-dealer supply, platform modules and CRM into Bally's — and competition for that supply is already crowded by Bally's in-house (Bally's Interactive/Gamesys) stack. The upside case for the state (and for Bally's) is continued double-digit wager growth as the product matures; the downside is RG scrutiny in a state with an 18+ age limit."
+        ],
+        "table": {
+          "note": "iGaming, US $",
+          "columns": [
+            "Oct-26",
+            "Oct-25",
+            "YoY",
+            "Sep-26",
+            "Aug-26"
+          ],
+          "rows": [
+            {
+              "label": "iGaming wagers",
+              "kind": "emphasis",
+              "cells": [
+                "$149.9m",
+                "~$130.3m",
+                "+15%",
+                "$132.9m",
+                "n/a"
+              ]
+            },
+            {
+              "label": "Combined sports + iGaming wagers",
+              "kind": "line",
+              "cells": [
+                "~$187.2m",
+                "~$174.0m",
+                "~+7.5%",
+                "$169m (+3%)",
+                "~$175m"
+              ]
+            },
+            {
+              "label": "iGaming share of combined wagers",
+              "kind": "line",
+              "cells": [
+                "~80%",
+                "~75%",
+                "+5pp",
+                "~79%",
+                "n/a"
+              ]
+            },
+            {
+              "label": "iGaming GGR (net gaming revenue)",
+              "kind": "line",
+              "cells": [
+                "n/a",
+                "n/a",
+                "n/a",
+                "n/a",
+                "n/a"
+              ],
+              "footnote": "Lottery publishes monthly; not retrieved here."
+            },
+            {
+              "label": "State share — slots / tables",
+              "kind": "line",
+              "cells": [
+                "61% / 15.5% of net revenue (15% per some sources)",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "label": "Operators",
+              "kind": "line",
+              "cells": [
+                "1 — Bally's (Bally Casino; Bally Bet integrated from 1 Dec 2026)",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "label": "Launch date",
+              "kind": "line",
+              "cells": [
+                "5 Mar 2024",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "label": "Oct-24 comparator: combined wagers",
+              "kind": "line",
+              "cells": [
+                "$125m (sports $49.4m; iGaming ~$75.6m implied)",
+                "",
+                "",
+                "",
+                ""
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Wager growth",
+            "takeaway": "October 2026 iGaming wagers reached $149.9m, up 15% YoY, now ~80% of all regulated online+retail wagering.",
+            "points": [
+              "Implied October 2025 base of ~$130m; September 2026 wagers $132.9m; August combined sports+iGaming print ~$175m.",
+              "Online casino volume is c. 5× sports handle; January–September 2026 online casino revenue was roughly twice sports-betting revenue.",
+              "Rhode Island is the smallest and newest of seven US iGaming states but mix already mirrors New Jersey and Pennsylvania.",
+              "October iGaming GGR and state share are n/a; a 4–5% hold implies mid-single-digit millions per month, our inference only."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Legal design",
+            "takeaway": "June 2023 legislation made Bally's the sole iGaming vendor, launched 5 March 2024, with a 61% state share on slots.",
+            "points": [
+              "S 948 / H 6348 signed by Governor McKee; servers and live-dealer studio sit at Bally's casinos to satisfy the constitutional requirement.",
+              "State share is 61% of online slot net revenue and 15.5% of table-game net revenue (several secondary sources say 15%).",
+              "Bally's retains the remainder and funds platform, content, marketing and payments.",
+              "A secondary source reports $14.4m state iGaming receipts in the first 11 months; not confirmed against Lottery series."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Mix lever",
+            "takeaway": "Slots send 61 cents of every net dollar to the state versus 15.5 cents for tables, so promotion will concentrate on live dealer and tables.",
+            "points": [
+              "Bally Bet integration into the Bally Casino app (single login, shared wallet, live streaming) on 1 December 2026 aims to shift customers to lower-share products.",
+              "Expect promotional spend concentrated on tables/live dealer where operator economics are best."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Entry and risks",
+            "takeaway": "No second iGaming operator is possible without new legislation and very likely a referendum; iGaming is a B2B opportunity only.",
+            "points": [
+              "B2B scope: content aggregation, live-dealer supply, platform modules and CRM into Bally's.",
+              "Supply competition is already crowded by Bally's in-house Bally's Interactive/Gamesys stack.",
+              "Upside is continued double-digit wager growth; downside is RG scrutiny in a state with an 18+ age limit."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Retail casinos & traditional lottery (VLTs, table games, iLottery)",
+        "headline": "Two Bally's properties and an IGT-run lottery form the fiscal core; retail sports books are the one retail line verifiably growing (+21% handle in October).",
+        "narrative": [
+          "Rhode Island's land-based market is two facilities — Bally's Twin River Lincoln and Bally's Tiverton — both operating video lottery terminals (VLTs) and table games under the Lottery's authority, with IGT supplying the VLT central system and the traditional lottery under a master contract that the General Assembly extended to 2043. The Lottery is one of the state's largest own-source revenue contributors; its monthly facility-level VLT and table-game revenue reports and the DOR monthly revenue reports are the primary series, but neither could be opened in this exercise, so FY2026 VLT net terminal income, table-game revenue and the total Lottery transfer are shown as n/a rather than estimated. Secondary trackers reported total Rhode Island gaming revenue of ~$74.6m for February 2026 and a ~4% decline in casino revenue in a recent month (September 2026, per a trade outlet) — unverified against the Lottery series.",
+          "Retail sports betting is the exception to the soft retail trend: handle at the two books rose 21.1% YoY in October 2026 (to ~$7.0m, derived) and 13.5% in September ($6.26m), suggesting the on-property books are benefiting from Bally's casino loyalty ecosystem even as the IGT app loses customers across the border. The host casino's 17% of sports GGR (~$0.68m in October) is small relative to VLT economics but is pure incremental margin for Bally's.",
+          "The Lottery also sells draw games (Powerball, Mega Millions, Keno, Bingo, Wild Money, Numbers, Millionaire for Life) and eInstants online via its own iLottery account with a wallet, deposits and a 'virtual card', visible on rilot.com. For a commercial operator this matters in two ways: the Lottery is itself a digital competitor for the same 18+ wallet, and it has set the regulatory template (mandated system-wide deposit limits, session timers) that any future app would inherit.",
+          "Revenue-share rates on retail VLTs and table games (state ≈61% of VLT net terminal income; mid-teens on table games, with host-town and vendor allocations) are widely reported but were not re-verified against the statute in this exercise and are flagged [unverified]. The master-contract architecture — Bally's and IGT locked in to 2043 — is the single biggest structural reason the General Assembly has been reluctant to disturb the revenue model."
+        ],
+        "table": {
+          "note": "Retail & lottery, US $",
+          "columns": [
+            "Oct-26",
+            "Sep-26",
+            "FY2025",
+            "Note"
+          ],
+          "rows": [
+            {
+              "label": "Casinos",
+              "kind": "line",
+              "cells": [
+                "2",
+                "2",
+                "2",
+                "Bally's Twin River Lincoln; Bally's Tiverton"
+              ]
+            },
+            {
+              "label": "Retail sports handle (two books)",
+              "kind": "line",
+              "cells": [
+                "~$7.0m (+21.1%)",
+                "$6.26m (+13.5%)",
+                "n/a",
+                "Derived for Oct-26"
+              ]
+            },
+            {
+              "label": "VLT net terminal income",
+              "kind": "line",
+              "cells": [
+                "n/a",
+                "n/a",
+                "n/a",
+                "Lottery publishes by facility monthly; not retrieved"
+              ]
+            },
+            {
+              "label": "Table games revenue",
+              "kind": "line",
+              "cells": [
+                "n/a",
+                "n/a",
+                "n/a",
+                "Lottery publishes by facility monthly; not retrieved"
+              ]
+            },
+            {
+              "label": "Traditional lottery sales",
+              "kind": "line",
+              "cells": [
+                "n/a",
+                "n/a",
+                "n/a",
+                "Lottery REC FY2026 sales review exists (29 Oct 2025); not opened"
+              ]
+            },
+            {
+              "label": "Total gaming revenue (secondary tracker)",
+              "kind": "line",
+              "cells": [
+                "n/a",
+                "n/a",
+                "Feb-26: ~$74.6m",
+                "RG.org headline; unverified vs Lottery"
+              ]
+            },
+            {
+              "label": "Sports betting transfer to general fund",
+              "kind": "line",
+              "cells": [
+                "—",
+                "—",
+                "$18.6m (−3.2%)",
+                "RI Auditor General via PBN"
+              ]
+            },
+            {
+              "label": "State VLT / table share",
+              "kind": "line",
+              "cells": [
+                "≈61% NTI / mid-teens [unverified]",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "label": "Master contract horizon (IGT & Bally's)",
+              "kind": "line",
+              "cells": [
+                "2043",
+                "",
+                "",
+                ""
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Land-based core",
+            "takeaway": "Two Bally's properties and an IGT-run lottery under a master contract extended to 2043 form the fiscal core; FY2026 figures are n/a.",
+            "points": [
+              "Bally's Twin River Lincoln and Bally's Tiverton operate VLTs and table games under Lottery authority; IGT supplies the VLT central system.",
+              "Lottery monthly reports and DOR revenue reports could not be opened, so VLT net terminal income, table-game revenue and total transfer are n/a.",
+              "Secondary trackers report ~$74.6m total gaming revenue for February 2026 and a ~4% casino revenue decline in September 2026, unverified."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Retail sports books",
+            "takeaway": "Retail sports handle rose 21.1% YoY in October 2026 to ~$7.0m, the one retail line verifiably growing.",
+            "points": [
+              "September retail handle rose 13.5% to $6.26m.",
+              "On-property books benefit from Bally's casino loyalty ecosystem while the IGT app loses customers across the border.",
+              "Host casino's 17% of sports GGR (~$0.68m in October) is small versus VLTs but pure incremental margin for Bally's."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "iLottery",
+            "takeaway": "The Lottery sells draw games and eInstants online via its own iLottery wallet, making it a digital competitor and the regulatory template.",
+            "points": [
+              "Games include Powerball, Mega Millions, Keno, Bingo, Wild Money, Numbers, Millionaire for Life and eInstants on rilot.com.",
+              "Lottery competes for the same 18+ wallet and has set mandated deposit limits and session timers any future app would inherit."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Revenue shares",
+            "takeaway": "Retail VLT state share ≈61% and mid-teens on table games are widely reported but flagged unverified.",
+            "points": [
+              "Host-town and vendor allocations apply; rates not re-verified against statute.",
+              "Bally's and IGT locked in to 2043 is the single biggest structural reason the General Assembly resists disturbing the revenue model."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Licensing, tax & revenue-sharing regime",
+        "headline": "No licences, no fees — a Lottery procurement model with the highest sportsbook state take in the US (51%) and a constitution that pins servers inside two casinos.",
+        "narrative": [
+          "Rhode Island regulates gambling through three bodies: the Rhode Island Lottery (Division of Lotteries within the Department of Revenue) is the statutory operator of VLTs, table games, sports wagering and iGaming under R.I. Gen. Laws chapter 42-61.2; the Department of Business Regulation's Gaming & Athletics division licenses casino key persons, vendors and employees; and the State Police Gaming Enforcement Unit provides integrity oversight. Commercial participants are 'vendors' or 'hosts' under Lottery contracts, not licensees in the Nevada/New Jersey sense. There is consequently no licence type menu, no application or annual fee, and no local-ownership rule to report — the market is accessed by winning a Lottery RFP (as Bally's did in May 2026) or by supplying an incumbent.",
+          "The sports wagering split is fixed in statute at 51% state / 32% vendor / 17% host facility, on a GGR base (stakes less winnings); there is no separate federal-style excise pass-through in the Lottery's reports. The iGaming split is 61% of slot net revenue and 15.5% of table-game net revenue to the state (15% in some secondary descriptions). Because the state takes a share rather than levying a tax, player winnings are not withheld at state level beyond ordinary income-tax treatment; promotional deductions are a matter of contract rather than statute and could not be verified (n/a).",
+          "The 2018 budget legalised sports betting at the two casinos (launched 26 Nov 2018), 2019 added online wagering with in-person registration, removed in 2020, and the June 2023 act added iGaming. Each step was framed as an extension of existing casino gaming to avoid the constitutional referendum requirement (Art. VI §22), which is why the law insists that servers initiating and receiving online wagers be located within the casinos. The 2025 Spectrum Gaming study commissioned by the Lottery and reporting from Casino.org both flag this as the main hurdle to an open multi-operator market; a DraftKings/FanDuel-style model with out-of-state servers would almost certainly require constitutional litigation or a ballot.",
+          "IGT's sportsbook exclusivity ran to November 2026 and the Lottery chose to add exactly one competitor, selecting Bally's over the other bidder; Bally Bet launched 1 December 2026. The Lottery's January 2026 position — one additional app, not six — and its 2026 testimony that the SBA's 4–6 app bill was 'financially detrimental' signal that any opening in 2027 will be negotiated around protecting the state's $20m+ sportsbook take and $100m+ Lottery-wide transfers rather than around consumer choice. For an entrant, the realistic 2027 outcomes are (a) status quo duopoly, (b) a Lottery-run RFP for one or two more skins at or near 51%, or (c) a negotiated 4–6 skin model at a lower share but with a revenue-neutrality guarantee or minimum payments to the state."
+        ],
+        "table": {
+          "note": "Regime summary",
+          "columns": [
+            "Sports betting",
+            "iGaming",
+            "Retail VLT / tables",
+            "Notes"
+          ],
+          "rows": [
+            {
+              "label": "Regulator / operator",
+              "kind": "line",
+              "cells": [
+                "RI Lottery (DOR)",
+                "RI Lottery (DOR)",
+                "RI Lottery; DBR licenses persons/vendors",
+                "State Police Gaming Enforcement Unit"
+              ]
+            },
+            {
+              "label": "Legal basis",
+              "kind": "line",
+              "cells": [
+                "2018 budget act; 2019 online; 2020 remote registration",
+                "2023 act (S 948/H 6348), signed Jun-2023",
+                "R.I.G.L. ch. 42-61.2; voter-approved facilities",
+                "Constitution Art. VI §22 — expansion needs referendum"
+              ]
+            },
+            {
+              "label": "Commercial vendors",
+              "kind": "line",
+              "cells": [
+                "IGT (Sportsbook RI); Bally's (Bally Bet, from 1 Dec 2026)",
+                "Bally's (exclusive, from 5 Mar 2024)",
+                "Bally's (2 casinos); IGT (VLT system/lottery)",
+                "Master contracts extended to 2043"
+              ]
+            },
+            {
+              "label": "Tax base",
+              "kind": "line",
+              "cells": [
+                "GGR (state revenue share)",
+                "Net gaming revenue by product",
+                "Net terminal income / table win",
+                "No separate state gaming tax"
+              ]
+            },
+            {
+              "label": "State rate",
+              "kind": "line",
+              "cells": [
+                "51%",
+                "61% slots / 15.5% tables (15% per some sources)",
+                "≈61% VLT NTI; mid-teens tables [unverified]",
+                "Highest sportsbook take in US (tied NH/NY/OR)"
+              ]
+            },
+            {
+              "label": "Vendor / host economics",
+              "kind": "line",
+              "cells": [
+                "32% vendor + 17% host (IGT deal); 49% to Bally's under Bally Bet",
+                "Balance to Bally's",
+                "Balance to Bally's / IGT / host towns",
+                "—"
+              ]
+            },
+            {
+              "label": "Licence fees",
+              "kind": "line",
+              "cells": [
+                "n/a (procurement)",
+                "n/a",
+                "n/a",
+                "No published fee schedule"
+              ]
+            },
+            {
+              "label": "Server / location rule",
+              "kind": "line",
+              "cells": [
+                "Servers inside Bally's casinos",
+                "Servers & live studio at casinos",
+                "On-site",
+                "Constitutional, not merely regulatory"
+              ]
+            },
+            {
+              "label": "Minimum age",
+              "kind": "line",
+              "cells": [
+                "18",
+                "18",
+                "18",
+                "vs 21 in MA/CT"
+              ]
+            },
+            {
+              "label": "Operator count",
+              "kind": "line",
+              "cells": [
+                "2 online (from Dec-26) / 2 retail",
+                "1",
+                "2 casinos",
+                "SBA seeks 4–6 apps"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Regulatory bodies",
+            "takeaway": "The Lottery operates all gaming under chapter 42-61.2; participants are contract vendors or hosts, so no licences or fees exist.",
+            "points": [
+              "Department of Business Regulation's Gaming & Athletics division licenses key persons, vendors and employees; State Police Gaming Enforcement Unit oversees integrity.",
+              "No licence type menu, application or annual fee, or local-ownership rule; access is by winning a Lottery RFP or supplying an incumbent."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Revenue splits",
+            "takeaway": "Sports wagering is fixed at 51% state / 32% vendor / 17% host on GGR; iGaming is 61% slots and 15.5% tables.",
+            "points": [
+              "No separate federal-style excise pass-through in Lottery reports; some secondary descriptions cite 15% on tables.",
+              "Player winnings not withheld at state level beyond ordinary income tax; promotional deductions are contractual and could not be verified (n/a)."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Constitutional constraint",
+            "takeaway": "Each expansion since 2018 avoided the Art. VI §22 referendum by keeping servers inside the casinos, the main hurdle to a multi-operator market.",
+            "points": [
+              "Sports betting launched 26 Nov 2018; online added 2019 with in-person registration, removed in 2020; iGaming added June 2023.",
+              "2025 Spectrum Gaming study and Casino.org flag the server rule; out-of-state server models would likely need litigation or a ballot."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "2027 scenarios",
+            "takeaway": "The Lottery added exactly one competitor and called the SBA's 4–6 app bill 'financially detrimental', so any 2027 opening will protect state revenue.",
+            "points": [
+              "IGT exclusivity ran to November 2026; Bally Bet launched 1 December 2026.",
+              "Lottery will protect its $20m+ sportsbook take and $100m+ Lottery-wide transfers.",
+              "Realistic outcomes: status quo duopoly, an RFP for one or two skins near 51%, or a 4–6 skin model with revenue-neutrality guarantees."
+            ],
+            "quote": {
+              "text": "financially detrimental",
+              "speaker": "Rhode Island Lottery"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Payments, responsible gambling & advertising",
+        "headline": "Conventional US rails and Lottery-embedded RG controls (mandated deposit limits, session timers, 18+); betting-specific advertising statute not identified.",
+        "narrative": [
+          "Payments in Rhode Island's regulated online products run on standard US rails — online banking/ACH, debit cards, e-wallets and prepaid, plus cash funding at the two casino cages — with geolocation checks at every session (the Lottery's own site performs geo-validation before play). There is no mobile-money or alternative-payments dimension of the kind that shapes African markets, and the Lottery's role as account-holder-of-record for iLottery and as contracting authority for Sportsbook RI/Bally Casino means KYC and AML standards are set contractually. Whether credit-card funding is barred for sports betting or iGaming, and the applicable deposit-method limits, could not be verified from a primary source in this exercise — n/a.",
+          "Responsible-gambling controls are visibly embedded in the Lottery's own platform: a regulation-mandated system-wide lifetime deposit limit that restricts play once reached, a session timer warning at 30 minutes before the time limit, KYC document upload, one-time-passcode strong login and a Responsible Gambling account section. Self-exclusion (statewide across casinos, sportsbook and iGaming), deposit and time limits and a Problem Gambling Services helpline are standard across Sportsbook RI and Bally Casino; a portion of gaming receipts funds problem-gambling programmes. The 18+ minimum age — below the 21 standard in MA, CT and NY — is a regulatory outlier that will attract scrutiny as iGaming scales.",
+          "On advertising, we did not identify a Rhode Island statute specific to sports-betting or iGaming marketing (no NY/MA-style ban on 'risk-free' language or college-campus restrictions could be verified; n/a). Standards flow through Lottery vendor contracts and Lottery brand control; with the Lottery as operator, every promotion is in effect state-sanctioned. The practical consequence for Bally Bet versus IGT is that competitive marketing in December 2026 onward will be the first real test of how much promotional intensity the Lottery tolerates.",
+          "Enforcement against offshore and unlicensed operators is led by the State Police Gaming Enforcement Unit and the Attorney General; there is no published cease-and-desist programme comparable to Michigan's. Sweepstakes casinos, offshore books and federally regulated prediction markets are the relevant grey-market competitors; the Lottery's position on prediction markets was not researched here and is flagged as a watch item."
+        ],
+        "table": {
+          "note": "Payments & RG summary",
+          "columns": [
+            "Status",
+            "Source / verification"
+          ],
+          "rows": [
+            {
+              "label": "Deposit methods",
+              "kind": "line",
+              "cells": [
+                "Online banking/ACH, debit, e-wallet, prepaid, casino cage (typical US set)",
+                "Secondary / general; RI-specific limits n/a"
+              ]
+            },
+            {
+              "label": "Credit-card funding",
+              "kind": "line",
+              "cells": [
+                "n/a — not verified",
+                "—"
+              ]
+            },
+            {
+              "label": "Geolocation",
+              "kind": "line",
+              "cells": [
+                "Mandatory in-state; Lottery site geo-validates before play",
+                "rilot.com (primary)"
+              ]
+            },
+            {
+              "label": "Deposit limits",
+              "kind": "line",
+              "cells": [
+                "Regulation-mandated system-wide (lifetime) limit on Lottery platform; player-set limits",
+                "rilot.com (primary)"
+              ]
+            },
+            {
+              "label": "Session / time limits",
+              "kind": "line",
+              "cells": [
+                "Session timer with 30-minute warning",
+                "rilot.com (primary)"
+              ]
+            },
+            {
+              "label": "Self-exclusion",
+              "kind": "line",
+              "cells": [
+                "Statewide programme across casinos, sportsbook, iGaming",
+                "Secondary"
+              ]
+            },
+            {
+              "label": "Minimum age",
+              "kind": "line",
+              "cells": [
+                "18",
+                "Lottery site footer; secondary guides"
+              ]
+            },
+            {
+              "label": "Advertising statute (betting-specific)",
+              "kind": "line",
+              "cells": [
+                "None identified — n/a",
+                "—"
+              ]
+            },
+            {
+              "label": "Grey-market enforcement",
+              "kind": "line",
+              "cells": [
+                "State Police GEU / AG; no published C&D programme",
+                "—"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Payments",
+            "takeaway": "Online products run on standard US rails with geolocation at every session; credit-card rules and deposit-method limits are n/a.",
+            "points": [
+              "Rails: online banking/ACH, debit cards, e-wallets, prepaid, plus cash at the two casino cages.",
+              "No mobile-money dimension; KYC and AML standards are set contractually with the Lottery as account-holder and contracting authority."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Responsible gambling",
+            "takeaway": "RG controls are embedded in the Lottery platform, and the 18+ minimum age is an outlier that will attract scrutiny.",
+            "points": [
+              "Mandated system-wide lifetime deposit limit, session timer warning at 30 minutes, KYC upload, one-time-passcode login.",
+              "Statewide self-exclusion, deposit and time limits and a Problem Gambling Services helpline; a portion of receipts funds programmes.",
+              "18+ is below the 21 standard in MA, CT and NY."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Advertising",
+            "takeaway": "No Rhode Island statute specific to betting or iGaming marketing was identified; standards flow through Lottery contracts.",
+            "points": [
+              "No NY/MA-style 'risk-free' ban or college-campus restrictions could be verified (n/a).",
+              "Every promotion is in effect state-sanctioned; December 2026 marketing will test how much promotional intensity the Lottery tolerates."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Enforcement",
+            "takeaway": "State Police and the Attorney General lead enforcement with no published cease-and-desist programme comparable to Michigan's.",
+            "points": [
+              "Grey-market competitors: sweepstakes casinos, offshore books and federally regulated prediction markets.",
+              "Lottery's position on prediction markets was not researched and is a watch item."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Political & competitive direction of travel",
+        "headline": "2027 will pit a $20m-a-year state take and a constitutional server rule against a 4.23m-bet leakage statistic; the Lottery, not the legislature, is the gatekeeper.",
+        "narrative": [
+          "The 2026 session saw FanDuel and DraftKings testify for a bill allowing four to six online sportsbooks with a revised revenue split; the Lottery opposed it as 'financially detrimental' and said the cut in the state's share would 'significantly reduce' revenue. The Sports Betting Alliance has since published data that Rhode Island accounts placed 4.23m bets in Massachusetts, Connecticut and New York over a year and is preparing a renewed push for the 2027 session. The counter-argument is fiscal arithmetic: at 51% the state collects ~$21m a year on ~$41m of GGR; at a Massachusetts-style 20% it would need GGR to rise above ~$104m — 2.5× — simply to stand still. Any bill that passes will therefore carry a high share (we would expect 35–51%), minimum-payment guarantees, or both.",
+          "The constitutional dimension is the harder constraint. Expansion of gambling requires statewide and host-community voter approval; online betting was only possible by locating the servers inside the Bally's casinos. A multi-operator market with servers in New Jersey or Massachusetts would need either a creative hosting arrangement at the casinos (feasible, as Bally Bet shows) or a referendum, the earliest realistic date for which is November 2028. Our base case for 2027 is therefore incremental: the Lottery may run a further RFP for one or two additional skins hosted at the casinos rather than legislate an open market.",
+          "Competitive dynamics shift from December 2026. Bally's now holds exclusive iGaming plus a sportsbook with a shared wallet; IGT retains Sportsbook RI but with a declining app base. Expect Bally Bet to take meaningful share quickly from a cross-sell base of casino players; the risk for the state is cannibalisation rather than growth if the combined product does not pull bettors back from MA/CT. Watch the first full-quarter prints (Jan–Mar 2027) for whether total online handle turns positive YoY.",
+          "For B2Tech the near-term positioning is B2B and advocacy: (i) supply content, pricing or platform modules to Bally's/IGT; (ii) engage with the SBA-led 2027 bill to shape skin counts and share; (iii) prepare an RFP-ready proposition (in-casino server hosting, RI employment commitments, revenue guarantees) in case the Lottery opens a third slot. A B2C entry on current rules is not economically viable."
+        ],
+        "table": {
+          "note": "Policy timeline",
+          "columns": [
+            "Date",
+            "Event",
+            "Implication"
+          ],
+          "rows": [
+            {
+              "label": "26 Nov 2018",
+              "kind": "line",
+              "cells": [
+                "Retail sports betting launches at Twin River & Tiverton",
+                "First New England state live"
+              ]
+            },
+            {
+              "label": "2019 / 2020",
+              "kind": "line",
+              "cells": [
+                "Online sports betting; in-person registration repealed",
+                "Servers must sit in casinos"
+              ]
+            },
+            {
+              "label": "Jun 2023",
+              "kind": "line",
+              "cells": [
+                "iGaming act signed (Bally's sole vendor)",
+                "61% / 15.5% state share"
+              ]
+            },
+            {
+              "label": "5 Mar 2024",
+              "kind": "line",
+              "cells": [
+                "Bally Casino iGaming launches",
+                "Seventh US iGaming state"
+              ]
+            },
+            {
+              "label": "2025",
+              "kind": "line",
+              "cells": [
+                "Lottery commissions Spectrum Gaming study on expansion",
+                "Legal hurdles flagged; handle stagnating ~$400m+"
+              ]
+            },
+            {
+              "label": "7 Jan 2026",
+              "kind": "line",
+              "cells": [
+                "Lottery says it will add only one more app",
+                "Rejects 4–6 app model"
+              ]
+            },
+            {
+              "label": "2026 session",
+              "kind": "line",
+              "cells": [
+                "SBA-backed bill for 4–6 apps; Lottery opposes",
+                "Bill not enacted"
+              ]
+            },
+            {
+              "label": "May 2026",
+              "kind": "line",
+              "cells": [
+                "Bally's tentatively awarded second online sportsbook",
+                "IGT exclusivity ends Nov-2026"
+              ]
+            },
+            {
+              "label": "Nov 2026",
+              "kind": "line",
+              "cells": [
+                "SBA publishes 4.23m out-of-state bets by RI accounts",
+                "Sets up 2027 push"
+              ]
+            },
+            {
+              "label": "1 Dec 2026",
+              "kind": "line",
+              "cells": [
+                "Bally Bet goes live (shared wallet with Bally Casino)",
+                "Duopoly; Bally's keeps 49%"
+              ]
+            },
+            {
+              "label": "Jan–Jun 2027",
+              "kind": "line",
+              "cells": [
+                "General Assembly session; FY2028 budget; May REC",
+                "Key window for share/skin reform"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "2027 legislative fight",
+            "takeaway": "Any bill that passes will carry a high share (we expect 35–51%), minimum-payment guarantees, or both.",
+            "points": [
+              "In 2026 FanDuel and DraftKings backed a four-to-six sportsbook bill; the Lottery said a lower share would 'significantly reduce' revenue.",
+              "SBA data show 4.23m bets by Rhode Island accounts in MA, CT and NY and a renewed push is planned for 2027.",
+              "At 51% the state collects ~$21m on ~$41m GGR; at 20% GGR would need to exceed ~$104m, 2.5×, to stand still."
+            ],
+            "quote": {
+              "text": "significantly reduce",
+              "speaker": "Rhode Island Lottery"
+            }
+          },
+          {
+            "heading": "Constitutional limits",
+            "takeaway": "Our 2027 base case is incremental: a further RFP for one or two casino-hosted skins rather than an open market.",
+            "points": [
+              "Expansion requires statewide and host-community voter approval; earliest realistic referendum is November 2028.",
+              "Out-of-state servers would need a creative casino hosting arrangement, feasible as Bally Bet shows, or a referendum."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Competitive shift",
+            "takeaway": "From December 2026 Bally's holds exclusive iGaming plus a shared-wallet sportsbook and should take meaningful share quickly.",
+            "points": [
+              "IGT retains Sportsbook RI but with a declining app base.",
+              "Risk for the state is cannibalisation rather than growth if bettors are not pulled back from MA/CT.",
+              "Watch Jan–Mar 2027 prints for whether total online handle turns positive YoY."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "B2Tech positioning",
+            "takeaway": "Near-term positioning is B2B and advocacy; a B2C entry on current rules is not economically viable.",
+            "points": [
+              "Supply content, pricing or platform modules to Bally's/IGT.",
+              "Engage with the SBA-led 2027 bill to shape skin counts and share.",
+              "Prepare an RFP-ready proposition with in-casino hosting, RI employment commitments and revenue guarantees for a possible third slot."
+            ],
+            "quote": null
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "text": "Precedent for new entry: the Lottery has now demonstrated it will add online sportsbook capacity via RFP (Bally Bet live 1 Dec 2026), and the 2027 session will host a renewed SBA push for 4–6 apps — the only realistic B2C route, so an RFP-ready proposition has option value.",
+        "tag": "structural"
+      },
+      {
+        "text": "iGaming is scaling fast: wagers +15% YoY to $149.9m in October, ~80% of combined online+retail wagering, and online casino revenue ≈2× sports revenue YTD — a deep, slot-heavy content and live-dealer supply opportunity into Bally's.",
+        "tag": "structural"
+      },
+      {
+        "text": "Documented latent demand: 4.23m bets placed by Rhode Island accounts in MA/CT/NY in a year, and online handle −20% YoY — if the market opens, recaptured leakage rather than new demand would drive growth.",
+        "tag": "structural"
+      },
+      {
+        "text": "Hold tailwind: October hold of 10.66% (vs 7.0%) lifted GGR +30% on falling handle, underlining the margin available to a well-priced, parlay-led book in a market where the incumbent app has been under-invested.",
+        "tag": "one-off"
+      },
+      {
+        "text": "Retail resilience: handle at the two Bally's books +21% YoY in October and +13.5% in September — on-property distribution tied to casino loyalty still works, a hook for host-casino partnership structures.",
+        "tag": "mixed"
+      },
+      {
+        "text": "Low age threshold (18) and a compact, high-income, single-DMA state make customer acquisition cheap relative to multi-market states — if and when the share formula becomes workable.",
+        "tag": "structural"
+      }
+    ],
+    "lowlights": [
+      {
+        "text": "The 51% state revenue share (plus 17% to the host casino under the IGT model) leaves 32% of GGR to fund product, marketing and payments — the reason DraftKings, FanDuel and BetMGM skipped the 2026 RFP; no credible B2C business case at this rate.",
+        "tag": "structural"
+      },
+      {
+        "text": "Constitutional lock-in: expansion requires a statewide and host-community referendum, and online wagering is only lawful because servers sit inside the Bally's casinos — any open-market model faces litigation or a ballot (earliest Nov 2028).",
+        "tag": "structural"
+      },
+      {
+        "text": "Incumbent entrenchment: Bally's holds exclusive iGaming, both casinos, now a sportsbook with a shared wallet, and a master contract to 2043; IGT holds the lottery/VLT system to 2043 — the Lottery's commercial interests are aligned with them, not with new entrants.",
+        "tag": "governance"
+      },
+      {
+        "text": "Shrinking core: sports handle −8.3% in 2025 and −14.7% in October 2026 (online −20%); FY2025 sports transfers fell 3.2% — the state's own take is eroding, which could either motivate reform or harden protectionism.",
+        "tag": "watch"
+      },
+      {
+        "text": "Lottery as regulator-operator: it opposed the 2026 multi-app bill as 'financially detrimental' and chose to add only one app; market opening depends on the gatekeeper's fiscal calculus, not on competitive policy.",
+        "tag": "governance"
+      },
+      {
+        "text": "Data gaps for underwriting: October iGaming GGR/state share, VLT and table revenue, and promotional-deduction rules were not retrievable from primary PDFs in this exercise; secondary figures (e.g. '$16.9m combined revenue', '$480m 2025 handle', '$8–12m uplift') are internally inconsistent and unverified.",
+        "tag": "one-off"
+      },
+      {
+        "text": "Small absolute size: ~$37m monthly sports handle and ~$41m annual sports GGR mean even a 25% share for a new entrant is <$10m GGR — sub-scale for a standalone P&L.",
+        "tag": "structural"
+      }
+    ],
+    "forecast": {
+      "intro": "The regulatory 'bridge' for Rhode Island runs from a single-app, 51/32/17 monopoly (status through November 2026) to a two-app market from 1 December 2026 in which Bally's keeps 49% of its own book's GGR, with a live legislative question in 2027 over whether to go to 4–6 apps at a lower state share. The moving parts are (i) Bally Bet's cross-sell from its exclusive iGaming base, (ii) whether online handle stops falling (−20% YoY in October), (iii) hold normalisation from October's 10.7% outlier back toward 8–9%, and (iv) the General Assembly's appetite to trade a lower share for recaptured leakage. Separately, iGaming wagers (+15% YoY) continue to compound with no regulatory change in sight.",
+      "bridge": [
+        {
+          "title": "CY2025 state sports take (actual)",
+          "value": "$20.8m",
+          "change": "51% of $40.75m GGR on $443.7m handle"
+        },
+        {
+          "title": "Handle drift (est.)",
+          "value": "−$1.0m to −$1.5m",
+          "change": "Online handle −8% to −15% YoY trend through Oct-26, partly offset by retail"
+        },
+        {
+          "title": "Second app / hold mix (est.)",
+          "value": "+$1.5m to +$4.5m",
+          "change": "Bally Bet cross-sell from Dec-26; hold 9–10% vs 9.2%; Lottery's reported $8–12m first-year uplift looks aggressive"
+        },
+        {
+          "title": "CY2027E state sports take (our estimate)",
+          "value": "$21m–$25m",
+          "change": "Assumes $430–480m handle, 9–10% hold, 51% share unchanged"
+        }
+      ],
+      "view": "**Our base case (60%) is incremental, not transformational**: the duopoly persists through 2027, online sports handle stabilises at roughly **$430–480m annualised (est.)** as Bally Bet recaptures some leakage, and the state's sports take lands at **$21–25m (est.)** with hold normalising to 9–10%. iGaming keeps growing at **low-double-digit wager growth (est. +10–15%)**, remaining the larger online revenue line and cementing Bally's position. **Probability of a 4–6 app law in the 2027 session: ~25%**, and if it passes we would expect a state share no lower than 35–40% plus revenue guarantees, hosted-server workarounds rather than a referendum. **Leverage for the state is structural**: with ~$130m collected cumulatively from sports and a master-contract architecture to 2043, fiscal protection will trump consumer choice unless 2027 handle data show the single-app erosion is permanent. For B2Tech, the actionable path is **B2B supply into Bally's/IGT and RFP readiness**, not a B2C licence application.",
+      "watch": [
+        "2027 General Assembly session (Jan–Jun): SBA-backed bill for 4–6 online sportsbooks and the proposed state share; Lottery's fiscal note and any revenue-neutrality or minimum-payment conditions.",
+        "Monthly Lottery sports book data for Dec-26 to Mar-27: Bally Bet share of online handle, whether total online handle turns positive YoY, and hold reverting toward 8–9%.",
+        "Rhode Island Lottery iGaming monthly reports: GGR and the 61%/15.5% product mix (slots vs tables) as Bally Bet's shared wallet shifts play; October 2026 iGaming GGR to be pulled from the primary PDF.",
+        "May 2027 Revenue Estimating Conference and the FY2028 budget: official forecasts for sports betting and iGaming transfers; any proposal to revisit the revenue split.",
+        "IGT's post-November 2026 sportsbook contract status and any further Lottery RFP for a third skin hosted at the casinos.",
+        "Constitutional/legal developments: any challenge to in-casino server hosting for Bally Bet, and whether an expansion referendum is proposed for the November 2028 ballot.",
+        "Grey-market competition: sweepstakes casinos and federally regulated prediction markets in Rhode Island, and any Lottery/AG enforcement stance."
+      ]
+    },
+    "confidence": "MEDIUM",
+    "confidenceNote": "Market reports natively in USD, so no FX conversion was required. Confidence is MEDIUM for October 2026 sports betting figures (handle $37,268,728; GGR $3,974,038; state share $2,026,759; online −20.19% / retail +21.12%) — transcribed from the Rhode Island Lottery's October report by RG.org (1 Dec 2026) and internally consistent with the Oct 2025 base reported by PBN ($43.7m handle, $3.06m GGR, $1.56m state) and the 51% share; the online/retail dollar split and combined-wager totals are our derivations and are marked '~'. Confidence is LOW for iGaming: only the headline wagers figure ($149.9m, +15%) was accessible (Gaming Intelligence paywalled; Lottery PDF not opened because the fetch quota was exhausted), so October iGaming GGR and state share are n/a; the '$16.9m combined revenue' figure circulating in trade press is inconsistent with reported sports GGR and is not used. Unverified items flagged in-text: iGaming table-game share 15.5% vs 15%; retail VLT/table share rates; the Lottery's reported $8–12m first-year uplift from Bally Bet; '$14.4m iGaming state receipts in first 11 months'; '$480m 2025 handle' (we use $443.7m); Feb-2026 total gaming revenue ~$74.6m; RI-specific credit-card and advertising rules (n/a). Primary documents identified but not opened: RI Lottery monthly Sports Book/iGaming PDFs (rilot.com financials), RI Lottery FY2026 Sales Review for the Nov-2025 REC, DOR monthly revenue reports, FY26 preliminary closing statements (23 Oct 2026).",
+    "sources": [
+      {
+        "label": "Rhode Island Lottery — Financial Information page (publishes monthly Sports Book and iGaming revenue by facility; iLottery platform RG notices) [primary]",
+        "kind": "primary",
+        "url": "https://www.rilot.com/en-us/about-us/financials.html"
+      },
+      {
+        "label": "RG.org — Rhode Island Sports Betting Revenue Insights, 1 Dec 2026 (transcription of Lottery October 2026 report) [secondary]",
+        "kind": "secondary",
+        "url": "https://rg.org/statistics/us/rhode-island"
+      },
+      {
+        "label": "Gaming Intelligence — 'Rhode Island iGaming wagers near $150 million in October', 2 Dec 2026 (headline only; paywalled) [secondary]",
+        "kind": "secondary",
+        "url": "https://www.gamingintelligence.com/finance/239341-rhode-island-igaming-wagers-near-150-million-in-october/"
+      },
+      {
+        "label": "RG.org — U.S. Sports Betting Statistics (RI CY2025: handle $443.7m, GGR $40.75m, taxes $20.78m; Sep-26 detail) [secondary]",
+        "kind": "secondary",
+        "url": "https://rg.org/statistics/us"
+      },
+      {
+        "label": "Providence Business News — 'R.I. ranks 8th in nation for share of tax revenue from sports betting' (Oct-2025 Lottery figures; FY2025 Auditor General transfer $18.6m) [secondary citing primary]",
+        "kind": "secondary",
+        "url": "https://pbn.com/r-i-ranks-8th-in-nation-for-share-of-tax-revenues-from-sports-betting/"
+      },
+      {
+        "label": "BettingNews — 'Rhode Island Sports Betting and iGaming Reach $169M' (September 2026 data), 5 Nov 2026 [secondary]",
+        "kind": "secondary",
+        "url": "https://www.bettingnews.com/articles/industry/rhode-island-sports-betting-and-igaming-reach-169m/"
+      },
+      {
+        "label": "RG.org — 'Sports Betting Alliance Pushes Rhode Island Mobile Expansion' (4.23m out-of-state bets; Lottery opposition; WJAR $18m vs $170m) [secondary]",
+        "kind": "secondary",
+        "url": "https://rg.org/news/gambling-industry/sports-betting-alliance-rhode-island-out-of-state-bets-expansion"
+      },
+      {
+        "label": "Focal News — 'Bally Bet Launches as Rhode Island's Second Online Sportsbook, Ending IGT's Seven-Year Monopoly', 2 Dec 2026 [secondary]",
+        "kind": "secondary",
+        "url": "https://focalnews.org/providence-ri/local/bally-bet-launches-as-rhode-islands-second-online-sportsbook-ending-igts-seven-year-monopoly"
+      },
+      {
+        "label": "GoLocalProv — 'The Game Is On: Bally Bet to Launch Sportsbook in Rhode Island' [secondary]",
+        "kind": "secondary",
+        "url": "https://www.golocalprov.com/business/the-game-is-on-bally-bet-to-launch-sportsbook-in-rhode-island"
+      },
+      {
+        "label": "Casino.org — 'Rhode Island Sports Betting Could Expand, but Legal Hurdles Complicate Process' (constitution, server rule, Spectrum study, 51/17/32 split) [secondary]",
+        "kind": "secondary",
+        "url": "https://www.casino.org/news/rhode-island-sports-betting-market-could-expand/"
+      },
+      {
+        "label": "CompleteiGaming — 'Bally's selected to operate Rhode Island's second online sportsbook' [secondary]",
+        "kind": "secondary",
+        "url": "https://completeigaming.com/ballys-selected-to-operate-rhode-islands-second-online-sportsbook/"
+      },
+      {
+        "label": "BrightSideOfNews — 'Rhode Island Sports Betting Gets Second License' (two bidders; $8–12m uplift claim; ~$480m 2025 handle — unverified) [secondary]",
+        "kind": "secondary",
+        "url": "https://brightsideofnews.com/gambling/rhode-island-sports-betting-ballys-license/"
+      },
+      {
+        "label": "BettingInRI — Rhode Island sports betting & iGaming legal guide (SB 948; 61%/15% iGaming split; $14.4m first-11-month claim — unverified) [secondary]",
+        "kind": "secondary",
+        "url": "https://bettinginri.com/"
+      },
+      {
+        "label": "USBetting.app — Rhode Island revenue tracker (CY2025 totals; cumulative since launch) [secondary]",
+        "kind": "secondary",
+        "url": "https://usbetting.app/ri/"
+      },
+      {
+        "label": "Covers — Rhode Island betting revenue tracker (Oct-2024 and Oct-2025 monthly comparators) [secondary]",
+        "kind": "secondary",
+        "url": "https://www.covers.com/betting/usa/rhode-island/betting-revenue-tracker"
+      },
+      {
+        "label": "RG.org research — 'Online Casino vs. Sports Betting Revenue: 7 States Compared' (RI casino revenue ≈2× sports, Jan–Sep 2026) [secondary]",
+        "kind": "secondary",
+        "url": "https://rg.org/research/market/online-casinos-out-earn-sportsbooks-4-to-1-where-both-are-legal"
+      },
+      {
+        "label": "iGaming Post / gaming-awards.com — 'Rhode Island Sports Betting and iGaming Revenue Reaches $16.9 Million' (figure not reconcilable; not used) [secondary]",
+        "kind": "secondary",
+        "url": "https://gaming-awards.com/NEWS/rhode-island-sports-betting-and-igaming-revenue-reaches-16-9-million/"
+      },
+      {
+        "label": "Rhode Island Current — 'Despite calls for up to six more sports betting apps, Rhode Island Lottery looks to add only one', 7 Jan 2026 (headline only) [secondary]",
+        "kind": "secondary",
+        "url": "https://rhodeislandcurrent.com/2026/01/07/despite-calls-for-up-to-six-more-sports-betting-apps-rhode-island-lottery-looks-to-add-only-one/"
+      },
+      {
+        "label": "Rhode Island Lottery — FY2026 Sales Review for the Revenue Estimating Conference, 29 Oct 2025 (identified; not opened) [primary]",
+        "kind": "primary",
+        "url": "https://www.rilegislature.gov/Special/rcc/REC202511/RI%20Lottery%20Nov25%20Revenue%20Estimating%20Conference%20October%2029,%202025.pdf"
+      },
+      {
+        "label": "Rhode Island Department of Revenue — monthly revenue reports (identified; not opened) [primary]",
+        "kind": "primary",
+        "url": "https://dor.ri.gov/"
+      }
+    ],
+    "docType": "regulator"
+  }
+}
