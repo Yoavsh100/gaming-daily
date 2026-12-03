@@ -1,106 +1,5 @@
 [
   {
-    "key": "juris|chile|OCTOBER 2026",
-    "type": "jurisdiction",
-    "market": "Chile",
-    "authority": "Blask",
-    "period": "OCTOBER 2026",
-    "urls": [
-      "https://www.thegamblest.com/blask-chiles-igaming-demand-drops-38-7-in-first-full-month-of-dns-blocks/"
-    ],
-    "seen": "2026-11-18"
-  },
-  {
-    "key": "juris|united kingdom|2026",
-    "type": "jurisdiction",
-    "market": "United Kingdom",
-    "authority": "UKGC",
-    "period": "2026",
-    "urls": [
-      "https://www.yogonet.com/international/news/2026/11/17/127323-uk-gambling-commission-reports-drop-in-youth-gambling-participation-to-26-in-2026"
-    ],
-    "seen": "2026-11-18"
-  },
-  {
-    "key": "juris|maine|OCTOBER 2026",
-    "type": "jurisdiction",
-    "market": "Maine",
-    "authority": null,
-    "period": "OCTOBER 2026",
-    "urls": [
-      "https://www.gamingintelligence.com/finance/238710-maine-sports-betting-grows-2-in-october/",
-      "https://www.gamingintelligence.com/finance/238662-maine-land-based-casinos-win-4-rise-in-october-gaming-revenue/"
-    ],
-    "seen": "2026-11-18"
-  },
-  {
-    "key": "juris|macau|OCTOBER 2026",
-    "type": "jurisdiction",
-    "market": "Macau",
-    "authority": "Financial Services Bureau",
-    "period": "OCTOBER 2026",
-    "urls": [
-      "https://www.yogonet.com/international/news/2026/11/17/127302-macau-gaming-tax-revenue-falls-17-in-october-despite-yeartodate-growth"
-    ],
-    "seen": "2026-11-18"
-  },
-  {
-    "key": "juris|indiana|OCTOBER 2026",
-    "type": "jurisdiction",
-    "market": "Indiana",
-    "authority": "Indiana Gaming Commission",
-    "period": "OCTOBER 2026",
-    "urls": [
-      "https://www.gamingintelligence.com/finance/238730-indiana-reports-4-decline-in-october-sports-wagering/"
-    ],
-    "seen": "2026-11-18"
-  },
-  {
-    "key": "juris|finland|2026",
-    "type": "jurisdiction",
-    "market": "Finland",
-    "authority": "Blask",
-    "period": "2026",
-    "urls": [
-      "https://www.thegamblest.com/blask-paf-alone-outweighs-all-21-of-finlands-new-igaming-licence-holders-in-offshore-demand/"
-    ],
-    "seen": "2026-11-18"
-  },
-  {
-    "key": "juris|greece|9M 2026",
-    "type": "jurisdiction",
-    "market": "Greece",
-    "authority": null,
-    "period": "9M 2026",
-    "urls": [
-      "https://www.gamingintelligence.com/finance/238618-greece-sees-5-growth-in-gambling-revenue-for-9m-2026/"
-    ],
-    "seen": "2026-11-18"
-  },
-  {
-    "key": "juris|uganda|FY 2026",
-    "type": "jurisdiction",
-    "market": "Uganda",
-    "authority": "National Lotteries and Gaming Regulatory Board (NLGRB)",
-    "period": "FY 2026",
-    "urls": [
-      "https://igamingafrika.com/ugandas-gaming-tax-rises-to-ugx-368bn-in-fy-2025-26/",
-      "https://findmoreafrica.com/uganda-gambling-industry-gaming-tax-growth/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=uganda-gambling-industry-gaming-tax-growth"
-    ],
-    "seen": "2026-11-18"
-  },
-  {
-    "key": "juris|macau|JAN-OCT 2026",
-    "type": "jurisdiction",
-    "market": "Macau",
-    "authority": "Financial Services Bureau",
-    "period": "JAN-OCT 2026",
-    "urls": [
-      "https://www.yogonet.com/international/news/2026/11/17/127302-macau-gaming-tax-revenue-falls-17-in-october-despite-yeartodate-growth"
-    ],
-    "seen": "2026-11-18"
-  },
-  {
     "key": "banijay n v|9M 2026",
     "type": "company",
     "company": "Banijay Group N.V.",
@@ -171,7 +70,8 @@
     "authority": null,
     "period": "OCTOBER 2026",
     "urls": [
-      "https://www.gamingintelligence.com/finance/238675-missouri-land-based-casino-revenue-tops-172-million-in-october/"
+      "https://www.gamingintelligence.com/finance/238675-missouri-land-based-casino-revenue-tops-172-million-in-october/",
+      "https://www.gamingintelligence.com/finance/239348-missouri-mobile-sports-handle-surpasses-350-million-in-october/"
     ],
     "seen": "2026-11-19"
   },
@@ -730,7 +630,8 @@
     "period": "OCTOBER 2026",
     "urls": [
       "https://focusgn.com/nevada-gaming-revenue-strip-growth",
-      "https://www.yogonet.com/international/news/2026/12/01/127557-nevada-gaming-revenue-rises-352-in-october-as-las-vegas-strip-gains-732-"
+      "https://www.yogonet.com/international/news/2026/12/01/127557-nevada-gaming-revenue-rises-352-in-october-as-las-vegas-strip-gains-732-",
+      "https://www.gamingintelligence.com/finance/239316-nevada-posts-4-increase-in-october-gambling-revenue/"
     ],
     "seen": "2026-12-01"
   },
@@ -764,7 +665,8 @@
     "authority": "DICJ",
     "period": "NOVEMBER 2026",
     "urls": [
-      "https://www.yogonet.com/international/news/2026/12/01/127573-macau-casino-revenue-falls-11-in-november-extending-decline-to-six-months"
+      "https://www.yogonet.com/international/news/2026/12/01/127573-macau-casino-revenue-falls-11-in-november-extending-decline-to-six-months",
+      "https://www.gamingintelligence.com/finance/239335-macau-casinos-see-11-revenue-decline-in-november/"
     ],
     "seen": "2026-12-01"
   },
@@ -811,5 +713,17 @@
       "https://www.gamingintelligence.com/finance/239153-illinois-sports-betting-nears-11-billion-in-9m-2026/"
     ],
     "seen": "2026-12-01"
+  },
+  {
+    "key": "juris|brazil|2026",
+    "type": "jurisdiction",
+    "market": "Brazil",
+    "authority": "Regulus Partners",
+    "period": "2026",
+    "urls": [
+      "https://next.io/news/regulation/brazil-illegal-betting-market-nears-4bn/",
+      "https://igamingfuture.com/brazil-igaming-black-market-booms-after-bets-ban/"
+    ],
+    "seen": "2026-12-03"
   }
 ]
