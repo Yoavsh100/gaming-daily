@@ -7,95 +7,93 @@
   "period": "OCTOBER 2026",
   "model": "claude-fable-5-1",
   "usage": {
-    "input": 2957233,
-    "output": 58431,
+    "input": 1612278,
+    "output": 55716,
     "searches": 15,
     "fetches": 10,
-    "uncached": 68,
-    "cacheRead": 2805437,
-    "cacheWrite": 151728,
+    "uncached": 78,
+    "cacheRead": 1523759,
+    "cacheWrite": 88441,
     "turns": 1
   },
-  "prepared": "2 Dec 2026",
+  "prepared": "3 Dec 2026",
   "report": {
-    "releaseDate": "30 Nov 2026 (NGCB press release and Monthly Revenue Report for October 2026; percentage-fee collections through 21 Nov 2026)",
-    "currency": "USD (market reports in US dollars; tables in $ millions unless stated)",
-    "verdict": "Nevada's 453 nonrestricted licensees won $1,397.7m in October 2026 (+3.52% YoY, 68th consecutive $1bn+ month), but the print is a baccarat story: Strip baccarat nearly doubled to $221.1m (+90.6%) on a 21.2% hold, and stripping it out the Strip was down ~8% and the state down ~5%. Slots (-3.3%), blackjack (-33.8%) and Downtown (-8.2%) show the mass-market and locals base is soft, taxable revenue actually fell 1.64% and November percentage-fee collections dropped 5.27% — a reminder that Nevada's 6.75% GGR regime is cheap but volatile. The structural news is regulatory: the Ninth Circuit's 28 Aug 2026 ruling cements the NGCB's authority over sports-event contracts, a Democratic governor-elect with a no-new-taxes pledge takes office in January, and online casino remains closed.",
+    "releaseDate": "30 Nov 2026 (NGCB \"October 2026 Nevada Gaming Revenues and Collections\")",
+    "currency": "USD (tables in US$ millions unless stated)",
+    "verdict": "October 2026 was a Strip-and-baccarat month: statewide gaming win (GGR) rose 3.52% to $1,397.7m, but the entire increase came from the Las Vegas Strip (+7.32% to $803.7m), where baccarat win nearly doubled to $221.1m on a 21.2% hold, while slots, Downtown, the Boulder Strip and the locals market softened and percentage-fee collections fell 5.27% to $79.3m. Sports books posted their best October on record ($77.8m win, 9.20% hold, record $53.1m mobile win). For an operator, Nevada remains the largest, lowest-taxed and most retail-centric US gaming market — no online casino, poker-only iGaming, in-person mobile-sports registration — and its regulator has just won its fight to keep prediction markets out; the realistic opportunity is B2B supply to incumbents, not B2C entry.",
     "kpis": [
       {
         "label": "Statewide gaming win (GGR), Oct-26",
         "value": "$1,397.7m",
-        "delta": "+3.52% YoY; FYTD Jul–Oct +2.15% to $5,332.6m",
+        "delta": "+3.52% YoY; 68th straight month >$1bn",
         "dir": "up"
       },
       {
-        "label": "Las Vegas Strip GGR, Oct-26",
+        "label": "Las Vegas Strip win",
         "value": "$803.7m",
-        "delta": "+7.32% YoY (57.5% of state); ex-baccarat ≈ -8%",
+        "delta": "+7.32% YoY; 57.5% of state",
         "dir": "up"
       },
       {
-        "label": "Baccarat win (statewide), Oct-26",
-        "value": "$227.5m",
-        "delta": "+93.75% YoY; hold 21.09% vs 16.15% 12M avg",
-        "dir": "up"
-      },
-      {
-        "label": "Sports pool win, Oct-26",
+        "label": "Sports pool win",
         "value": "$77.8m",
-        "delta": "+31.22% YoY; hold 9.20%; mobile $53.1m = 68% of win",
+        "delta": "+31.2% YoY; hold 9.20% vs 7.43%",
         "dir": "up"
       },
       {
-        "label": "Slot win, Oct-26",
-        "value": "$883.4m",
-        "delta": "-3.28% YoY; 63% of GGR; 1-cent -21%",
+        "label": "Percentage-fee collections (Nov, on Oct GGR)",
+        "value": "$79.3m",
+        "delta": "−5.27% YoY; FYTD $417.2m (−3.17%)",
         "dir": "down"
       },
       {
-        "label": "Percentage-fee collections, Nov-26 (on Oct taxable rev.)",
-        "value": "$79.3m",
-        "delta": "-5.27% YoY; FYTD $417.2m -3.17%; taxable rev. -1.64%",
-        "dir": "down"
+        "label": "FYTD gaming win (Jul–Oct FY27)",
+        "value": "$5,332.6m",
+        "delta": "+2.15% YoY (from +1.67% through Sep)",
+        "dir": "up"
+      },
+      {
+        "label": "Las Vegas visitation, Oct (LVCVA)",
+        "value": "3.45m",
+        "delta": "+1.3% YoY; occupancy 84.2%, ADR $208.11",
+        "dir": "up"
       }
     ],
     "summary": [
-      "**Headline: GGR +3.52% to $1,397.7m in October 2026** (vs $1,350.1m in Oct-25) from 453 reporting nonrestricted licensees; fiscal-year-to-date (Jul–Oct) win is $5,332.6m (+2.15%), trailing-12-month win is $16,158.4m (+2.32%) and calendar 2025 was a record $15.80bn (+1.2%). Nevada remains the largest single US commercial casino market, but growth is low-single-digit and increasingly dependent on high-end table play.",
-      "**The print is a baccarat print, not a demand print.** Statewide baccarat won $227.5m (+93.75%) on a 21.09% hold (12-month average 16.15%); the Strip accounted for 97% of it ($221.1m, +90.63%, hold 21.19%). Ex-baccarat, statewide win fell ~5.1% and Strip win fell ~8.0% (analyst derivation from NGCB data). Blackjack (-33.8%, hold 8.67% vs 12.00% 12M), craps (-21.8%) and roulette (-25.5%) all dropped on low hold and one fewer weekend day.",
-      "**Slots — 63% of GGR — were down 3.28% to $883.4m** across 126,175 units at 317 locations (≈$226 win/unit/day). Penny slots fell 21.0% while multi-denomination units (+1.6%, 82% of slot win) held up; $25 and $100 denominations fell 43% and 54%. This is the cleanest read on mass-market softness and it is negative.",
-      "**Mix: tables/counter/card games $514.3m (+17.74%, 36.8% of GGR); slots $883.4m (-3.28%, 63.2%).** Sports pool $77.8m (5.6% of GGR); race book $2.7m; poker/card games $14.4m (+12.9%). On a 12-month basis slots are $10.93bn (+2.4%) and tables $5.23bn (+2.2%).",
-      "**Channel: Nevada is a retail market with a mobile sports overlay — there is no online casino.** Mobile sports win was $53.1m (+23.56%, 8.67% hold) = 68.2% of sports win and ~72% of derived handle, but only ~3.8% of statewide GGR. Interactive gaming is statutorily limited to poker (NRS 463.750; two interactive-poker listings on the NGCB count). Mobile sports accounts still require in-person registration at the partner casino.",
-      "**Sports betting: win +31.22% on hold, not volume.** Derived handle (win ÷ win%) was ~$845.8m (+6.0% vs ~$798.2m in Oct-25); football win $47.9m (+45.2%, 9.16% hold). Trailing-12-month sports win is $621.6m (+14.4%) on ~$7.9bn derived handle (7.88% hold); mobile is 71.7% of 12-month win. NGCB does not publish handle — all handle figures here are derived and labelled as such.",
-      "**Geography: the Strip won $803.7m (+7.32%), Clark County $1,212.3m (+3.74%); the rest was mixed.** Downtown -8.24% ($79.5m; FYTD -7.05%), Boulder Strip -4.75%, Laughlin -0.39%, Balance of Clark -2.15%; North Las Vegas +9.74%, Mesquite +7.20%, Elko +9.22% ($36.6m), Washoe +0.30% ($95.6m; Reno +0.92%, Sparks -2.08%), South Lake Tahoe -3.99%, Carson Valley +4.38%.",
-      "**Demand backdrop improved but is not strong:** LVCVA October visitation 3,453,500 (+1.3%), convention attendance 673,100 (+11.5%, helped by Fabtech and NACS rotating in), occupancy 84.2% (Strip 86.5%, Downtown 68.8%), RevPAR $175.23 (+2.7%), but Harry Reid airport passengers -5% (Spirit exit) and 2025 visitation was 38.5m (-7.5%), the lowest since 2021. YTD 2026 visitors are flat (+0.1%) at 32.3m.",
-      "**Tax regime: a graduated monthly percentage fee on GGR — 3.5% of the first $50,000, 4.5% of the next $84,000, 6.75% above $134,000 (NRS 463.370)** — identical for slots, tables, sports (retail and mobile) and interactive poker. Nevada's 6.75% top rate is the lowest headline casino tax among major US jurisdictions. Add-ons: $250/machine annual slot tax (NRS 463.385, $2 of which funds problem-gambling programmes under NRS 463.320), $20/machine quarterly, graduated game fees, a 9% Live Entertainment Tax (NRS 368A), 75% remittance of unredeemed vouchers, plus county/municipal fees.",
-      "**Tax take is falling even as win rises:** the state collected $79.3m in percentage fees in November 2026 on October taxable revenue (-5.27% YoY), and $417.2m FYTD (-3.17%). Taxable gross revenue was $1,285.6m (-1.64%) vs gaming win of $1,397.7m — a $112m gap driven by credit-play adjustments on marker-funded baccarat. Effective fee ≈6.2% of taxable revenue / 5.7% of win. In FY2025 the 305 casinos with ≥$1m gaming revenue paid $1,140.9m in gaming taxes and fees = 10.2% of their $11.22bn gaming revenue.",
-      "**Profitability is thin outside the top Strip tier:** FY2025 Gaming Abstract (year to 30 Jun 2025) shows total revenue of $30.82bn (-2.2%), gaming only 36.4% of it, and net income of $1.70bn (-34.8%); Strip net income collapsed 81.2% to $154m on $21.08bn revenue; South Lake Tahoe lost $50.1m. 52 public-company casinos generated 62.1% of statewide gaming revenue; the industry employed 146,645 people.",
-      "**Licensing: open-entry but privilege-based.** As at 30 Jun 2025 there were 2,996 licences: 456 nonrestricted (134 Group I, 322 Group II), 2,072 restricted (≤15 slots incidental to another business), 47 slot-route operators, 388 manufacturer/distributor, 33 other. 149,367 slot devices (19,540 at restricted locations) and 5,430 tables/games. No cap on licences and no local-ownership rule, but full suitability investigation of owners/officers and a two-tier Board (investigates/recommends) → Commission (decides) structure.",
-      "**Licence fees are trivial relative to US peers — suitability is the real barrier.** Interactive gaming operator: $500,000 initial (two years) then $250,000 p.a. (NRS 463.765); manufacturer of interactive systems $125,000 then $25,000; information service $6,000; slot route $500; manufacturer $1,000; distributor $500. The cost of entry is investigative time, not fees.",
-      "**Enforcement direction is unambiguously protective of the licensed sportsbook.** NGCB sent Kalshi a cease-and-desist in March 2025, issued industry notices in Oct/Nov 2025 declaring sports-event contracts to be sports wagering (and FanDuel's prediction app incompatible with Nevada licensure), filed a civil enforcement action in Feb 2026, obtained a TRO (20 Mar 2026) and preliminary injunction, sought contempt (Jun 2026), secured a joint stipulation shutting Kalshi's Nevada sports prediction business (24 Jul 2026), and on 28 Aug 2026 won a unanimous Ninth Circuit ruling that sports-event contracts are likely not CEA 'swaps' — creating a split with the Third Circuit and a probable Supreme Court test.",
-      "**2025 legislation hardened the perimeter:** SB 256 (effective 2025) allows courts to order disgorgement of profits from illegal gaming, raises penalties (felony; up to $50,000 per offence) and reaches out-of-state operators accepting Nevada wagers — used against sweepstakes and offshore operators; SB 459 opened private gaming salons to all players by removing the $500 slot minimum; AB 58/SB 46/SB 203 made technical and pari-mutuel changes. NGCB also completed a regulatory 'modernisation initiative' (Jun 2026).",
-      "**Payments: cash and casino credit still dominate; cashless is expanding by regulation, not statute.** Wagering accounts under NGC Reg 5.225 support cashless slot/table play and mobile sports; draft amendments (Oct 2025–Jan 2026) add deposit/withdrawal methods, and trade reports say the Commission approved remote wagering-account set-up in September 2026 [secondary, unverified against NGC minutes]. Interactive (poker) accounts may not be funded by credit. Markers remain central to VIP baccarat — hence the win-vs-taxable gap.",
-      "**Responsible gambling and advertising are light-touch by European standards:** no statutory self-exclusion mandate (AGA factsheet), but operators must offer self-limit programmes for credit and cashless accounts, fund problem-gambling services via the $2/slot levy, and comply with Reg 5 suitability standards; there is no prescriptive advertising code, bonus cap or affordability regime. 21+ for all gaming.",
-      "**Politics: Democrat Aaron Ford won the governorship on 3 Nov 2026 (51.7% vs 43.9% for incumbent Lombardo)** with a Democratic supermajority in the Assembly but not the Senate; Nevada requires a two-thirds vote in both chambers to raise taxes and Ford has pledged no tax increases. The Economic Forum's $13.43bn General Fund forecast for FY2028-29 assumes flat gaming taxes (14.8% of revenue). A primary-season proposal to lift the 6.75% rate (Alexis Hill) did not survive, but the 84th session (opens 1 Feb 2027) will debate a luxury-services tax and a federal 90% cap on gambling-loss deductions is still unresolved.",
-      "**Read-through for B2Tech:** Nevada is a low-tax, high-trust, retail-anchored market with no iGaming pathway and a sportsbook structure tied to land-based licensees and in-person sign-up. For a B2B/technology play the practical routes are manufacturer/distributor or interactive-service-provider licensing, cashless/wagering-account technology, and sportsbook platform supply to existing licensees; a B2C sportsbook requires a Nevada casino partner. Growth is 2–3% nominal and hostage to baccarat hold, convention calendars and international air capacity — model it as a margin-rich but low-growth market, not a volume play."
+      "**Headline GGR +3.52%.** Nevada's 453 nonrestricted licensees reported gaming win of $1,397,650,434 for October 2026 vs $1,350,125,868 in October 2025 (NGCB release, 30 Nov 2026) — the 68th consecutive month above $1bn and one of the strongest months of calendar 2026. Fiscal-year-to-date (Jul–Oct FY2027) win is $5,332.6m, +2.15%, an acceleration from +1.67% through September. Note October 2026 had one fewer weekend day than October 2025.",
+      "**The Strip was the whole story.** Strip win $803.7m (+7.32%) is 57.5% of the state; everything outside the Strip fell ~1.2% to ~$594m (derived) and non-Strip Clark County fell ~2.6% to ~$408.6m (derived). Clark County as a whole: $1,212.3m, +3.74% (86.7% of state); Washoe County $95.6m, +0.30% (6.8%).",
+      "**Growth was baccarat hold, not volume.** Strip baccarat win rose 90.6% to $221.1m (Deutsche Bank/Citizens, citing NGCB data) at a 21.2% hold, 258bp above a year earlier; Strip slot win fell 2.55% (~−$10.7m). Strip win ex-baccarat was therefore ~$582.6m vs ~$632.9m, i.e. ~−8% (derived) — the quality of the beat is low and the comparison will reverse when hold normalises.",
+      "**Locals, Downtown and secondary southern markets were soft.** Downtown Las Vegas −8.24% to $79.5m; Boulder Strip −4.75% to $74.9m; balance of Clark County −2.15% to $167.2m; Laughlin −0.39% to $41.9m; only North Las Vegas (+9.74% to $26.7m) and Mesquite (+7.20% to $18.4m) grew. In the locals market slot revenue fell 3.5% to $215.7m on slot handle +1.8% to $3.5bn (hold 6.2% vs 6.5%) while table win rose 7% to $53.1m (Deutsche Bank) — volumes are intact, hold was unlucky.",
+      "**Northern and rural Nevada mixed.** Washoe +0.30% (Reno +0.92% to $69.1m; Sparks −2.08% to $16.5m; North Lake Tahoe −6.09%); South Lake Tahoe −3.99% to $19.6m; Elko County +9.22% to $36.6m (Wendover +7.30% to $24.2m; balance of Elko +13.16%); Carson Valley +4.38% to $12.5m; other areas +3.66% to $21.0m.",
+      "**Sports betting: best October win on record.** Sports pool win $77.8m (+31.2% vs $59.3m) on derived handle $845.8m (+6.0%), hold 9.20% vs 7.43% — the second-highest monthly win of the post-PASPA era. Football won $47.9m (61.5% of the total) on $522.9m handle (+8.2%) at a 9.16% hold. Sports was 5.57% of statewide GGR (4.39% a year ago).",
+      "**Mobile is now ~72% of sports handle — inside a retail-registration regime.** Mobile win hit a record $53.1m (+23.6%) on ~$612m handle (+10%, 72.4% of state handle, 8.67% hold) and 68% of sports win; retail handle fell 3.3% to $233.8m (retail win ~$24.8m derived, +51%, at a ~10.6% hold). Parlay-card handle is down to $4.8m, under half of 2018–22 Octobers. Structurally, Nevada handle is stagnant: CYTD handle −2.8% to $6.24bn even as TTM win rose 14.4% to $621.6m at a 7.88% hold.",
+      "**Online is effectively closed.** No online casino; interactive gaming is poker-only under NRS 463.750 et seq./NGC Reg 5A with a single live operator (WSOP.com/Caesars) sharing multi-state liquidity; DFS has required a full gaming licence since the 2015 Attorney-General opinion; there is no state lottery (constitutional prohibition). Mobile sports accounts must be opened in person at a licensed book. 'Online penetration' in the Nevada sense is confined to mobile sports — roughly 3.8% of total GGR [derived; framework not re-verified in this session].",
+      "**Tax regime: GGR-based, tiered, lowest of the big US states.** The state percentage fee (NRS 463.370) is 3.5% on the first $50,000 of monthly gross revenue, 4.5% on the next $84,000 and 6.75% above $134,000; there is no separate sports-betting tax (sports win sits in the same base). Add flat annual/quarterly fees per slot and per game (NRS 463.380–.385, $250 per slot per year), the 9% Live Entertainment Tax (NRS 368A), county/municipal licence fees and the 0.25% federal excise on sports handle. [Statutory rates stated from NRS; not re-verified this session.]",
+      "**Tax take fell while GGR rose.** The state collected $79.3m in percentage fees in November 2026 (on October taxable revenue), −5.27% vs $83.7m; FYTD collections $417.2m, −3.17% vs $430.9m, excluding $1.82m of transferable tax credits taken. Collections were 5.67% of October win vs 6.20% a year ago — taxable revenue is recognised on a cash basis (uncollected baccarat markers are not yet taxable) and September taxable revenue was already −1.5% at $1,264m, so underlying cash GGR is weaker than the headline.",
+      "**Licensing regime: two-tier regulator, no numerical caps, full suitability.** The Nevada Gaming Control Board (three full-time members; investigations, audit, enforcement, tax collection) recommends and the Nevada Gaming Commission (five part-time members) decides on licences and adopts regulations under NRS 463. Principal classes: nonrestricted (16+ slots or any table game, race book or sports pool), restricted (≤15 slots incidental to a primary business), slot route operator, manufacturer/distributor, interactive gaming, information-service/service-provider and associated-equipment approvals, plus findings of suitability for key employees and holders of >5%/10% of equity. Group I/II financial-reporting thresholds are indexed annually (Notice 2026-59).",
+      "**Operator landscape — concentrated, opaque at licensee level.** The Strip is controlled by MGM Resorts, Caesars Entertainment, Wynn Resorts, the Venetian (Apollo/VICI), Resorts World (Genting), Fontainebleau and a tail of single-asset owners; locals by Station Casinos/Red Rock, Boyd Gaming and Golden Entertainment; Downtown by Circa, Boyd and Golden Nugget. Sports books are casino-affiliated (Caesars Sportsbook/William Hill, BetMGM, Circa Sports, Westgate SuperBook, STN, Boyd, South Point). NRS confidentiality means the NGCB never publishes win by licensee — only by area and, in the annual Gaming Abstract, by revenue band. [Operator list not re-verified this session.]",
+      "**Scale and non-gaming mix.** The FY2025 Nevada Gaming Abstract (released 10 Jun 2026) shows 305 licensees with ≥$1m gaming revenue generated $30.8bn of total revenue, of which only $11.2bn (36.5%) was gaming. FY2026 statewide win was $13,315m through April (+2.29%); full FY2026 ≈ $15.9bn [estimate]. Nevada remains the largest US commercial gaming state by GGR, but it is a resort/hospitality economy with gaming as the minority line.",
+      "**Demand backdrop is recovering, convention-led.** LVCVA: October visitation 3.45m (+1.3%), hotel occupancy 84.2% (+0.5pt), ADR $208.11 (+2.1%); YTD visitation has edged past 32m, marginally ahead of 2025 after that year's slump. International/high-end play (baccarat) and conventions are carrying the Strip; the domestic value customer (Downtown, locals slots) is the weak spot.",
+      "**Payments: cash, credit and emerging cashless — no deposit caps.** The floor remains cash- and marker-driven (casino credit instruments are enforceable under NRS 463.368 and central to baccarat); cashless wagering accounts funded by debit/ACH/e-wallet have been permitted since the 2020 amendments to NGC Regs 5.225 and 14 and are live at Resorts World, Boyd, Station and the MGM/Caesars ecosystems; mobile sports accounts are funded at the cage, by debit/ACH or e-wallet. No statutory deposit or stake limits apply. [Not re-verified this session.]",
+      "**Responsible gambling and advertising are principle-based, not prescriptive.** Reg 5.170 requires licensee RG programmes, a helpline on advertising, and self-limitation/self-exclusion tools for wagering accounts; $2 of the $250 annual slot tax funds problem-gambling prevention and treatment; there is no regulator-run statewide self-exclusion register for casinos; minimum age 21; no bonus bans, no whistle-to-whistle advertising restrictions. The discipline comes from licensee suitability (Reg 5.011) rather than codes. [Not re-verified this session.]",
+      "**Enforcement and direction of travel: state primacy, aggressively defended.** The NGCB shut down Kalshi's sports event contracts in Nevada (24 Jul 2026) after seeking contempt sanctions (12 Jun 2026), and the Ninth Circuit ruled in Nevada's favour on 28 Aug 2026; a federal indictment for illegal bookmaking/money laundering was announced 30 Sep 2026; revised Minimum Internal Control Standards were adopted (Notice 2026-56); the Commission held a hearing on further regulation amendments on 2 Dec 2026 (Notice 2026-62); and the Board completed a licensing-modernisation initiative in June 2026.",
+      "**Political direction: stable rates, no tax proposals.** No change to the 6.75% top tier is on the table; the next legislative window is the 2027 session (Feb–Jun 2027). Issues likely to surface: remote registration for mobile sports (repeatedly blocked by locals operators), online casino (no sponsor; incumbents opposed), cashless/AML tightening and problem-gambling funding. Softer percentage-fee collections raise, but do not yet create, fiscal pressure.",
+      "**Read-through for B2Tech.** B2C online entry is not available: no iCasino, poker tied to a single incumbent, sports wagering tied to a land-based nonrestricted licensee with in-person sign-up. The addressable opportunity is B2B — sportsbook platform/trading and risk tools (mobile already 72% of handle), cashless/payments and loyalty tech, and poker/iGaming platforms — via manufacturer/distributor or service-provider licensing, with 12–18 month suitability timelines and six-figure investigative costs [estimate]. A Nevada licence is also a portable 'gold standard' credential for other regulated markets."
     ],
     "groupTable": {
-      "note": "Nevada – $m (NGCB, nonrestricted licensees)",
+      "note": "Nevada — US$m (NGCB, nonrestricted licensees)",
       "columns": [
         "Oct-26",
+        "Oct-25",
         "YoY",
-        "3M Aug–Oct-26",
-        "3M YoY",
-        "12M to Oct-26",
-        "12M YoY"
+        "FYTD Jul–Oct FY27",
+        "FYTD YoY"
       ],
       "rows": [
         {
-          "label": "Gaming win (GGR) by product",
+          "label": "Gaming win (GGR) by area",
           "kind": "group",
           "cells": [
-            "",
             "",
             "",
             "",
@@ -104,137 +102,14 @@
           ]
         },
         {
-          "label": "Statewide gaming win (GGR)",
+          "label": "Statewide total",
           "kind": "emphasis",
           "cells": [
             "1,397.7",
+            "1,350.1",
             "+3.52%",
-            "3,945.1",
-            "+2.18%",
-            "16,158.4",
-            "+2.32%"
-          ],
-          "footnote": "FYTD Jul–Oct 2026: $5,332.6m, +2.15%. CY2025 record: $15,798m, +1.2%."
-        },
-        {
-          "label": "Slot machines (63.2% of GGR)",
-          "indent": true,
-          "cells": [
-            "883.4",
-            "-3.28%",
-            "2,696.6",
-            "+1.14%",
-            "10,932.4",
-            "+2.39%"
-          ]
-        },
-        {
-          "label": "Table, counter & card games (36.8%)",
-          "indent": true,
-          "cells": [
-            "514.3",
-            "+17.74%",
-            "1,248.5",
-            "+4.51%",
-            "5,226.0",
-            "+2.17%"
-          ]
-        },
-        {
-          "label": "  of which baccarat (hold 21.09%)",
-          "indent": true,
-          "cells": [
-            "227.5",
-            "+93.75%",
-            "448.0",
-            "+55.23%",
-            "1,685.6",
-            "+12.32%"
-          ]
-        },
-        {
-          "label": "  of which twenty-one (hold 8.67%)",
-          "indent": true,
-          "cells": [
-            "77.8",
-            "-33.81%",
-            "253.0",
-            "-21.63%",
-            "1,196.4",
-            "-1.05%"
-          ]
-        },
-        {
-          "label": "  of which sports pool (hold 9.20%)",
-          "indent": true,
-          "cells": [
-            "77.8",
-            "+31.22%",
-            "164.5",
-            "+5.67%",
-            "621.6",
-            "+14.41%"
-          ]
-        },
-        {
-          "label": "    mobile sports (hold 8.67%)",
-          "indent": true,
-          "cells": [
-            "53.1",
-            "+23.56%",
-            "110.8",
-            "+5.57%",
-            "445.8",
-            "+22.50%"
-          ]
-        },
-        {
-          "label": "  of which card games / poker",
-          "indent": true,
-          "cells": [
-            "14.4",
-            "+12.90%",
-            "35.9",
-            "-2.79%",
-            "218.8",
-            "-3.00%"
-          ]
-        },
-        {
-          "label": "  of which race book",
-          "indent": true,
-          "cells": [
-            "2.7",
-            "+7.80%",
-            "7.1",
-            "+1.35%",
-            "27.5",
-            "-4.03%"
-          ]
-        },
-        {
-          "label": "Statewide ex-baccarat (derived)",
-          "indent": true,
-          "cells": [
-            "1,170.2",
-            "≈-5.1%",
-            "n/a",
-            "n/a",
-            "n/a",
-            "n/a"
-          ],
-          "footnote": "Analyst derivation: Oct-25 baccarat back-solved from reported +93.75% change."
-        },
-        {
-          "label": "Gaming win by key market",
-          "kind": "group",
-          "cells": [
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "5,332.6",
+            "+2.15%"
           ]
         },
         {
@@ -242,24 +117,21 @@
           "indent": true,
           "cells": [
             "1,212.3",
+            "1,168.6",
             "+3.74%",
             "n/a",
-            "n/a",
-            "n/a",
-            "n/a"
-          ],
-          "footnote": "FYTD $4,533.5m, +1.75%."
+            "+1.75%"
+          ]
         },
         {
-          "label": "Las Vegas Strip (58 licensees; 57.5% of state)",
+          "label": "Las Vegas Strip",
           "indent": true,
           "cells": [
             "803.7",
+            "748.9",
             "+7.32%",
-            "2,179.7",
-            "+3.01%",
-            "9,043.7",
-            "+1.92%"
+            "n/a",
+            "n/a"
           ]
         },
         {
@@ -267,45 +139,127 @@
           "indent": true,
           "cells": [
             "79.5",
-            "-8.24%",
+            "86.6",
+            "−8.24%",
             "n/a",
-            "n/a",
+            "n/a"
+          ]
+        },
+        {
+          "label": "Boulder Strip",
+          "indent": true,
+          "cells": [
+            "74.9",
+            "78.6*",
+            "−4.75%",
             "n/a",
             "n/a"
           ],
-          "footnote": "FYTD $292.0m, -7.05%."
+          "footnote": "*Prior-year levels marked * are derived from reported YoY %."
+        },
+        {
+          "label": "Laughlin",
+          "indent": true,
+          "cells": [
+            "41.9",
+            "42.0*",
+            "−0.39%",
+            "n/a",
+            "n/a"
+          ]
+        },
+        {
+          "label": "North Las Vegas",
+          "indent": true,
+          "cells": [
+            "26.7",
+            "24.4*",
+            "+9.74%",
+            "n/a",
+            "n/a"
+          ]
+        },
+        {
+          "label": "Mesquite",
+          "indent": true,
+          "cells": [
+            "18.4",
+            "17.2*",
+            "+7.20%",
+            "n/a",
+            "n/a"
+          ]
+        },
+        {
+          "label": "Balance of Clark County",
+          "indent": true,
+          "cells": [
+            "167.2",
+            "170.8*",
+            "−2.15%",
+            "n/a",
+            "n/a"
+          ]
         },
         {
           "label": "Washoe County (Reno/Sparks/N. Tahoe)",
           "indent": true,
           "cells": [
             "95.6",
+            "95.3",
             "+0.30%",
             "n/a",
-            "n/a",
+            "n/a"
+          ]
+        },
+        {
+          "label": "South Lake Tahoe",
+          "indent": true,
+          "cells": [
+            "19.6",
+            "20.4",
+            "−3.99%",
             "n/a",
             "n/a"
-          ],
-          "footnote": "FYTD $410.9m, +3.53%."
+          ]
         },
         {
           "label": "Elko County",
           "indent": true,
           "cells": [
             "36.6",
+            "33.5",
             "+9.22%",
             "n/a",
-            "n/a",
-            "n/a",
             "n/a"
-          ],
-          "footnote": "FYTD $145.2m, +7.44%."
+          ]
         },
         {
-          "label": "Channel / penetration",
+          "label": "Carson Valley",
+          "indent": true,
+          "cells": [
+            "12.5",
+            "12.0",
+            "+4.38%",
+            "n/a",
+            "n/a"
+          ]
+        },
+        {
+          "label": "Other areas",
+          "indent": true,
+          "cells": [
+            "21.0",
+            "20.3*",
+            "+3.66%",
+            "n/a",
+            "n/a"
+          ]
+        },
+        {
+          "label": "Gaming win by product / channel",
           "kind": "group",
           "cells": [
-            "",
             "",
             "",
             "",
@@ -314,48 +268,141 @@
           ]
         },
         {
-          "label": "Online casino",
+          "label": "Sports pool win (retail + mobile)",
           "indent": true,
           "cells": [
-            "Not authorised",
-            "—",
-            "—",
-            "—",
-            "—",
-            "—"
-          ],
-          "footnote": "NRS 463.750: interactive gaming limited to poker; 2 interactive-poker listings (NGCB, 30 Jun 2025)."
+            "77.8",
+            "59.3",
+            "+31.2%",
+            "n/a",
+            "TTM 621.6 (+14.4%)"
+          ]
         },
         {
-          "label": "Mobile sports as % of sports win / of GGR",
+          "label": "Sports handle (derived = win ÷ hold)",
           "indent": true,
           "cells": [
-            "68.2% / 3.8%",
+            "845.8",
+            "798.2*",
+            "+6.0%",
+            "n/a",
+            "CYTD 6,240 (−2.8%)"
+          ]
+        },
+        {
+          "label": "Sports hold %",
+          "indent": true,
+          "cells": [
+            "9.20%",
+            "7.43%",
+            "+177bp",
+            "n/a",
+            "TTM 7.88%"
+          ]
+        },
+        {
+          "label": "Mobile sports win",
+          "indent": true,
+          "cells": [
+            "53.1",
+            "42.9",
+            "+23.6%",
+            "n/a",
+            "n/a"
+          ]
+        },
+        {
+          "label": "Mobile share of sports handle",
+          "indent": true,
+          "cells": [
+            "72.4%",
+            "~69.7%*",
+            "+2.7pt",
+            "n/a",
+            "n/a"
+          ]
+        },
+        {
+          "label": "Strip baccarat win",
+          "indent": true,
+          "cells": [
+            "221.1",
+            "116.0*",
+            "+90.6%",
+            "n/a",
+            "n/a"
+          ]
+        },
+        {
+          "label": "Strip baccarat hold %",
+          "indent": true,
+          "cells": [
+            "21.2%",
+            "~18.6%",
+            "+258bp",
+            "n/a",
+            "n/a"
+          ]
+        },
+        {
+          "label": "Strip slot win",
+          "indent": true,
+          "cells": [
+            "n/a",
+            "n/a",
+            "−2.55%",
+            "n/a",
+            "n/a"
+          ]
+        },
+        {
+          "label": "Statewide slot win (latest = Sep-26)",
+          "indent": true,
+          "cells": [
+            "n/a",
+            "n/a",
+            "n/a",
+            "Sep-26: 948.9",
+            "+1.3%"
+          ]
+        },
+        {
+          "label": "Statewide table/counter/card win (latest = Sep-26)",
+          "indent": true,
+          "cells": [
+            "n/a",
+            "n/a",
+            "n/a",
+            "Sep-26: 333.7",
+            "−3.6%"
+          ]
+        },
+        {
+          "label": "Sports as % of statewide GGR",
+          "indent": true,
+          "cells": [
+            "5.57%",
+            "4.39%",
+            "+118bp",
+            "n/a",
+            "n/a"
+          ]
+        },
+        {
+          "label": "Online casino GGR",
+          "indent": true,
+          "cells": [
+            "not legal",
+            "not legal",
             "—",
-            "67.4%",
             "—",
-            "71.7% / 2.8%",
             "—"
           ]
         },
         {
-          "label": "Derived sports handle (win ÷ win%)",
-          "indent": true,
-          "cells": [
-            "≈845.8",
-            "≈+6.0%",
-            "n/a",
-            "n/a",
-            "≈7,888",
-            "n/a"
-          ],
-          "footnote": "NGCB does not publish handle; derived and rounded."
-        },
-        {
-          "label": "Tax base, rates and take",
+          "label": "Tax (base = gross gaming revenue)",
           "kind": "group",
           "cells": [
-            "",
             "",
             "",
             "",
@@ -364,72 +411,64 @@
           ]
         },
         {
-          "label": "Tax base / headline rate",
+          "label": "State percentage fee rate (NRS 463.370)",
           "indent": true,
           "cells": [
-            "GGR; 3.5% ≤$50k, 4.5% next $84k, 6.75% >$134k per month (NRS 463.370)",
-            "—",
-            "—",
+            "3.5% / 4.5% / 6.75% tiers",
+            "unchanged",
             "—",
             "—",
             "—"
           ]
         },
         {
-          "label": "Taxable gross revenue (statewide)",
-          "indent": true,
-          "cells": [
-            "1,285.6",
-            "-1.64%",
-            "3,717.0",
-            "-1.48%",
-            "15,398.7",
-            "+1.26%"
-          ],
-          "footnote": "Win less credit-play and other statutory adjustments; Strip taxable $695.4m, -0.88%."
-        },
-        {
-          "label": "Percentage-fee collections (Nov-26, on Oct taxable)",
-          "indent": true,
+          "label": "Percentage-fee collections (Nov-26 on Oct GGR)",
+          "kind": "emphasis",
           "cells": [
             "79.3",
-            "-5.27%",
-            "FYTD 417.2",
-            "-3.17%",
+            "83.7",
+            "−5.27%",
+            "417.2 (Jul–Nov)",
+            "−3.17%"
+          ]
+        },
+        {
+          "label": "Collections as % of gaming win",
+          "indent": true,
+          "cells": [
+            "5.67%",
+            "6.20%",
+            "−53bp",
             "n/a",
             "n/a"
-          ],
-          "footnote": "Through 21 Nov 2026; excludes $1.83m transferable tax credits FYTD. Effective ≈6.2% of taxable revenue."
-        },
-        {
-          "label": "FY2025 gaming taxes & fees (305 casinos ≥$1m)",
-          "indent": true,
-          "cells": [
-            "1,140.9 (FY)",
-            "—",
-            "10.2% of gaming rev.",
-            "—",
-            "—",
-            "—"
           ]
         },
         {
-          "label": "Gaming taxes as % of state General Fund (FY28-29 forecast)",
+          "label": "Transferable tax credits taken (FYTD)",
           "indent": true,
           "cells": [
-            "14.8%",
-            "flat",
             "—",
             "—",
             "—",
-            "—"
+            "1.82",
+            "n/a"
           ]
         },
         {
-          "label": "Licensing",
+          "label": "Taxable gaming revenue (latest = Sep-26)",
+          "indent": true,
+          "cells": [
+            "n/a",
+            "n/a",
+            "n/a",
+            "Sep-26: 1,264.0",
+            "−1.5%"
+          ]
+        },
+        {
+          "label": "Structure & demand",
           "kind": "group",
           "cells": [
-            "",
             "",
             "",
             "",
@@ -438,340 +477,1440 @@
           ]
         },
         {
-          "label": "Reporting nonrestricted licensees",
+          "label": "Nonrestricted licensees reporting (count)",
           "indent": true,
           "cells": [
             "453",
+            "n/a",
+            "n/a",
+            "n/a",
+            "n/a"
+          ]
+        },
+        {
+          "label": "Licensees ≥$1m gaming revenue (FY2025 Abstract)",
+          "indent": true,
+          "cells": [
+            "305",
             "—",
-            "457",
             "—",
-            "465",
+            "Total rev $30.8bn; gaming $11.2bn (36.5%)",
             "—"
           ]
         },
         {
-          "label": "Licences (30 Jun 2025)",
+          "label": "Consecutive months GGR >$1bn",
           "indent": true,
           "cells": [
-            "2,996 total",
+            "68",
+            "56",
             "—",
-            "456 nonrestricted (134 Gp I / 322 Gp II)",
             "—",
-            "2,072 restricted; 47 slot route; 388 mfr/dist; 33 other",
             "—"
           ]
         },
         {
-          "label": "Slot devices / tables (30 Jun 2025)",
+          "label": "LV visitation (LVCVA, m)",
           "indent": true,
           "cells": [
-            "149,367 slots",
-            "—",
-            "19,540 at restricted sites",
-            "—",
-            "5,430 games/tables",
-            "—"
+            "3.45",
+            "3.41*",
+            "+1.3%",
+            "YTD >32m",
+            "≈ flat vs 2025"
           ]
         },
         {
-          "label": "Interactive gaming operator licence fee",
+          "label": "Hotel occupancy / ADR (LVCVA)",
           "indent": true,
           "cells": [
-            "$500k initial (2 yrs)",
-            "—",
-            "$250k p.a. thereafter",
-            "—",
-            "NRS 463.765",
-            "—"
-          ]
-        },
-        {
-          "label": "Slot taxes/fees (nonrestricted)",
-          "indent": true,
-          "cells": [
-            "$250/machine p.a.",
-            "—",
-            "$20/machine per qtr",
-            "—",
-            "NRS 463.385 / 463.375",
-            "—"
-          ]
-        },
-        {
-          "label": "FY2025 Abstract: total revenue / net income",
-          "indent": true,
-          "cells": [
-            "30,818 (FY)",
-            "-2.2%",
-            "1,698 net income",
-            "-34.8%",
-            "Gaming = 36.4% of revenue",
-            "—"
+            "84.2% / $208.11",
+            "83.7% / $203.83*",
+            "+0.5pt / +2.1%",
+            "n/a",
+            "n/a"
           ]
         }
       ]
     },
-    "segments": "[{\"name\": \"Las Vegas Strip (destination market)\", \"headline\": \"Strip +7.32% to $803.7m on a 91% baccarat surge; ex-baccarat the Strip fell ~8% and taxable revenue slipped 0.88%.\", \"narrative\": [\"The 58 Strip licensees won $803.7m in October, 57.5% of the state total and the largest year-on-year gain since May 2026. The composition is lopsided: table, counter and card games won $396.1m (+19.80%, hold 15.10%) while slots fell 2.55% to $407.6m on 35,476 units (7.47% hold). Baccarat alone contributed $221.1m (+90.63%) on 377 units and a 21.19% hold against a 16.31% twelve-month average — roughly $50m of the Strip's $54.8m increase is explained by baccarat hold and volume. Back-solving the prior year, Strip win excluding baccarat was ~$582.6m against ~$632.9m in October 2025, a decline of about 8%.\", \"The other table games tell the demand story more honestly: twenty-one -38.18% to $57.2m on a 7.79% hold (11.33% twelve-month), craps -29.37% to $22.9m, roulette -29.70% to $15.4m, mini-baccarat +63.94% but only $3.6m. Some of this is hold normalisation and one fewer weekend day, but blackjack volume at this scale does not swing 38% on hold alone; mass table drop was down. Slot detail corroborates: penny slots -27.97% to $29.6m, $1 units -20.61%, $25 units -42%, $100 units -49.6%, with only multi-denomination (+2.96%, $348.1m) growing.\", \"Taxable revenue on the Strip was $695.4m, down 0.88%, against reported win of $803.7m. The $108m gap is the credit-play adjustment: marker-funded baccarat is taxed when collected, not when won, so the state's percentage-fee take from the Strip did not rise with the headline. The $72m-and-over revenue tier (the integrated resorts) produced $651.9m of taxable revenue (-0.88%); the $1m–$12m tier grew 36% but is only $8.3m. On a twelve-month basis the Strip has won $9,043.7m (+1.92%), with baccarat $1,635.9m (+11.67%) and slots $5,036.1m (+1.48%) — i.e. almost all Strip growth over the past year has come from VIP table play.\", \"Demand indicators were supportive rather than strong: LVCVA reported 3.45m visitors (+1.3%), convention attendance 673,100 (+11.5%) with Fabtech (~40,000) and NACS (~26,000) rotating in alongside Oracle AI World, G2E and IMEX, Strip occupancy 86.5%, citywide RevPAR $175.23 (+2.7%) but Strip and Downtown RevPAR slightly down, and airport passengers 4.64m (-5%) after Spirit's withdrawal. International visitation fell 4.8% in 2025 and air capacity remains the constraint; Canadian softness has been the single largest drag.\", \"Sports on the Strip won $33.0m (+26.43%) with mobile $22.8m (+27.82%) — 69% of Strip sports win — and football $22.0m (+34.4%). Strip sports hold was 8.68%, in line with the state. The Strip's share of statewide sports win is 42%, well below its 57.5% share of total GGR, reflecting the locals-oriented books (Station/STN, Boyd, South Point, Circa, Westgate) that dominate Nevada mobile volume.\", \"Commercial implication: the Strip is a VIP-and-convention market with a soft mass floor. FY2025 Strip net income fell 81.2% to $154m on $21.08bn of total revenue (gaming only ~26% of Strip revenue), so operators are monetising rooms, F&B and entertainment rather than the casino. For a supplier, Strip demand is for premium table-management, credit/marker and cashless systems and high-limit product; for a B2C entrant there is no greenfield Strip opportunity without an existing licensee partner. Q4 comparisons are easier (Q4-25 was flat, December 2025 Strip -6.07%), and sell-side commentary (Citizens, Morgan Stanley) expects November/December to be the swing months with F1 and a solid convention calendar.\"], \"table\": {\"note\": \"Las Vegas Strip – $m (NGCB GRI, 58 licensees)\", \"columns\": [\"Oct-26\", \"YoY\", \"3M Aug–Oct-26\", \"3M YoY\", \"12M to Oct-26\", \"12M YoY\"], \"rows\": [{\"label\": \"Total gaming win\", \"kind\": \"emphasis\", \"cells\": [\"803.7\", \"+7.32%\", \"2,179.7\", \"+3.01%\", \"9,043.7\", \"+1.92%\"]}, {\"label\": \"Slot machines (35,476 units; hold 7.47%)\", \"indent\": true, \"cells\": [\"407.6\", \"-2.55%\", \"1,228.7\", \"+0.34%\", \"5,036.1\", \"+1.48%\"]}, {\"label\": \"  Multi-denomination\", \"indent\": true, \"cells\": [\"348.1\", \"+2.96%\", \"1,040.5\", \"+5.33%\", \"4,193.0\", \"+9.63%\"]}, {\"label\": \"  1-cent\", \"indent\": true, \"cells\": [\"29.6\", \"-27.97%\", \"92.7\", \"-25.94%\", \"424.4\", \"-31.49%\"]}, {\"label\": \"Table, counter & card games (2,493 units; hold 15.10%)\", \"indent\": true, \"cells\": [\"396.1\", \"+19.80%\", \"951.0\", \"+6.66%\", \"4,007.6\", \"+2.48%\"]}, {\"label\": \"  Baccarat (377 units; hold 21.19%)\", \"indent\": true, \"cells\": [\"221.1\", \"+90.63%\", \"431.6\", \"+53.03%\", \"1,635.9\", \"+11.67%\"]}, {\"label\": \"  Twenty-one (hold 7.79%)\", \"indent\": true, \"cells\": [\"57.2\", \"-38.18%\", \"192.3\", \"-21.78%\", \"905.5\", \"+0.07%\"]}, {\"label\": \"  Craps\", \"indent\": true, \"cells\": [\"22.9\", \"-29.37%\", \"73.5\", \"-20.56%\", \"321.8\", \"+0.11%\"]}, {\"label\": \"  Roulette\", \"indent\": true, \"cells\": [\"15.4\", \"-29.70%\", \"62.5\", \"-16.18%\", \"290.1\", \"-18.19%\"]}, {\"label\": \"  Sports pool (hold 8.68%)\", \"indent\": true, \"cells\": [\"33.0\", \"+26.43%\", \"69.7\", \"+1.43%\", \"267.5\", \"+12.25%\"]}, {\"label\": \"    of which mobile\", \"indent\": true, \"cells\": [\"22.8\", \"+27.82%\", \"47.6\", \"+5.72%\", \"197.2\", \"+33.75%\"]}, {\"label\": \"Strip ex-baccarat (derived)\", \"indent\": true, \"cells\": [\"≈582.6\", \"≈-8.0%\", \"n/a\", \"n/a\", \"n/a\", \"n/a\"]}, {\"label\": \"Taxable gross revenue\", \"indent\": true, \"cells\": [\"695.4\", \"-0.88%\", \"1,961.1\", \"-2.40%\", \"8,297.5\", \"+0.16%\"]}, {\"label\": \"  $72m+ revenue tier (taxable)\", \"indent\": true, \"cells\": [\"651.9\", \"-0.88%\", \"1,845.0\", \"-2.41%\", \"7,811.7\", \"+0.16%\"]}, {\"label\": \"LVCVA: visitors (m) / convention attendees\", \"indent\": true, \"cells\": [\"3.45 / 673,100\", \"+1.3% / +11.5%\", \"n/a\", \"n/a\", \"YTD 32.3m / 5.64m\", \"+0.1% / +9.9%\"]}, {\"label\": \"LVCVA: occupancy (citywide / Strip) ; RevPAR\", \"indent\": true, \"cells\": [\"84.2% / 86.5% ; $175.23\", \"RevPAR +2.7%\", \"n/a\", \"n/a\", \"n/a\", \"n/a\"]}]}}, {\"name\": \"Regional & locals markets (Downtown, Boulder, North LV, Laughlin, Washoe, Elko, Tahoe)\", \"headline\": \"Non-Strip Nevada won ~$594m (+0.5%): locals and rural markets are flat-to-down, Downtown is in its seventh month of decline, Elko and North Las Vegas are the bright spots.\", \"narrative\": [\"Outside the Strip, October win was roughly $594.0m, up only ~0.5% year-on-year. Clark County excluding the Strip won $408.6m (-2.6%): Downtown $79.5m (-8.24%; FYTD -7.05%, taxable -8.96%), Boulder Strip $74.9m (-4.75%), Balance of County $167.2m (-2.15%), Laughlin $41.9m (-0.39%), offset by North Las Vegas $26.7m (+9.74%) and Mesquite $18.4m (+7.20%). The locals segment (Boulder Strip, Balance of County, North Las Vegas) is dominated by Station Casinos/Red Rock Resorts, Boyd Gaming and Golden Entertainment; the NGCB does not publish operator-level data, so shares are n/a.\", \"Downtown's run of declines is the most persistent weak spot in the state: $79.5m in October against $86.6m a year ago, and $292.0m FYTD versus $314.1m. Downtown occupancy was 68.8% in October per LVCVA with Downtown RevPAR down, and the market's reliance on drive-in and value visitors makes it the most sensitive to the 2025–26 visitation slump. Circa and the Boyd downtown properties are the principal operators.\", \"Northern Nevada is steady: Washoe County won $95.6m (+0.30%; FYTD $410.9m, +3.53%), with Reno $69.1m (+0.92%), Sparks $16.5m (-2.08%), North Lake Tahoe $1.7m (-6.09%) and Balance of County $8.4m (+1.44%); Washoe taxable revenue was $93.6m (-5.34%), again reflecting credit-play adjustments at the larger Reno properties. South Lake Tahoe won $19.6m (-3.99%; taxable -11.16%), continuing a soft year for the Stateline casinos after a FY2025 combined net loss of $50.1m. Carson Valley won $12.5m (+4.38%).\", \"Rural and interstate markets outperformed: Elko County won $36.6m (+9.22%; FYTD $145.2m, +7.44%), split Wendover $24.2m (+7.30%) — the Utah border market — and Balance of County $12.4m (+13.16%). 'Other' areas (Churchill, Humboldt, Lyon, Nye, White Pine, balance of counties) won $21.0m (+3.66%), with Humboldt County taxable revenue +25.5%. These are small, slot-led, drive-in markets with low hold volatility — the opposite of the Strip profile.\", \"Commercial implication: the regional market is a mature slot business (slots are ~80%+ of win outside the Strip) competing for a flat local wallet, with the 2,072 restricted locations (bars, taverns, grocery and convenience stores with ≤15 slots) providing the distributed layer that is unique to Nevada. For a technology supplier the opportunities are slot-route and tavern cashless/loyalty systems and sports-betting kiosks; for an operator, organic growth is ~0–3% and entry is by acquisition, not licence.\"], \"table\": {\"note\": \"Nevada by market – $m (NGCB press release, 30 Nov 2026)\", \"columns\": [\"Oct-26\", \"YoY\", \"FYTD Jul–Oct-26\", \"FYTD YoY\"], \"rows\": [{\"label\": \"Statewide\", \"kind\": \"emphasis\", \"cells\": [\"1,397.7\", \"+3.52%\", \"5,332.6\", \"+2.15%\"]}, {\"label\": \"Clark County\", \"kind\": \"emphasis\", \"cells\": [\"1,212.3\", \"+3.74%\", \"4,533.5\", \"+1.75%\"]}, {\"label\": \"Las Vegas Strip\", \"indent\": true, \"cells\": [\"803.7\", \"+7.32%\", \"2,955.8\", \"+3.16%\"]}, {\"label\": \"Downtown Las Vegas\", \"indent\": true, \"cells\": [\"79.5\", \"-8.24%\", \"292.0\", \"-7.05%\"]}, {\"label\": \"North Las Vegas\", \"indent\": true, \"cells\": [\"26.7\", \"+9.74%\", \"102.3\", \"+5.29%\"]}, {\"label\": \"Laughlin\", \"indent\": true, \"cells\": [\"41.9\", \"-0.39%\", \"156.5\", \"-2.09%\"]}, {\"label\": \"Boulder Strip\", \"indent\": true, \"cells\": [\"74.9\", \"-4.75%\", \"324.0\", \"+2.01%\"]}, {\"label\": \"Mesquite\", \"indent\": true, \"cells\": [\"18.4\", \"+7.20%\", \"64.4\", \"+1.85%\"]}, {\"label\": \"Balance of Clark County\", \"indent\": true, \"cells\": [\"167.2\", \"-2.15%\", \"638.4\", \"+0.02%\"]}, {\"label\": \"Washoe County\", \"kind\": \"emphasis\", \"cells\": [\"95.6\", \"+0.30%\", \"410.9\", \"+3.53%\"]}, {\"label\": \"Reno\", \"indent\": true, \"cells\": [\"69.1\", \"+0.92%\", \"298.4\", \"+3.33%\"]}, {\"label\": \"Sparks\", \"indent\": true, \"cells\": [\"16.5\", \"-2.08%\", \"68.2\", \"+4.67%\"]}, {\"label\": \"North Lake Tahoe\", \"indent\": true, \"cells\": [\"1.7\", \"-6.09%\", \"9.5\", \"-2.32%\"]}, {\"label\": \"Balance of Washoe\", \"indent\": true, \"cells\": [\"8.4\", \"+1.44%\", \"34.7\", \"+4.76%\"]}, {\"label\": \"South Lake Tahoe\", \"kind\": \"emphasis\", \"cells\": [\"19.6\", \"-3.99%\", \"111.9\", \"+3.26%\"]}, {\"label\": \"Elko County\", \"kind\": \"emphasis\", \"cells\": [\"36.6\", \"+9.22%\", \"145.2\", \"+7.44%\"]}, {\"label\": \"Wendover\", \"indent\": true, \"cells\": [\"24.2\", \"+7.30%\", \"95.7\", \"+6.11%\"]}, {\"label\": \"Balance of Elko\", \"indent\": true, \"cells\": [\"12.4\", \"+13.16%\", \"49.5\", \"+10.11%\"]}, {\"label\": \"Carson Valley Area\", \"kind\": \"emphasis\", \"cells\": [\"12.5\", \"+4.38%\", \"49.5\", \"+1.99%\"]}, {\"label\": \"Other areas of state\", \"kind\": \"emphasis\", \"cells\": [\"21.0\", \"+3.66%\", \"81.6\", \"+7.19%\"]}, {\"label\": \"Non-Strip Nevada (derived)\", \"kind\": \"emphasis\", \"cells\": [\"≈594.0\", \"≈+0.5%\", \"≈2,376.8\", \"≈+0.9%\"]}]}}, {\"name\": \"Sports betting (retail & mobile) and the prediction-market perimeter\", \"headline\": \"Sports win $77.8m (+31%) on a 9.20% hold and ~$846m derived handle (+6%); mobile is 68% of win; the Ninth Circuit has handed the NGCB a decisive win over Kalshi.\", \"narrative\": [\"Nevada's 186 sports-pool locations won $77.8m in October 2026, up 31.22% on October 2025's $59.3m, with the hold rising from 7.43% to 9.20%. Because the NGCB publishes win and win-percentage but not handle, handle must be derived: approximately $845.8m against ~$798.2m a year earlier (+6.0%). Volume growth is therefore mid-single-digit and the win growth is hold-driven, chiefly football ($47.9m, +45.16%, 9.16% hold) and basketball ($9.2m, +40.95%, early NBA/college). Baseball fell 17.76% to $4.7m, hockey 6.70% to $3.9m; parlay cards ($1.6m) held 33.93%. Race books won a further $2.7m (+7.80%).\", \"Mobile accounted for $53.1m (+23.56%) at an 8.67% hold — 68.2% of sports win and ~72% of derived handle (~$612m) — from 77 locations offering mobile wagering. Retail counters therefore won ~$24.8m. On a twelve-month basis sports win is $621.6m (+14.41%) on a 7.88% hold (~$7.9bn derived handle), of which mobile is $445.8m (+22.50%, 71.7%). Sports is 5.6% of October GGR and 3.8% of twelve-month GGR — material, but Nevada is a casino market first.\", \"Structure is unique in the US: every mobile app must be tethered to a nonrestricted land-based licensee and accounts must be opened in person at the partner casino (geofenced to Nevada thereafter). The incumbents are casino-owned books — Caesars Sportsbook/William Hill, BetMGM, STN Sports (Station), Boyd, Circa Sports, South Point, Westgate SuperBook, Wynn and others — and FanDuel and DraftKings are not licensed; an NGCB industry notice (Nov 2025) stated FanDuel's prediction-market app was incompatible with Nevada sports-wagering law. Nevada's 6.75% top rate on sports GGR is the lowest in the country (versus 51% in New York), but the in-person rule caps mobile scale: Nevada's twelve-month derived handle of ~$7.9bn compares with multi-billion monthly handles in the large remote-registration states.\", \"The regulator's prediction-market campaign is the most consequential enforcement story in US gaming this year and Nevada is leading it. Sequence: March 2025 cease-and-desist to Kalshi; October 2025 formal notice that sports-event contracts are sports wagering requiring licensure and that licensees participating in them risk discipline; 17 Feb 2026 civil enforcement complaint; 20 Mar 2026 TRO and subsequent preliminary injunction; June 2026 contempt application; 24 Jul 2026 joint stipulation and order under which Kalshi ceased its Nevada sports prediction business; 28 Aug 2026 unanimous Ninth Circuit opinion (No. 25-7516) affirming dissolution of Kalshi's injunction, finding sports-event contracts are likely not CEA swaps, and noting CFTC Rule 40.11 still bars gaming contracts — rejecting Kalshi, Crypto.com and Robinhood. This conflicts with the Third Circuit's April 2026 ruling (New Jersey) and sets up Supreme Court review, possibly by the 2027 NFL season. The CFTC has separately sued states to defend its jurisdiction.\", \"Commercial implication: Nevada's licensed books have state-enforced protection from prediction-market leakage that operators in Third Circuit states lack, and SB 256 (2025) gives courts disgorgement powers against unlicensed operators including those out of state. For a supplier, Nevada is a platform/trading/risk-management market (every book needs a Nevada-certified system under Reg 22 and Reg 14) rather than a B2C one; for an operator, entry means a casino partner, in-person acquisition economics and ~$0.6bn of annual statewide sports GGR to compete for. The upside catalyst would be legislative repeal of in-person registration, which has not advanced in either the 2025 regular or November 2025 special session.\"], \"table\": {\"note\": \"Nevada sports & race – $m (NGCB GRI Oct-26)\", \"columns\": [\"Oct-26\", \"YoY\", \"Hold %\", \"12M to Oct-26\", \"12M YoY\", \"12M hold %\"], \"rows\": [{\"label\": \"Sports pool win (186 locations)\", \"kind\": \"emphasis\", \"cells\": [\"77.8\", \"+31.22%\", \"9.20%\", \"621.6\", \"+14.41%\", \"7.88%\"]}, {\"label\": \"  Mobile sports (77 locations)\", \"indent\": true, \"cells\": [\"53.1\", \"+23.56%\", \"8.67%\", \"445.8\", \"+22.50%\", \"7.76%\"]}, {\"label\": \"  Retail counters (derived)\", \"indent\": true, \"cells\": [\"≈24.8\", \"n/a\", \"n/a\", \"≈175.8\", \"n/a\", \"n/a\"]}, {\"label\": \"  Football\", \"indent\": true, \"cells\": [\"47.9\", \"+45.16%\", \"9.16%\", \"189.4\", \"+23.91%\", \"7.82%\"]}, {\"label\": \"  Basketball\", \"indent\": true, \"cells\": [\"9.2\", \"+40.95%\", \"10.53%\", \"158.5\", \"+7.98%\", \"6.89%\"]}, {\"label\": \"  Baseball\", \"indent\": true, \"cells\": [\"4.7\", \"-17.76%\", \"6.26%\", \"89.6\", \"-16.18%\", \"6.97%\"]}, {\"label\": \"  Hockey\", \"indent\": true, \"cells\": [\"3.9\", \"-6.70%\", \"8.51%\", \"31.8\", \"+25.97%\", \"8.33%\"]}, {\"label\": \"  Parlay cards\", \"indent\": true, \"cells\": [\"1.6\", \"+1.42%\", \"33.93%\", \"7.7\", \"+122.87%\", \"30.13%\"]}, {\"label\": \"  Other sports\", \"indent\": true, \"cells\": [\"10.5\", \"+26.87%\", \"9.56%\", \"144.7\", \"+33.75%\", \"9.81%\"]}, {\"label\": \"Derived total handle (win ÷ win%)\", \"indent\": true, \"cells\": [\"≈845.8\", \"≈+6.0%\", \"—\", \"≈7,888\", \"n/a\", \"—\"], \"footnote\": \"NGCB does not publish handle; derived from reported win and win%, rounded.\"}, {\"label\": \"Derived mobile handle\", \"indent\": true, \"cells\": [\"≈612.0\", \"n/a\", \"—\", \"≈5,745\", \"n/a\", \"—\"]}, {\"label\": \"Mobile share of sports win / handle\", \"indent\": true, \"cells\": [\"68.2% / ≈72%\", \"—\", \"—\", \"71.7% / ≈73%\", \"—\", \"—\"]}, {\"label\": \"Sports as % of statewide GGR\", \"indent\": true, \"cells\": [\"5.6%\", \"—\", \"—\", \"3.8%\", \"—\", \"—\"]}, {\"label\": \"Race book (168 locations)\", \"indent\": true, \"cells\": [\"2.7\", \"+7.80%\", \"14.19%\", \"27.5\", \"-4.03%\", \"15.01%\"]}, {\"label\": \"Tax on sports GGR\", \"indent\": true, \"cells\": [\"3.5%/4.5%/6.75% graduated (NRS 463.370)\", \"—\", \"—\", \"+ federal 0.25% excise on handle\", \"—\", \"—\"]}, {\"label\": \"Prediction-market status\", \"indent\": true, \"cells\": [\"Kalshi NV sports contracts ceased (stipulation 24 Jul 2026)\", \"—\", \"—\", \"Ninth Circuit 3-0 for Nevada, 28 Aug 2026\", \"—\", \"—\"]}]}}, {\"name\": \"Product mix: slots and table games\", \"headline\": \"Slots (63% of GGR) fell 3.3% with penny play -21%; tables rose 17.7% entirely on baccarat; blackjack hold of 8.67% versus a 12.0% norm flatters the Q4 comparison.\", \"narrative\": [\"Slot win of $883.4m came from 126,175 units at 317 locations, a 6.77% hold on coin-in — implying roughly $13.0bn of slot handle in the month and about $226 of win per unit per day. The denominational detail shows the squeeze on value players: 1-cent units (25,238) won $106.2m (-20.98%), 25-cent units -19.88%, $1 units -17.38%, while multi-denomination units (92,718) won $721.5m (+1.61%) and are now 82% of slot win — the floor has been re-engineered toward multi-denom cabinets, and the drop in penny win partly reflects reclassification as well as weaker play. High-denomination ($25/$100) win fell 43% and 54% on small bases. Twelve-month slot win is $10.93bn (+2.39%), multi-denom +10.12% and 1-cent -22.25%.\", \"Table, counter and card games won $514.3m (+17.74%) from 4,773 units at 258 locations, a 14.66% hold. Baccarat (425 units at 33 locations) won $227.5m at 21.09%, 44% of all table win; twelve-month baccarat is $1,685.6m (+12.32%) at 16.15%. Twenty-one (1,891 units) won $77.8m (-33.81%) at 8.67% against 12.00% for the trailing year — a hold miss worth roughly $30m. Craps (-21.82%, 14.66% hold vs 16.17%), roulette (-25.45%, 13.07% vs 18.55%) and the carnival games were mixed: Ultimate Texas Hold'em +13.44% to $19.3m (24.03% hold), three-card poker +32.86%, pai gow poker +3.29%. Poker/card rooms (484 tables at 32 locations) won $14.4m (+12.90%); keno $1.7m, bingo $4.2m (-27.42%).\", \"Hold normalisation is the key analytical point for the next prints. October's blackjack, craps and roulette holds were all well below twelve-month norms while baccarat was ~5 points above; if November/December revert, the Strip's table win could swing by ±$50m per month without any change in underlying drop. Analysts should look at twelve-month figures — slots +2.4%, tables +2.2%, total +2.3% — as the trend, and treat monthly Strip prints as noise around that trend.\", \"Commercial implication: Nevada is a slot-product and table-systems market. Game approval runs through the NGCB Technology Division and Regulation 14 (about 2,000 new and modified devices reviewed per year per the Board's informational report), with manufacturer ($1,000 p.a.) and distributor ($500 p.a.) licences cheap but suitability-gated. The growth pockets are multi-denomination video, electronic table games (hold 24–36% on carnival variants), cashless-enabled cabinets and high-limit baccarat environments, including the private salons opened to all players by SB 459 (2025).\"], \"table\": {\"note\": \"Statewide product detail – $m (NGCB GRI Oct-26, 453 licensees)\", \"columns\": [\"Oct-26\", \"YoY\", \"Win % (Oct)\", \"Units (Oct)\", \"12M to Oct-26\", \"12M YoY\"], \"rows\": [{\"label\": \"Slot machines – total\", \"kind\": \"emphasis\", \"cells\": [\"883.4\", \"-3.28%\", \"6.77%\", \"126,175\", \"10,932.4\", \"+2.39%\"]}, {\"label\": \"  Multi-denomination\", \"indent\": true, \"cells\": [\"721.5\", \"+1.61%\", \"6.66%\", \"92,718\", \"8,759.7\", \"+10.12%\"]}, {\"label\": \"  1-cent\", \"indent\": true, \"cells\": [\"106.2\", \"-20.98%\", \"8.36%\", \"25,238\", \"1,426.5\", \"-22.25%\"]}, {\"label\": \"  $1\", \"indent\": true, \"cells\": [\"33.3\", \"-17.38%\", \"5.82%\", \"4,447\", \"436.1\", \"-8.82%\"]}, {\"label\": \"  25-cent\", \"indent\": true, \"cells\": [\"9.5\", \"-19.88%\", \"7.21%\", \"1,922\", \"123.0\", \"-19.69%\"]}, {\"label\": \"  $5 / $25 / $100\", \"indent\": true, \"cells\": [\"3.7 / 0.6 / 0.9\", \"+19% / -43% / -54%\", \"5.7% / 5.0% / 5.1%\", \"358 / 55 / 46\", \"40.6 / 11.4 / 12.0\", \"-18% / -19% / -41%\"]}, {\"label\": \"Table, counter & card games – total\", \"kind\": \"emphasis\", \"cells\": [\"514.3\", \"+17.74%\", \"14.66%\", \"4,773\", \"5,226.0\", \"+2.17%\"]}, {\"label\": \"  Baccarat\", \"indent\": true, \"cells\": [\"227.5\", \"+93.75%\", \"21.09%\", \"425\", \"1,685.6\", \"+12.32%\"]}, {\"label\": \"  Twenty-one\", \"indent\": true, \"cells\": [\"77.8\", \"-33.81%\", \"8.67%\", \"1,891\", \"1,196.4\", \"-1.05%\"]}, {\"label\": \"  Sports pool\", \"indent\": true, \"cells\": [\"77.8\", \"+31.22%\", \"9.20%\", \"185\", \"621.6\", \"+14.41%\"]}, {\"label\": \"  Craps\", \"indent\": true, \"cells\": [\"33.8\", \"-21.82%\", \"14.66%\", \"315\", \"450.7\", \"+0.02%\"]}, {\"label\": \"  Roulette\", \"indent\": true, \"cells\": [\"20.9\", \"-25.45%\", \"13.07%\", \"398\", \"359.1\", \"-16.49%\"]}, {\"label\": \"  Ultimate Texas Hold'em\", \"indent\": true, \"cells\": [\"19.3\", \"+13.44%\", \"24.03%\", \"224\", \"219.9\", \"-0.24%\"]}, {\"label\": \"  Card games (poker rooms)\", \"indent\": true, \"cells\": [\"14.4\", \"+12.90%\", \"n/a\", \"484\", \"218.8\", \"-3.00%\"]}, {\"label\": \"  Pai gow poker\", \"indent\": true, \"cells\": [\"10.3\", \"+3.29%\", \"24.08%\", \"188\", \"112.7\", \"-9.48%\"]}, {\"label\": \"  3-card poker\", \"indent\": true, \"cells\": [\"9.0\", \"+32.86%\", \"36.04%\", \"145\", \"89.9\", \"-11.03%\"]}, {\"label\": \"  Mini-baccarat\", \"indent\": true, \"cells\": [\"7.1\", \"+19.49%\", \"12.32%\", \"110\", \"89.4\", \"-2.62%\"]}, {\"label\": \"  Bingo / Keno\", \"indent\": true, \"cells\": [\"4.2 / 1.7\", \"-27.42% / +33.82%\", \"20.87% / 34.10%\", \"30 / 40\", \"43.5 / 16.5\", \"-13.54% / -2.44%\"]}, {\"label\": \"  Race book\", \"indent\": true, \"cells\": [\"2.7\", \"+7.80%\", \"14.19%\", \"166\", \"27.5\", \"-4.03%\"]}, {\"label\": \"Total gaming win\", \"kind\": \"emphasis\", \"cells\": [\"1,397.7\", \"+3.52%\", \"—\", \"453 licensees\", \"16,158.4\", \"+2.32%\"]}]}}, {\"name\": \"Licensing & tax regime\", \"headline\": \"Lowest headline casino tax in the US (6.75% of GGR) and nominal licence fees, but a privilege-based, suitability-driven regime with ~3,000 licences, no online casino and a tax take that fell 5.3% in November.\", \"narrative\": [\"Nevada's framework is NRS Chapter 463 (Nevada Gaming Control Act) and the Nevada Gaming Commission Regulations, administered by a two-tier structure: the three-member Nevada Gaming Control Board (Chair Mike Dreitzer; divisions for Investigations, Enforcement, Audit, Tax & License, Technology) investigates, audits and recommends, and the five-member Nevada Gaming Commission is the final licensing and disciplinary authority. A gaming licence is a revocable privilege (NRS 463.0129) and every owner, officer and key employee is investigated for suitability at the applicant's cost; there is no numerical cap, no tender process and no local-ownership requirement. Five primary licence types exist: nonrestricted (16+ slots or any live game; Group I/II by revenue thresholds under Reg 6.010), restricted (≤15 slots incidental to another business, max 7 at convenience stores absent a waiver), slot route operator, manufacturer/distributor, and interactive gaming (operator, service provider, manufacturer of interactive systems). As at 30 June 2025 there were 2,996 licences: 456 nonrestricted, 2,072 restricted, 47 slot route, 388 manufacturer/distributor and 33 other; 149,367 slot devices and 5,430 tables/games.\", \"The core tax is the monthly percentage fee on gross revenue under NRS 463.370: 3.5% of the first $50,000, 4.5% of the next $84,000 and 6.75% of everything above $134,000, payable by the 15th of the following month. The base is gross gaming revenue (wagers less payouts) with statutory adjustments — notably uncollected credit (markers) is excluded until collected — which is why October 'taxable revenue' of $1,285.6m sits $112m below reported win of $1,397.7m. The same schedule applies to sports pools, race books, mobile wagering and interactive poker; there is no separate sports tax and no tax on handle at state level (the federal 0.25% excise on sports wagers applies on top). Layered on are: annual slot tax $250/machine (NRS 463.385) of which $2 funds problem-gambling programmes (NRS 463.320); quarterly slot fee $20/machine for nonrestricted (NRS 463.375) and $81 per slot for the first five then $141 per slot for restricted (NRS 463.373, max $1,815/quarter); annual and quarterly game fees that top out at $16,000 + $200 per game over 16 and $20,300 + $25 per game over 35 (NRS 463.380/463.383); a 9% Live Entertainment Tax on admission charges in venues of 200+ (NRS 368A); 75% of unredeemed wagering vouchers remitted quarterly (NRS 463.369); and county/city licence fees.\", \"Take and yield: November 2026 percentage-fee collections (on October taxable revenue) were $79.3m, down 5.27% ($4.4m) from $83.7m; fiscal-year-to-date collections are $417.2m (-3.17%) after four consecutive monthly declines bar August, and exclude $1.83m of transferable tax credits used. The effective percentage fee is ~6.2% of taxable revenue (~5.7% of win). Taking the FY2025 Abstract, the 305 casinos with ≥$1m of gaming revenue paid $1,140.9m in gaming taxes and fees — 10.2% of their $11.22bn gaming revenue — once slot, game, LET and county levies are included. Gaming taxes are forecast at 14.8% of General Fund revenue in the Economic Forum's $13.43bn (post-credit) FY2028-29 forecast and are expected to be flat; sales tax (32.5%) is now more than twice as important to the state.\", \"Licence fees are immaterial to a business case: operator of interactive gaming $500,000 for the first two years then $250,000 p.a. (NRS 463.765); manufacturer of interactive gaming systems $125,000 then $25,000 (NRS 463.760); interactive gaming service provider $1,000 (NRS 463.677/Reg 5A.220); information service $6,000 (NRS 463.3856); slot route operator $500 (NRS 463.3855); manufacturer $1,000 and distributor $500 (NRS 463.660). The binding constraints are the depth of the suitability investigation (typically 6–18 months and six- to seven-figure investigative deposits for corporate applicants), Nevada's 'foreign gaming' rule that holds licensees responsible for conduct in other jurisdictions (Reg 5.011/NRS 463.720 — relevant to any group also active in grey markets), and the policy ceiling on interactive gaming, which NRS 463.750 limits to poker unless federal law changes.\", \"Direction of travel on tax is stable but not risk-free. The rate has not changed since 2003; the 2008 initiative to lift it to 22% and the 2022 teachers'-union initiative were withdrawn; the 2026 Democratic primary candidate who campaigned on raising the 6.75% rate (Alexis Hill) lost the nomination; governor-elect Aaron Ford has pledged no tax increases; and any increase needs a two-thirds vote in both chambers, which Democrats hold in the Assembly but not the Senate. The industry remains the state's largest employer (146,645 at nonrestricted licensees) and most effective lobby. Expect the 2027 session (opens 1 Feb 2027) to focus on affordability, a luxury-services tax and labour law rather than the gaming rate, with gaming bills skewed to enforcement, technology and procedural modernisation.\"], \"table\": {\"note\": \"Nevada licensing & tax schedule (NGCB Tax & License Division; NRS 463; Board informational report Jun-26)\", \"columns\": [\"Rate / fee / count\", \"Legal basis\", \"Comment\"], \"rows\": [{\"label\": \"Percentage fee – tier 1\", \"cells\": [\"3.5% of first $50,000 monthly GGR\", \"NRS 463.370\", \"All nonrestricted licensees incl. sports, mobile, interactive poker\"]}, {\"label\": \"Percentage fee – tier 2\", \"cells\": [\"4.5% of next $84,000\", \"NRS 463.370\", \"Payable by 15th of following month\"]}, {\"label\": \"Percentage fee – tier 3 (headline)\", \"cells\": [\"6.75% of GGR above $134,000\", \"NRS 463.370\", \"Lowest top rate of any major US casino state; unchanged since 2003\"]}, {\"label\": \"Tax base\", \"cells\": [\"Gross gaming revenue (wagers less payouts) with credit-play adjustments\", \"NRS 463.0161 / Reg 6\", \"Oct-26 taxable $1,285.6m vs win $1,397.7m\"]}, {\"label\": \"Annual slot tax\", \"cells\": [\"$250 per machine (prorated)\", \"NRS 463.385\", \"$2 per machine to problem-gambling account (NRS 463.320)\"]}, {\"label\": \"Quarterly slot fee – nonrestricted\", \"cells\": [\"$20 per machine\", \"NRS 463.375\", \"No proration\"]}, {\"label\": \"Quarterly slot fee – restricted\", \"cells\": [\"$81/slot first 5; $141/slot thereafter (max 15 = $1,815)\", \"NRS 463.373\", \"Taverns, grocery, convenience, airport\"]}, {\"label\": \"Games – annual / quarterly fee\", \"cells\": [\"$100 (1 game) → $16,000 + $200/game >16 ; $20,300 + $25/game >35 per qtr\", \"NRS 463.380 / 463.383\", \"Per-table, not revenue-based\"]}, {\"label\": \"Live Entertainment Tax\", \"cells\": [\"9% of admission charges (venues ≥200 capacity)\", \"NRS 368A\", \"Significant for Strip showrooms/arenas\"]}, {\"label\": \"Unredeemed wagering vouchers\", \"cells\": [\"75% remitted to state quarterly\", \"NRS 463.369 / Reg 6.110\", \"Expired TITO tickets (180 days)\"]}, {\"label\": \"Federal sports excise\", \"cells\": [\"0.25% of handle + $50/employee stamp\", \"IRC §4401/4411\", \"Federal, not state\"]}, {\"label\": \"Interactive gaming operator licence\", \"cells\": [\"$500,000 initial (2 yrs); $250,000 p.a.\", \"NRS 463.765\", \"Poker only (NRS 463.750)\"]}, {\"label\": \"Manufacturer of interactive gaming systems\", \"cells\": [\"$125,000 initial; $25,000 p.a.\", \"NRS 463.760\", \"Reg 14 certification\"]}, {\"label\": \"Interactive gaming service provider\", \"cells\": [\"$1,000 p.a.\", \"NRS 463.677 / Reg 5A.220\", \"\"]}, {\"label\": \"Information service (odds/data to sports pools)\", \"cells\": [\"$6,000 p.a.\", \"NRS 463.3856\", \"Relevant to data/trading suppliers\"]}, {\"label\": \"Slot route operator / manufacturer / distributor\", \"cells\": [\"$500 / $1,000 / $500 p.a.\", \"NRS 463.3855 / 463.660\", \"Suitability investigation is the real cost\"]}, {\"label\": \"Licences in force (30 Jun 2025)\", \"cells\": [\"2,996: 456 nonrestricted (134 Gp I, 322 Gp II); 2,072 restricted; 47 slot route; 388 mfr/dist; 33 other\", \"NGCB informational report\", \"No numerical cap; no local-ownership rule\"]}, {\"label\": \"Devices (30 Jun 2025)\", \"cells\": [\"149,367 slots (19,540 restricted); 5,430 tables/games (2,101 twenty-one)\", \"NGCB informational report\", \"\"]}, {\"label\": \"Percentage-fee collections Nov-26 / FYTD\", \"cells\": [\"$79.3m (-5.27%) / $417.2m (-3.17%)\", \"NGCB press release 30 Nov 2026\", \"Excludes $1.83m transferable tax credits FYTD\"]}, {\"label\": \"FY2025 gaming taxes & fees (305 casinos ≥$1m)\", \"cells\": [\"$1,140.9m = 10.2% of $11,216m gaming revenue\", \"Nevada Gaming Abstract 2025\", \"All state gaming levies incl. slot/game fees\"]}, {\"label\": \"Gaming taxes share of General Fund (FY28-29 fcst)\", \"cells\": [\"14.8% of $13.43bn; 'flat'\", \"Economic Forum, Nov 2026\", \"Sales tax 32.5%, MBT 14.1%\"]}, {\"label\": \"Tax-change hurdle\", \"cells\": [\"2/3 vote both chambers; governor-elect no-new-taxes pledge\", \"Nev. Const. Art. 4 §18(2)\", \"Dem supermajority in Assembly only\"]}]}}, {\"name\": \"Online, payments, responsible gambling & political direction\", \"headline\": \"No iGaming, in-person mobile sign-up and cash/marker-led payments define the product envelope; cashless is being widened by regulation; a Democratic governor with a no-tax pledge and a Supreme-Court-bound prediction-market fight set the 2027 agenda.\", \"narrative\": [\"Online casino is not legal and there is no live pathway: NRS 463.750 permits the Commission to license interactive gaming only for poker unless federal law authorises more, and the NGCB count shows two interactive-poker listings (the WSOP.com/Caesars ecosystem) — a sub-scale pool that does not appear as a separate line in the monthly report. Mobile sports wagering has been legal since 2010 under Reg 22 and is tethered to a land-based licensee, geofenced to the state, and requires in-person account opening at the partner casino; operators may permit remote pre-registration and Play+-type funding, but the identity check must be completed on property. The consequence is visible in the data: mobile is 68–72% of sports win but sports is under 6% of GGR, and Nevada's mobile handle is a fraction of the large remote-registration states despite a 6.75% tax.\", \"Payments remain cash-, chip- and credit-centric. Casino credit (markers) is lawful and widely extended to table players, which is why taxable revenue diverges from win in heavy-baccarat months; interactive (poker) accounts may not be funded with credit (Reg 5A). Cashless wagering operates through 'wagering accounts' under NGC Reg 5.225, extended since 2020–21 to slot and table play via Reg 14-approved systems and, from early 2025, usable for non-gaming purchases on property. The Board workshopped amendments to Reg 5.225/5.240/5.242 (drafts 27 Oct 2025, 12 Dec 2025, 27 Jan 2026) adding permissible deposit and withdrawal methods and repealing the cloud-service-provider registration category; trade reports indicate the Commission approved remote set-up of cashless wagering accounts in September 2026 [secondary source; not verified against NGC minutes]. Nothing in the primary record authorises direct credit-card funding of gaming at the device, and the modernisation is incremental rather than a step-change.\", \"Responsible gambling obligations are comparatively light. Nevada has no statutory self-exclusion requirement (per the AGA regulatory factsheet), relying instead on operator programmes; licensees must offer self-limit mechanisms for credit and wagering accounts, display problem-gambling information, and the state funds prevention and treatment through the $2-per-slot earmark under NRS 463.320 (c. $0.3m p.a. on ~149,000 devices — modest by international standards). Minimum age is 21 for all gaming. There is no prescriptive advertising code, bonus restriction, deposit-limit mandate or affordability regime comparable to the UK, Italy, Spain or Ontario; conduct is policed through Reg 5.011 (unsuitable methods of operation) and the licence-privilege standard, which is powerful but discretionary.\", \"The enforcement posture is the state's defining regulatory characteristic: the Enforcement Division is a sworn law-enforcement arm, and 2025–26 saw criminal indictments for illegal bookmaking and money laundering (Sept 2026), an NCAA-related wagering arrest (June 2026), extraditions, and the Kalshi litigation. SB 256 (2025) added disgorgement, felony penalties of up to $50,000 per offence and extraterritorial reach, and prompted sweepstakes-casino brands to withdraw from Nevada. The Ninth Circuit's 28 Aug 2026 ruling — that sports-event contracts are likely not swaps, that CFTC Rule 40.11 still bars gaming contracts, and that Nevada may enforce its gaming laws against Kalshi, Crypto.com and Robinhood — conflicts with the Third Circuit and makes a Supreme Court petition probable in 2027; until then Nevada licensees enjoy a perimeter other states cannot guarantee.\", \"Politically, Attorney General Aaron Ford (D) defeated Governor Lombardo (R) on 3 Nov 2026 with 51.7% to 43.9%, Democrats gained an Assembly supermajority, and the 84th Legislature convenes 1 Feb 2027 with the Economic Forum's $13.43bn General Fund base. Ford has pledged no tax increases, and the two-thirds requirement (Democrats are short in the Senate) makes a gaming-rate change unlikely in 2027; the live risks are a luxury-services tax (Assemblymember Mosca), labour measures (right-to-work repeal proposals, which matter for the Culinary-organised Strip), and federal policy — the One Big Beautiful Bill's 90% cap on gambling-loss deductions, which Nevada's delegation (Rep. Titus) is attempting to reverse via the Digital Asset Tax Certainty Act; House language cites an effective date of 1 Jan 2027 [timing unverified at the time of writing]. Ford as AG litigated the Kalshi case alongside the NGCB, so continuity on prediction-market enforcement is expected; NGCB Chair Dreitzer's tenure under the new governor is a watch item.\", \"Commercial implication for B2Tech: Nevada rewards suppliers with Reg 14-certified product, cashless/wagering-account technology, sportsbook platforms and risk/data services (information-service licence, $6,000), and demands a clean worldwide compliance record because of the foreign-gaming rule. It does not offer an iGaming or remote-registration sportsbook opportunity in the 1–2 year horizon, its RG/advertising burden is low but discretionary, and its political risk is more about labour and federal tax than the state gaming rate.\"], \"table\": {\"note\": \"Online, payments, RG & political status (as of 2 Dec 2026)\", \"columns\": [\"Status\", \"Basis / date\", \"Operator implication\"], \"rows\": [{\"label\": \"Online casino (iGaming)\", \"cells\": [\"Not authorised\", \"NRS 463.750 limits interactive gaming to poker\", \"No B2C iCasino route; no legislative vehicle in 2025 or special session\"]}, {\"label\": \"Online poker\", \"cells\": [\"Licensed; 2 interactive-poker listings\", \"Reg 5A; $500k/$250k licence (NRS 463.765)\", \"Sub-scale; Caesars/WSOP ecosystem\"]}, {\"label\": \"Mobile sports betting\", \"cells\": [\"Legal since 2010; in-person registration; geofenced; tethered to casino licensee\", \"Reg 22; NGC Reg 5.225 wagering accounts\", \"Mobile = 68.2% of Oct sports win, 3.8% of GGR; FanDuel/DraftKings not licensed\"]}, {\"label\": \"Prediction markets / sports-event contracts\", \"cells\": [\"Treated as sports wagering requiring licence; Kalshi NV sports business ceased\", \"NGCB C&D Mar-25; notices Oct/Nov-25; TRO 20 Mar-26; stipulation 24 Jul-26; Ninth Circuit 28 Aug-26 (No. 25-7516)\", \"Licensee participation elsewhere may jeopardise NV licence; SCOTUS review likely 2027\"]}, {\"label\": \"Cashless wagering accounts\", \"cells\": [\"Permitted for slots, tables, sports; usable for non-gaming purchases\", \"NGC Reg 5.225 (amended 2025); 2025–26 draft amendments widen deposit/withdrawal methods\", \"Remote account set-up reported approved Sep-26 [secondary, unverified]\"]}, {\"label\": \"Casino credit / markers\", \"cells\": [\"Permitted for live gaming; prohibited for interactive accounts\", \"NRS 463.368; Reg 5A\", \"Drives win-vs-taxable gap ($112m in Oct-26)\"]}, {\"label\": \"Self-exclusion\", \"cells\": [\"No statutory mandate; operator programmes\", \"AGA Nevada regulatory factsheet\", \"Light-touch vs UK/EU; discretionary enforcement under Reg 5.011\"]}, {\"label\": \"Self-limit / problem-gambling funding\", \"cells\": [\"Self-limit required for credit & wagering accounts; $2 per slot to PG account\", \"NRS 463.320; Reg 5.225\", \"≈$0.3m p.a. statutory funding\"]}, {\"label\": \"Advertising / bonuses\", \"cells\": [\"No prescriptive code; suitability standard\", \"Reg 5.011\", \"No bonus cap, affordability or ad-time rules\"]}, {\"label\": \"Illegal / unlicensed gaming\", \"cells\": [\"Disgorgement; felony; extraterritorial\", \"SB 256 (2025, Ch. 337)\", \"Sweepstakes casinos exited NV in 2025\"]}, {\"label\": \"Private gaming salons\", \"cells\": [\"Opened to all players; $500 slot minimum removed\", \"SB 459 (2025)\", \"Expands high-limit room utilisation\"]}, {\"label\": \"Governor / legislature\", \"cells\": [\"Gov.-elect Aaron Ford (D), 51.7%; Dem Assembly supermajority; Senate short of 2/3\", \"Election 3 Nov 2026; session opens 1 Feb 2027\", \"No-new-taxes pledge; luxury-services tax and labour bills on agenda\"]}, {\"label\": \"Gaming tax rate risk\", \"cells\": [\"Low near-term; 6.75% unchanged since 2003\", \"2/3 vote required; Hill proposal defeated in primary\", \"Monitor 2027 budget and 2028 initiatives\"]}, {\"label\": \"Federal gambling-loss deduction\", \"cells\": [\"90% cap pending; repeal effort via Titus amendment\", \"House Ways & Means, 16 Sep 2026\", \"Negative for high-end/pro play if not reversed [timing unverified]\"]}]}]",
+    "segments": [
+      {
+        "name": "Las Vegas Strip & Clark County destination casino",
+        "headline": "Strip +7.32% to $803.7m, but ~$105m of the ~$55m gain came from a baccarat hold spike; ex-baccarat the Strip shrank ~8%.",
+        "narrative": [
+          "The Las Vegas Strip reported gaming win of $803,676,818 in October 2026, up 7.32% from $748,885,012, and accounted for 57.5% of statewide win and two-thirds of Clark County's $1,212.3m (+3.74%). The release itself carries only area totals; the product colour comes from sell-side reads of the NGCB detail. Deutsche Bank (Pizzella) put Strip baccarat win at $221.1m, +90.6% year on year, and Citizens (Bender) put baccarat hold at 21.2%, 258bp above October 2025, following +5% in September and +16% in the third quarter. Strip slot win fell 2.55% (about −$10.7m) and non-baccarat table games were weaker. Stripping the baccarat line out, Strip win was roughly $582.6m against ~$632.9m a year earlier — a decline of around 8% (derived) — which is the number an operator should model from, not the headline.",
+          "The read is that the Strip's high-end Asian and international segment is back in volume (September baccarat drop was down 4.1% but October's win implies drop broadly flat-to-up at a much higher hold), while the mass-market slot customer is spending less per visit. LVCVA data support that split: visitation rose 1.3% to 3.45m, occupancy edged up 0.5pt to 84.2% and ADR rose 2.1% to $208.11, with convention attendance recovering — a mix that favours table play and non-gaming spend over slot volume. Note also that October 2026 had one fewer weekend day than October 2025, which flatters the underlying slot comparison slightly.",
+          "Elsewhere in Clark County the picture was negative. Downtown Las Vegas fell 8.24% to $79.5m, the Boulder Strip 4.75% to $74.9m, the balance of the county (the Station/Boyd/Durango locals heartland) 2.15% to $167.2m and Laughlin 0.39% to $41.9m; only North Las Vegas (+9.74% to $26.7m) and Mesquite (+7.20% to $18.4m) grew. Deutsche Bank's locals-market cut shows slot revenue −3.5% to $215.7m on slot handle +1.8% to $3.5bn (hold 6.2% vs 6.5%) and table revenue +7% to $53.1m — i.e. volume held and hold went against the house, which is less worrying than a volume decline but confirms there is no growth in the local customer base beyond population.",
+          "Taxable revenue is the better underlying gauge for the Strip because baccarat is marker-heavy: Nevada taxes gross revenue on a cash basis, so credit issued and not yet collected is not taxable until paid, and write-offs are deductible. That is the most plausible reason percentage-fee collections on October revenue fell 5.27% while reported win rose 3.52%, and September taxable revenue was already −1.5% at $1,264m against a flat win number. Collections will catch up as markers are paid, but the gap flags that cash GGR on the Strip is softer than reported win.",
+          "Commercially, the Strip is a closed club: ownership is concentrated in MGM Resorts, Caesars, Wynn, the Venetian (Apollo), Resorts World (Genting) and Fontainebleau, with Hard Rock (ex-Mirage) due to reopen in 2027, and the NGCB never discloses win by licensee. For B2Tech the opportunity is confined to supplying these incumbents — systems, cashless, player-account and sportsbook technology — under manufacturer/distributor or service-provider approvals; there is no greenfield B2C angle on the Strip."
+        ],
+        "table": {
+          "note": "Clark County — US$m (NGCB area data; product lines per sell-side reads of NGCB detail)",
+          "columns": [
+            "Oct-26",
+            "Oct-25",
+            "YoY",
+            "Share of state"
+          ],
+          "rows": [
+            {
+              "label": "Clark County total",
+              "kind": "emphasis",
+              "cells": [
+                "1,212.3",
+                "1,168.6",
+                "+3.74%",
+                "86.7%"
+              ]
+            },
+            {
+              "label": "Las Vegas Strip",
+              "indent": true,
+              "cells": [
+                "803.7",
+                "748.9",
+                "+7.32%",
+                "57.5%"
+              ]
+            },
+            {
+              "label": "Downtown Las Vegas",
+              "indent": true,
+              "cells": [
+                "79.5",
+                "86.6",
+                "−8.24%",
+                "5.7%"
+              ]
+            },
+            {
+              "label": "Boulder Strip",
+              "indent": true,
+              "cells": [
+                "74.9",
+                "78.6*",
+                "−4.75%",
+                "5.4%"
+              ]
+            },
+            {
+              "label": "Laughlin",
+              "indent": true,
+              "cells": [
+                "41.9",
+                "42.0*",
+                "−0.39%",
+                "3.0%"
+              ]
+            },
+            {
+              "label": "North Las Vegas",
+              "indent": true,
+              "cells": [
+                "26.7",
+                "24.4*",
+                "+9.74%",
+                "1.9%"
+              ]
+            },
+            {
+              "label": "Mesquite",
+              "indent": true,
+              "cells": [
+                "18.4",
+                "17.2*",
+                "+7.20%",
+                "1.3%"
+              ]
+            },
+            {
+              "label": "Balance of Clark County",
+              "indent": true,
+              "cells": [
+                "167.2",
+                "170.8*",
+                "−2.15%",
+                "12.0%"
+              ]
+            },
+            {
+              "label": "Non-Strip Clark County (derived)",
+              "indent": true,
+              "cells": [
+                "408.6",
+                "419.7",
+                "−2.6%",
+                "29.2%"
+              ]
+            },
+            {
+              "label": "Strip product detail",
+              "kind": "group",
+              "cells": [
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "label": "Strip baccarat win (Deutsche Bank)",
+              "indent": true,
+              "cells": [
+                "221.1",
+                "116.0*",
+                "+90.6%",
+                "15.8%"
+              ]
+            },
+            {
+              "label": "Strip baccarat hold (Citizens)",
+              "indent": true,
+              "cells": [
+                "21.2%",
+                "~18.6%",
+                "+258bp",
+                "—"
+              ]
+            },
+            {
+              "label": "Strip win ex-baccarat (derived)",
+              "indent": true,
+              "cells": [
+                "582.6",
+                "632.9",
+                "−7.9%",
+                "41.7%"
+              ]
+            },
+            {
+              "label": "Strip slot win",
+              "indent": true,
+              "cells": [
+                "n/a",
+                "n/a",
+                "−2.55% (≈ −$10.7m)",
+                "—"
+              ]
+            },
+            {
+              "label": "Locals market (Deutsche Bank)",
+              "kind": "group",
+              "cells": [
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "label": "Locals slot revenue",
+              "indent": true,
+              "cells": [
+                "215.7",
+                "223.5*",
+                "−3.5%",
+                "—"
+              ]
+            },
+            {
+              "label": "Locals slot handle (US$bn)",
+              "indent": true,
+              "cells": [
+                "3.5",
+                "3.4*",
+                "+1.8%",
+                "—"
+              ]
+            },
+            {
+              "label": "Locals slot hold",
+              "indent": true,
+              "cells": [
+                "6.2%",
+                "6.5%",
+                "−30bp",
+                "—"
+              ]
+            },
+            {
+              "label": "Locals table revenue",
+              "indent": true,
+              "cells": [
+                "53.1",
+                "49.6*",
+                "+7.0%",
+                "—"
+              ],
+              "footnote": "*Derived from reported YoY %."
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Strip baccarat spike",
+            "takeaway": "Strip +7.32% to $803.7m, but ~$105m of the ~$55m gain came from a baccarat hold spike; ex-baccarat the Strip shrank ~8%.",
+            "points": [
+              "Strip gaming win $803,676,818 in October 2026, up 7.32% from $748,885,012; 57.5% of statewide win, two-thirds of Clark County's $1,212.3m (+3.74%).",
+              "Deutsche Bank (Pizzella) put Strip baccarat win at $221.1m, +90.6% year on year; Citizens (Bender) put hold at 21.2%, 258bp above October 2025.",
+              "Baccarat followed +5% in September and +16% in the third quarter; release carries only area totals, product colour comes from sell-side reads.",
+              "Strip slot win fell 2.55% (about −$10.7m) and non-baccarat table games were weaker.",
+              "Ex-baccarat Strip win roughly $582.6m against ~$632.9m a year earlier, around −8% (derived) — the number an operator should model from, not the headline."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Visitation and mix",
+            "takeaway": "High-end Asian and international segment is back in volume while the mass-market slot customer is spending less per visit.",
+            "points": [
+              "September baccarat drop was down 4.1% but October's win implies drop broadly flat-to-up at a much higher hold.",
+              "LVCVA: visitation +1.3% to 3.45m, occupancy +0.5pt to 84.2%, ADR +2.1% to $208.11, convention attendance recovering.",
+              "Mix favours table play and non-gaming spend over slot volume.",
+              "October 2026 had one fewer weekend day than October 2025, flattering the underlying slot comparison slightly."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Rest of Clark County",
+            "takeaway": "Elsewhere in Clark County the picture was negative; only North Las Vegas and Mesquite grew.",
+            "points": [
+              "Downtown Las Vegas −8.24% to $79.5m, Boulder Strip −4.75% to $74.9m, balance of county (Station/Boyd/Durango locals heartland) −2.15% to $167.2m, Laughlin −0.39% to $41.9m.",
+              "North Las Vegas +9.74% to $26.7m and Mesquite +7.20% to $18.4m were the only growers.",
+              "Deutsche Bank locals cut: slot revenue −3.5% to $215.7m on slot handle +1.8% to $3.5bn (hold 6.2% vs 6.5%); table revenue +7% to $53.1m.",
+              "Volume held and hold went against the house — less worrying than a volume decline, but no growth in the local customer base beyond population."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Taxable revenue",
+            "takeaway": "Taxable revenue is the better underlying gauge because baccarat is marker-heavy; cash GGR on the Strip is softer than reported win.",
+            "points": [
+              "Nevada taxes gross revenue on a cash basis: uncollected credit is not taxable until paid, and write-offs are deductible.",
+              "Most plausible reason percentage-fee collections on October revenue fell 5.27% while reported win rose 3.52%.",
+              "September taxable revenue was already −1.5% at $1,264m against a flat win number.",
+              "Collections will catch up as markers are paid, but the gap flags softer cash GGR."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "B2Tech opportunity",
+            "takeaway": "The Strip is a closed club; for B2Tech the opportunity is confined to supplying incumbents, with no greenfield B2C angle.",
+            "points": [
+              "Ownership concentrated in MGM Resorts, Caesars, Wynn, the Venetian (Apollo), Resorts World (Genting) and Fontainebleau; Hard Rock (ex-Mirage) due to reopen in 2027.",
+              "NGCB never discloses win by licensee.",
+              "Supply angle: systems, cashless, player-account and sportsbook technology under manufacturer/distributor or service-provider approvals."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Northern & rural Nevada (Washoe, Tahoe, Elko, Carson Valley)",
+        "headline": "Flat north, strong Elko/Wendover border trade: outside Clark County win was $185.4m, +2.9% (derived).",
+        "narrative": [
+          "Washoe County (Reno, Sparks, North Lake Tahoe) reported $95,626,563, up 0.30% from $95,338,210, with Reno +0.92% to $69.1m, Sparks −2.08% to $16.5m, North Lake Tahoe −6.09% to $1.7m and the balance of the county +1.44% to $8.4m. South Lake Tahoe (the Stateline casino cluster) fell 3.99% to $19.6m. The north is a drive-in, regional market dependent on Northern California and Bay Area traffic and on Reno's own employment base; it has been flat in real terms for years, and October confirms that — September had shown Washoe +0.4% with Reno −3.5%.",
+          "The rural east and the Utah border were the bright spot. Elko County rose 9.22% to $36.6m, with Wendover (which serves Salt Lake City, a market with no legal gaming in Utah) +7.30% to $24.2m and the balance of Elko +13.16% to $12.4m. Carson Valley (Carson City, Gardnerville, Minden and the rest of Douglas County excluding South Lake Tahoe) rose 4.38% to $12.5m, and the residual 'other areas' category +3.66% to $21.0m. Combined, the non-Clark areas generated ~$185.4m versus ~$180.2m a year earlier, about +2.9% (derived) — a better underlying print than the non-Strip parts of Clark County.",
+          "For an operator these markets are small, mature and locally owned (the Eldorado/Caesars legacy in Reno, Peppermill, Atlantis/Monarch, Grand Sierra, and Maverick/Peppermill in Wendover), with lower gaming-win-per-position and a customer base that skews to slots and restricted-slot taverns. They matter to the state's fiscal picture mainly through flat per-device fees and county levies rather than percentage fees, and offer little for a B2C entrant; B2B slot-system, cashless and route-operator technology is the realistic angle."
+        ],
+        "table": {
+          "note": "Northern & rural Nevada — US$m (NGCB area data)",
+          "columns": [
+            "Oct-26",
+            "Oct-25",
+            "YoY",
+            "Share of state"
+          ],
+          "rows": [
+            {
+              "label": "Washoe County total",
+              "kind": "emphasis",
+              "cells": [
+                "95.6",
+                "95.3",
+                "+0.30%",
+                "6.8%"
+              ]
+            },
+            {
+              "label": "Reno",
+              "indent": true,
+              "cells": [
+                "69.1",
+                "68.4*",
+                "+0.92%",
+                "4.9%"
+              ]
+            },
+            {
+              "label": "Sparks",
+              "indent": true,
+              "cells": [
+                "16.5",
+                "16.8*",
+                "−2.08%",
+                "1.2%"
+              ]
+            },
+            {
+              "label": "North Lake Tahoe",
+              "indent": true,
+              "cells": [
+                "1.7",
+                "1.8*",
+                "−6.09%",
+                "0.1%"
+              ]
+            },
+            {
+              "label": "Balance of Washoe",
+              "indent": true,
+              "cells": [
+                "8.4",
+                "8.3*",
+                "+1.44%",
+                "0.6%"
+              ]
+            },
+            {
+              "label": "South Lake Tahoe",
+              "kind": "emphasis",
+              "cells": [
+                "19.6",
+                "20.4",
+                "−3.99%",
+                "1.4%"
+              ]
+            },
+            {
+              "label": "Elko County total",
+              "kind": "emphasis",
+              "cells": [
+                "36.6",
+                "33.5",
+                "+9.22%",
+                "2.6%"
+              ]
+            },
+            {
+              "label": "Wendover",
+              "indent": true,
+              "cells": [
+                "24.2",
+                "22.6*",
+                "+7.30%",
+                "1.7%"
+              ]
+            },
+            {
+              "label": "Balance of Elko",
+              "indent": true,
+              "cells": [
+                "12.4",
+                "11.0*",
+                "+13.16%",
+                "0.9%"
+              ]
+            },
+            {
+              "label": "Carson Valley",
+              "kind": "emphasis",
+              "cells": [
+                "12.5",
+                "12.0",
+                "+4.38%",
+                "0.9%"
+              ]
+            },
+            {
+              "label": "Other areas",
+              "kind": "emphasis",
+              "cells": [
+                "21.0",
+                "20.3*",
+                "+3.66%",
+                "1.5%"
+              ]
+            },
+            {
+              "label": "All non-Clark areas (derived)",
+              "kind": "emphasis",
+              "cells": [
+                "185.4",
+                "181.5",
+                "+2.1%",
+                "13.3%"
+              ],
+              "footnote": "*Derived from reported YoY %. Non-Clark total = statewide less Clark County."
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Washoe and Tahoe",
+            "takeaway": "Flat north: Washoe County +0.30% to $95,626,563 from $95,338,210, confirming a market flat in real terms for years.",
+            "points": [
+              "Reno +0.92% to $69.1m, Sparks −2.08% to $16.5m, North Lake Tahoe −6.09% to $1.7m, balance of county +1.44% to $8.4m.",
+              "South Lake Tahoe (Stateline casino cluster) fell 3.99% to $19.6m.",
+              "Drive-in regional market dependent on Northern California and Bay Area traffic and Reno's own employment base.",
+              "September had shown Washoe +0.4% with Reno −3.5%."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Elko and Carson Valley",
+            "takeaway": "Rural east and Utah border were the bright spot; non-Clark areas combined ~$185.4m vs ~$180.2m, about +2.9% (derived).",
+            "points": [
+              "Elko County +9.22% to $36.6m; Wendover (serving Salt Lake City, no legal gaming in Utah) +7.30% to $24.2m; balance of Elko +13.16% to $12.4m.",
+              "Carson Valley (Carson City, Gardnerville, Minden, rest of Douglas County excluding South Lake Tahoe) +4.38% to $12.5m.",
+              "Residual 'other areas' +3.66% to $21.0m.",
+              "A better underlying print than the non-Strip parts of Clark County."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Operator relevance",
+            "takeaway": "Markets are small, mature and locally owned, offering little for a B2C entrant; B2B slot-system, cashless and route-operator technology is the realistic angle.",
+            "points": [
+              "Owners include the Eldorado/Caesars legacy in Reno, Peppermill, Atlantis/Monarch, Grand Sierra, and Maverick/Peppermill in Wendover.",
+              "Lower gaming-win-per-position; customer base skews to slots and restricted-slot taverns.",
+              "Matter to state fiscal picture mainly through flat per-device fees and county levies rather than percentage fees."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Sports betting (retail & mobile)",
+        "headline": "Best October win on record ($77.8m, +31.2%) on a 9.20% hold; mobile a record $53.1m and 72% of handle — but CYTD handle is still −2.8%.",
+        "narrative": [
+          "Nevada's race books and sports pools won $77,815,000 in October 2026, up 31.22% from $59,303,000, the second-highest monthly sports win of the post-PASPA era and the best October in state history. The NGCB reports win and win percentage, not handle; dividing one by the other gives a derived handle of ~$845.8m (+5.97%) at a 9.20% hold versus 7.43% a year earlier. Football was 61.5% of win at $47.9m (+45.2%) on $522.9m of handle (+8.2%) with a 9.16% hold, the highest October football hold since 2018; the balance came from baseball (post-season), basketball (season start), hockey and 'other'.",
+          "Channel mix is the structural story. Mobile win was a record $53,058,000 (+23.6% from $42.9m), the highest since the Board began separating mobile in January 2020, on roughly $612m of handle (+10%) at an 8.67% hold; mobile is now 72.4% of handle and 68% of win. Retail (over-the-counter and kiosk) handle fell 3.3% to ~$233.8m, although retail win jumped roughly 51% to ~$24.8m (derived) on an unusually high ~10.6% hold. Parlay cards — the printed retail product — attracted only $4.8m of handle (win $1.6m, 33.9% hold), less than half of every October from 2018 to 2022. This migration is happening inside a regime that still requires every mobile account to be opened in person at a licensed book, which caps acquisition and keeps the channel in the hands of casino-affiliated brands (Caesars Sportsbook/William Hill, BetMGM, Circa Sports, Westgate SuperBook, STN Sports, Boyd, South Point).",
+          "Over a longer horizon Nevada is a slow-growth sports market. Trailing-twelve-month win is $621.6m (+14.41%) at a 7.88% hold, but calendar-year-to-date handle is −2.8% at $6.24bn and October was the first month in 2026 outside the June/July World Cup bump to post year-on-year handle growth. The state's share of US handle keeps falling as Arizona, California-adjacent tribal and online-first states mature; win growth is coming from hold (parlays, same-game products) rather than volume. August illustrated the volatility: win fell 22.5% to $32.6m as football win collapsed 75% on an unlucky start to the season.",
+          "On tax, sports win is simply part of gross revenue subject to the 3.5/4.5/6.75% percentage fee — there is no separate sports-betting levy — so the state's take on October's $77.8m was at most ~$5.3m, before the 0.25% federal excise on handle (~$2.1m on $845.8m) and the $50 per-employee federal occupational tax. That is the lowest effective sports-betting tax burden of any sizeable US state, but the in-person registration rule, the land-based nexus (a sports pool licence attaches to a nonrestricted location) and the prohibition on stand-alone online books mean an entrant cannot monetise it without a Nevada casino partner. Betting on in-state college teams is permitted; the NGCB has shown it will prosecute unlicensed books (30 Sep 2026 indictment) and has now forced Kalshi's sports event contracts out of the state."
+        ],
+        "table": {
+          "note": "Nevada sports pools — US$m (NGCB win/hold; handle derived = win ÷ hold)",
+          "columns": [
+            "Oct-26",
+            "Oct-25",
+            "YoY"
+          ],
+          "rows": [
+            {
+              "label": "Sports pool win (GGR)",
+              "kind": "emphasis",
+              "cells": [
+                "77.8",
+                "59.3",
+                "+31.2%"
+              ]
+            },
+            {
+              "label": "Handle (derived)",
+              "indent": true,
+              "cells": [
+                "845.8",
+                "798.2*",
+                "+6.0%"
+              ]
+            },
+            {
+              "label": "Hold %",
+              "indent": true,
+              "cells": [
+                "9.20%",
+                "7.43%",
+                "+177bp"
+              ]
+            },
+            {
+              "label": "Football win",
+              "indent": true,
+              "cells": [
+                "47.9",
+                "33.0*",
+                "+45.2%"
+              ]
+            },
+            {
+              "label": "Football handle",
+              "indent": true,
+              "cells": [
+                "522.9",
+                "483.3*",
+                "+8.2%"
+              ]
+            },
+            {
+              "label": "Football hold",
+              "indent": true,
+              "cells": [
+                "9.16%",
+                "~6.83%*",
+                "+233bp"
+              ]
+            },
+            {
+              "label": "Football share of win",
+              "indent": true,
+              "cells": [
+                "61.5%",
+                "55.6%*",
+                "+5.9pt"
+              ]
+            },
+            {
+              "label": "Mobile win",
+              "kind": "emphasis",
+              "cells": [
+                "53.1",
+                "42.9",
+                "+23.6%"
+              ]
+            },
+            {
+              "label": "Mobile handle (derived)",
+              "indent": true,
+              "cells": [
+                "612.0",
+                "556.4*",
+                "+10.0%"
+              ]
+            },
+            {
+              "label": "Mobile hold",
+              "indent": true,
+              "cells": [
+                "8.67%",
+                "~7.71%*",
+                "+96bp"
+              ]
+            },
+            {
+              "label": "Mobile share of handle / of win",
+              "indent": true,
+              "cells": [
+                "72.4% / 68.2%",
+                "~69.7% / 72.3%*",
+                "+2.7pt / −4.1pt"
+              ]
+            },
+            {
+              "label": "Retail handle",
+              "indent": true,
+              "cells": [
+                "233.8",
+                "241.8*",
+                "−3.3%"
+              ]
+            },
+            {
+              "label": "Retail win (derived)",
+              "indent": true,
+              "cells": [
+                "24.8",
+                "16.4",
+                "+51%"
+              ]
+            },
+            {
+              "label": "Retail hold (derived)",
+              "indent": true,
+              "cells": [
+                "10.6%",
+                "6.8%",
+                "+380bp"
+              ]
+            },
+            {
+              "label": "Parlay-card handle / win",
+              "indent": true,
+              "cells": [
+                "4.8 / 1.6",
+                "n/a",
+                "< half of 2018–22 Octobers"
+              ]
+            },
+            {
+              "label": "Sports as % of statewide GGR",
+              "indent": true,
+              "cells": [
+                "5.57%",
+                "4.39%",
+                "+118bp"
+              ]
+            },
+            {
+              "label": "TTM win / TTM hold",
+              "indent": true,
+              "cells": [
+                "621.6 / 7.88%",
+                "543.3*",
+                "+14.4%"
+              ]
+            },
+            {
+              "label": "CYTD handle (Jan–Oct, US$bn)",
+              "indent": true,
+              "cells": [
+                "6.24",
+                "6.42*",
+                "−2.8%"
+              ]
+            },
+            {
+              "label": "Implied state percentage fee at 6.75% top tier",
+              "indent": true,
+              "cells": [
+                "≤5.3",
+                "≤4.0",
+                "—"
+              ]
+            },
+            {
+              "label": "Federal excise 0.25% of handle (est.)",
+              "indent": true,
+              "cells": [
+                "~2.1",
+                "~2.0",
+                "—"
+              ],
+              "footnote": "*Derived from reported YoY % or hold. Lifetime (to Sep-25): handle $51.2bn, win $3.05bn (Covers.com compilation of NGCB data)."
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Record October win",
+            "takeaway": "Best October win on record at $77,815,000, +31.22% from $59,303,000, on a 9.20% hold versus 7.43% a year earlier.",
+            "points": [
+              "Second-highest monthly sports win of the post-PASPA era.",
+              "NGCB reports win and win percentage, not handle; derived handle ~$845.8m (+5.97%).",
+              "Football 61.5% of win at $47.9m (+45.2%) on $522.9m handle (+8.2%), 9.16% hold — highest October football hold since 2018.",
+              "Balance from baseball (post-season), basketball (season start), hockey and 'other'."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Channel mix",
+            "takeaway": "Mobile win a record $53,058,000 (+23.6% from $42.9m), 72.4% of handle and 68% of win; channel migration is the structural story.",
+            "points": [
+              "Mobile handle roughly $612m (+10%) at 8.67% hold; highest since the Board began separating mobile in January 2020.",
+              "Retail handle −3.3% to ~$233.8m; retail win up roughly 51% to ~$24.8m (derived) on unusually high ~10.6% hold.",
+              "Parlay cards: $4.8m handle, $1.6m win, 33.9% hold — less than half of every October from 2018 to 2022.",
+              "Every mobile account must be opened in person at a licensed book, capping acquisition; channel held by Caesars Sportsbook/William Hill, BetMGM, Circa Sports, Westgate SuperBook, STN Sports, Boyd, South Point."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Longer-term trend",
+            "takeaway": "Nevada is a slow-growth sports market: CYTD handle −2.8% at $6.24bn, with win growth coming from hold rather than volume.",
+            "points": [
+              "Trailing-twelve-month win $621.6m (+14.41%) at 7.88% hold.",
+              "October was the first month in 2026 outside the June/July World Cup bump to post year-on-year handle growth.",
+              "State share of US handle keeps falling as Arizona, California-adjacent tribal and online-first states mature; hold gains from parlays and same-game products.",
+              "August volatility: win fell 22.5% to $32.6m as football win collapsed 75% on an unlucky start."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Tax and access",
+            "takeaway": "Lowest effective sports-betting tax burden of any sizeable US state, but an entrant cannot monetise it without a Nevada casino partner.",
+            "points": [
+              "Sports win is part of gross revenue under the 3.5/4.5/6.75% percentage fee; no separate levy; state take on $77.8m at most ~$5.3m.",
+              "Federal 0.25% excise on handle (~$2.1m on $845.8m) plus $50 per-employee occupational tax.",
+              "In-person registration, land-based nexus (sports pool licence attaches to a nonrestricted location) and prohibition on stand-alone online books.",
+              "Betting on in-state college teams permitted; NGCB prosecutes unlicensed books (30 Sep 2026 indictment) and has forced Kalshi's sports event contracts out of the state."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Online, interactive & prediction markets",
+        "headline": "No online casino, poker-only iGaming with one operator, in-person mobile-sports sign-up — and a regulator that has just beaten Kalshi in the Ninth Circuit.",
+        "narrative": [
+          "Nevada's 'online' market is narrow by design. Interactive gaming was authorised in 2011 and implemented through NRS 463.750–463.780 and NGC Regulation 5A, but the Commission limited it to poker; after Ultimate Poker and Real Gaming withdrew, WSOP.com (Caesars Interactive) has been the only live site, pooling liquidity with New Jersey, Delaware, Michigan and other members of the Multi-State Internet Gaming Agreement. Online slots and table games are not legal and no bill to change that has advanced; the locals operators (Station, Boyd) and the Strip have historically opposed cannibalisation of a $1.3–1.4bn-a-month floor business. There is no state lottery (constitutional prohibition since 1864) and therefore no iLottery. Daily fantasy sports has required a full Nevada gaming licence since the 2015 Attorney-General opinion that DFS constitutes gambling, so the national DFS operators do not offer paid contests in the state. [Framework stated from statute/regulation as previously known; not re-verified in this session.]",
+          "Mobile sports wagering, permitted since 2010 under Regulation 22 amendments, is the only online channel of scale: a record $53.1m of win and ~$612m of handle in October, 72.4% of all sports handle, but still only ~3.8% of total statewide GGR (derived). Accounts must be registered in person at a licensed race book or sports pool and may be funded at the cage, by debit/ACH or by e-wallet; apps are extensions of a land-based nonrestricted licence, not stand-alone licences, so the channel is controlled by Caesars/William Hill, BetMGM, Circa, Westgate, Station, Boyd and South Point. Repeated attempts to permit remote registration have failed in the Legislature.",
+          "The regulatory direction of travel in 2026 was unambiguously defensive of that perimeter. The NGCB issued a cease-and-desist to Kalshi over sports event contracts in March 2025; after a district-court injunction in Kalshi's favour, the Board took the fight to the Ninth Circuit and, per its own press-release log, issued an enforcement litigation update (1 Jun 2026), asked the court to hold Kalshi in contempt (12 Jun 2026), announced that it had shut down Kalshi's sports prediction-market business in Nevada (24 Jul 2026) and published the Ninth Circuit's ruling in Nevada's favour (28 Aug 2026). Nevada is thus the first state to have both enforced against and prevailed over CFTC-regulated sports event contracts at appellate level — a precedent other states and the industry will lean on, though further federal litigation and CFTC rule-making remain live.",
+          "For B2Tech the implications are stark: a B2C online casino or stand-alone sportsbook licence is not obtainable; poker is a one-operator market; and the mobile-sports channel can only be accessed as a platform/trading supplier to a casino licensee under manufacturer/distributor or service-provider approval. The compensating value is that Nevada licensure is the most portable suitability credential in the industry, and the state's successful defence of its perimeter removes a near-term threat (prediction markets) to the regulated sports-betting product nationally."
+        ],
+        "table": {
+          "note": "Nevada online / interactive — regulatory status",
+          "columns": [
+            "Status",
+            "Operators / scale",
+            "Key rule or event"
+          ],
+          "rows": [
+            {
+              "label": "Online casino (slots/tables)",
+              "cells": [
+                "Not legal",
+                "—",
+                "No enabling bill; incumbents opposed"
+              ]
+            },
+            {
+              "label": "Online poker (interactive gaming)",
+              "cells": [
+                "Legal since 2011/2013",
+                "1 live operator (WSOP.com/Caesars); multi-state liquidity (MSIGA)",
+                "NRS 463.750–.780; NGC Reg 5A; licence fee $500k initial / $250k annual [not re-verified]"
+              ]
+            },
+            {
+              "label": "Mobile sports wagering",
+              "cells": [
+                "Legal (since 2010)",
+                "Casino-affiliated apps only; Oct-26 win $53.1m (+23.6%), handle ~$612m (72.4% of state)",
+                "Reg 22: in-person account registration; app tied to nonrestricted sports-pool licence"
+              ]
+            },
+            {
+              "label": "Retail sports pools",
+              "cells": [
+                "Legal since 1949",
+                "~190 race/sports books statewide [unverified count]; Oct-26 handle ~$233.8m (−3.3%)",
+                "No separate sports tax; GGR in percentage-fee base"
+              ]
+            },
+            {
+              "label": "Daily fantasy sports",
+              "cells": [
+                "Requires full gaming licence",
+                "National DFS operators absent",
+                "2015 Attorney-General opinion"
+              ]
+            },
+            {
+              "label": "Prediction markets (sports event contracts)",
+              "cells": [
+                "Enforced against",
+                "Kalshi shut down in Nevada 24 Jul 2026",
+                "Ninth Circuit ruled for Nevada 28 Aug 2026"
+              ]
+            },
+            {
+              "label": "State lottery / iLottery",
+              "cells": [
+                "Prohibited",
+                "—",
+                "Nevada Constitution Art. 4 §24"
+              ]
+            },
+            {
+              "label": "Share of total GGR that is 'online' (mobile sports, derived)",
+              "cells": [
+                "~3.8%",
+                "$53.1m of $1,397.7m",
+                "—"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Narrow online framework",
+            "takeaway": "No online casino, poker-only iGaming with one operator, no iLottery, and DFS requires a full gaming licence.",
+            "points": [
+              "Interactive gaming authorised 2011 under NRS 463.750–463.780 and Regulation 5A, limited to poker; WSOP.com (Caesars Interactive) the only live site after Ultimate Poker and Real Gaming withdrew.",
+              "WSOP.com pools liquidity with New Jersey, Delaware, Michigan and other Multi-State Internet Gaming Agreement members.",
+              "Online slots and table games not legal, no bill advanced; Station, Boyd and the Strip oppose cannibalising a $1.3–1.4bn-a-month floor business.",
+              "No state lottery (constitutional prohibition since 1864); 2015 Attorney-General opinion deems DFS gambling, so national DFS operators offer no paid contests.",
+              "Framework stated from statute/regulation as previously known; not re-verified in this session."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Mobile sports channel",
+            "takeaway": "Mobile sports wagering is the only online channel of scale, yet only ~3.8% of total statewide GGR (derived).",
+            "points": [
+              "Permitted since 2010 under Regulation 22 amendments; record $53.1m win and ~$612m handle in October, 72.4% of all sports handle.",
+              "Accounts registered in person at a licensed race book or sports pool; funded at cage, by debit/ACH or e-wallet.",
+              "Apps are extensions of a land-based nonrestricted licence, controlled by Caesars/William Hill, BetMGM, Circa, Westgate, Station, Boyd and South Point.",
+              "Repeated attempts to permit remote registration have failed in the Legislature."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Kalshi enforcement",
+            "takeaway": "Nevada is the first state to enforce against and prevail over CFTC-regulated sports event contracts at appellate level.",
+            "points": [
+              "NGCB cease-and-desist to Kalshi March 2025; district-court injunction favoured Kalshi; Board took the fight to the Ninth Circuit.",
+              "Enforcement litigation update 1 Jun 2026; contempt motion 12 Jun 2026; Kalshi's Nevada sports prediction-market business shut 24 Jul 2026; Ninth Circuit ruling for Nevada 28 Aug 2026.",
+              "A precedent other states and the industry will lean on, though further federal litigation and CFTC rule-making remain live."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "B2Tech implications",
+            "takeaway": "B2C online casino or stand-alone sportsbook licence is not obtainable; access only as a platform/trading supplier to a casino licensee.",
+            "points": [
+              "Poker is a one-operator market; mobile-sports access via manufacturer/distributor or service-provider approval.",
+              "Nevada licensure is the most portable suitability credential in the industry.",
+              "Successful perimeter defence removes a near-term threat (prediction markets) to the regulated sports-betting product nationally."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Licensing & tax regime",
+        "headline": "GGR-taxed at a 6.75% top tier with no sports surcharge; uncapped, suitability-based licensing under NRS 463; collections −5.27% in November on cash-basis timing.",
+        "narrative": [
+          "Nevada's framework is the Gaming Control Act (NRS Chapter 463) and the Regulations of the Nevada Gaming Commission. The Nevada Gaming Control Board — three full-time, governor-appointed members with Investigations, Audit, Enforcement, Tax & Licence and Technology divisions — investigates applicants, audits and collects taxes, and brings disciplinary complaints; the five-member, part-time Nevada Gaming Commission grants, conditions and revokes licences and adopts regulations on the Board's recommendation. Licensing is not capped by number or geography: any applicant who proves suitability (character, integrity, source of funds, business probity) at its own investigative cost can be licensed. The principal licence classes are nonrestricted (16 or more slot machines, or any table game, race book or sports pool — 453 such licensees reported in October), restricted (15 or fewer slots incidental to a primary business such as a bar or grocery; roughly 2,000 locations [unverified]), slot route operator, manufacturer and distributor (mandatory for anyone supplying gaming devices or systems), interactive gaming operator/service provider, information service, and associated-equipment approvals, plus findings of suitability for key employees and for holders of more than 5% (public) or any (private) equity. The Board posts Group I/Group II revenue thresholds annually (Notice 2026-59) which determine the depth of financial reporting and internal-control obligations; revised Minimum Internal Control Standards were adopted this autumn (Notice 2026-56). The Board also completed a licensing-modernisation initiative in June 2026 aimed at shortening investigation timelines.",
+          "The tax base is gross gaming revenue ('gross revenue' = win less certain deductions, recognised on a cash basis), not stakes. The state percentage fee under NRS 463.370 is tiered monthly: 3.5% on the first $50,000, 4.5% on the next $84,000 and 6.75% on everything above $134,000 — in practice 6.75% for any casino of size. Sports pools and interactive gaming pay the same percentage fee; there is no product-specific rate. On top sit flat fees: an annual state slot tax of $250 per machine (NRS 463.385, $2 of which funds problem-gambling programmes), quarterly and annual fees per table game on a sliding scale (NRS 463.380/.383), quarterly per-machine fees for restricted licensees (NRS 463.373), county and municipal licence fees, the 9% Live Entertainment Tax on admission charges (NRS 368A), and federally the 0.25% excise on sports handle plus the $50 per-employee occupational tax. Economic-development transferable tax credits (film, Tesla-type abatements) can be applied against percentage fees — $1.82m FYTD. [Statutory rates stated from NRS as previously known; not re-verified in this session.]",
+          "The October release shows the tax line moving the opposite way to win. The state collected $79.3m in percentage fees in November 2026 on October taxable revenue, down 5.27% from $83.7m; October collections (on September revenue) were $81.1m, −6.77%; fiscal-year-to-date (Jul–Nov) collections are $417.2m, −3.17% versus $430.9m, having been −2.67% through October. Collections equal 5.67% of October win versus 6.20% a year earlier. The gap is explained by (i) cash-basis taxation — baccarat marker play on the Strip generates reported win but not taxable revenue until collected, and uncollected markers are deductible; (ii) deductions for progressive-jackpot contributions and other allowable items; and (iii) the timing cut-off (collections are reported through roughly the 20th of the month). September taxable revenue was $1,264m, −1.5%, against flat win. The signal for the Legislature is that the General Fund's single largest own-source revenue is flat-to-down in nominal terms even as headline GGR grows ~2%, which historically prompts scrutiny of deductions and fees rather than rate rises.",
+          "For an operator the arithmetic is favourable but entry is slow and expensive: a 6.75% GGR rate, no stake tax, no sports surcharge and no licence caps, set against a 12–18 month suitability investigation with six-figure investigative deposits for a full nonrestricted or manufacturer licence [estimate], personal licensing of principals, and continuous compliance obligations (MICS, Title 31 AML, Reg 5 and 6 reporting). Nevada's take is sharply below New Jersey, Pennsylvania or New York for online and sports product — but the product set the low rate attaches to is the retail casino floor."
+        ],
+        "table": {
+          "note": "Nevada licensing & tax — fees and rates",
+          "columns": [
+            "Base / scope",
+            "Rate or fee",
+            "Source / note"
+          ],
+          "rows": [
+            {
+              "label": "Regulator",
+              "cells": [
+                "NGCB (3 full-time) recommends; NGC (5 part-time) decides",
+                "—",
+                "NRS 463"
+              ]
+            },
+            {
+              "label": "Nonrestricted gaming licence",
+              "cells": [
+                "16+ slots or any table game / race book / sports pool; no cap",
+                "Investigative costs borne by applicant; flat fees below",
+                "NRS 463.160 et seq.; 453 licensees reporting Oct-26"
+              ]
+            },
+            {
+              "label": "Restricted licence",
+              "cells": [
+                "≤15 slots incidental to primary business",
+                "Quarterly per-machine fee (NRS 463.373)",
+                "~2,000 locations [unverified]"
+              ]
+            },
+            {
+              "label": "Manufacturer / distributor / service provider",
+              "cells": [
+                "Required to supply devices, systems, platforms",
+                "Investigation at applicant cost; annual fees",
+                "NRS 463.650; NGC Reg 14"
+              ]
+            },
+            {
+              "label": "Interactive gaming (poker) licence",
+              "cells": [
+                "Operator / service provider",
+                "$500,000 initial; $250,000 annual renewal [not re-verified]",
+                "NRS 463.765; Reg 5A"
+              ]
+            },
+            {
+              "label": "State percentage fee (GGR)",
+              "kind": "emphasis",
+              "cells": [
+                "Monthly gross revenue, cash basis",
+                "3.5% ≤$50k; 4.5% $50k–$134k; 6.75% >$134k",
+                "NRS 463.370; applies to slots, tables, sports, interactive"
+              ]
+            },
+            {
+              "label": "Annual slot tax",
+              "cells": [
+                "Per machine",
+                "$250 / machine / yr ($2 to problem gambling)",
+                "NRS 463.385 / 463.320 [not re-verified]"
+              ]
+            },
+            {
+              "label": "Game fees",
+              "cells": [
+                "Per table game, quarterly + annual, sliding scale",
+                "n/a (scale)",
+                "NRS 463.380 / 463.383"
+              ]
+            },
+            {
+              "label": "Live Entertainment Tax",
+              "cells": [
+                "Admission charge to live entertainment",
+                "9%",
+                "NRS 368A"
+              ]
+            },
+            {
+              "label": "Federal excise on sports wagers",
+              "cells": [
+                "Handle",
+                "0.25% + $50 / yr per employee",
+                "IRC §4401 / §4411"
+              ]
+            },
+            {
+              "label": "Separate sports-betting or online tax",
+              "cells": [
+                "—",
+                "None",
+                "Falls within percentage fee"
+              ]
+            },
+            {
+              "label": "Percentage-fee collections, Nov-26 (on Oct GGR)",
+              "kind": "emphasis",
+              "cells": [
+                "$79.3m",
+                "−5.27% YoY",
+                "NGCB release"
+              ]
+            },
+            {
+              "label": "Percentage-fee collections, FYTD Jul–Nov",
+              "cells": [
+                "$417.2m (ex $1.82m transferable credits)",
+                "−3.17% YoY",
+                "NGCB release"
+              ]
+            },
+            {
+              "label": "Collections / reported win",
+              "cells": [
+                "5.67% (Oct-26) vs 6.20% (Oct-25)",
+                "−53bp",
+                "Derived; cash-basis timing"
+              ]
+            },
+            {
+              "label": "Taxable gaming revenue (Sep-26)",
+              "cells": [
+                "$1,264.0m",
+                "−1.5% YoY",
+                "NGCB; vs win −0.05%"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Regulators and licensing",
+            "takeaway": "Uncapped, suitability-based licensing under NRS 463: any applicant proving suitability at its own investigative cost can be licensed.",
+            "points": [
+              "Three-member full-time NGCB (Investigations, Audit, Enforcement, Tax & Licence, Technology) investigates, audits, collects taxes; five-member part-time Commission grants, conditions, revokes licences and adopts regulations.",
+              "Nonrestricted licences (16+ slots or any table game, race book or sports pool): 453 licensees in October; restricted (15 or fewer slots): roughly 2,000 locations [unverified].",
+              "Other classes: slot route operator, manufacturer and distributor (mandatory for device/system suppliers), interactive operator/service provider, information service, associated-equipment approvals.",
+              "Findings of suitability for key employees and holders of more than 5% (public) or any (private) equity.",
+              "Group I/II thresholds posted annually (Notice 2026-59); revised MICS adopted this autumn (Notice 2026-56); licensing-modernisation initiative completed June 2026."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Tax structure",
+            "takeaway": "GGR-taxed on a cash basis at a 6.75% top tier with no product-specific rate for sports or interactive.",
+            "points": [
+              "NRS 463.370 percentage fee: 3.5% on first $50,000, 4.5% on next $84,000, 6.75% above $134,000 monthly — in practice 6.75% for any casino of size.",
+              "Flat fees: $250 annual state slot tax per machine (NRS 463.385, $2 to problem gambling), table-game fees (NRS 463.380/.383), restricted per-machine fees (NRS 463.373), county and municipal fees.",
+              "9% Live Entertainment Tax on admissions (NRS 368A); federal 0.25% excise on sports handle plus $50 per-employee occupational tax.",
+              "Transferable economic-development tax credits (film, Tesla-type) applied against percentage fees — $1.82m FYTD.",
+              "Statutory rates stated from NRS as previously known; not re-verified in this session."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Collections trend",
+            "takeaway": "Percentage-fee collections −5.27% to $79.3m in November 2026 on October revenue, moving the opposite way to win.",
+            "points": [
+              "October collections (on September revenue) $81.1m, −6.77%; FYTD (Jul–Nov) $417.2m, −3.17% versus $430.9m, having been −2.67% through October.",
+              "Collections equal 5.67% of October win versus 6.20% a year earlier.",
+              "Gap explained by cash-basis taxation of Strip baccarat markers (uncollected markers deductible), progressive-jackpot and other deductions, and the roughly 20th-of-month cut-off.",
+              "September taxable revenue $1,264m, −1.5%, against flat win.",
+              "General Fund's largest own-source revenue is flat-to-down nominally while headline GGR grows ~2%, which historically prompts scrutiny of deductions and fees rather than rate rises."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Operator arithmetic",
+            "takeaway": "Favourable arithmetic but slow, expensive entry: a 12–18 month suitability investigation with six-figure investigative deposits [estimate].",
+            "points": [
+              "6.75% GGR rate, no stake tax, no sports surcharge, no licence caps.",
+              "Personal licensing of principals; continuous compliance (MICS, Title 31 AML, Reg 5 and 6 reporting).",
+              "Take sharply below New Jersey, Pennsylvania or New York for online and sports product — but the low rate attaches to the retail casino floor."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Payments, responsible gambling, advertising & enforcement",
+        "headline": "Cash-and-credit floor economy adopting cashless; principle-based RG and advertising rules; an enforcement posture that is the most aggressive in the US on unlicensed and quasi-licensed product.",
+        "narrative": [
+          "Payments in Nevada are a land-based story. The floor runs on cash, ticket-in/ticket-out and casino credit: markers are legally enforceable instruments (NRS 463.368), and credit play is the backbone of Strip baccarat — which is exactly why reported win and taxable revenue diverge in high-roller months. Cashless wagering has been permitted since the Commission amended Regulations 5.225 and 14 in 2020 to allow wagering accounts funded by debit card, ACH and e-wallets without the earlier in-person funding requirement; Resorts World launched the first fully cashless resort in 2021 and Boyd, Station, MGM and Caesars have since rolled out wallet products, but adoption is still a minority of handle and the Board's revised MICS (Notice 2026-56) tighten controls around account-based play. Mobile sports accounts are funded at the cage, by debit/ACH or by e-wallet; credit-card funding is generally not offered. There are no statutory deposit, loss or stake limits for casino or sports play; affordability is left to licensee programmes and Title 31/AML thresholds. [Payment-rule details stated as previously known; not re-verified in this session.]",
+          "Responsible gambling is regulated by principle rather than prescription. NGC Regulation 5.170 requires every nonrestricted licensee to run an RG programme covering employee training, signage, the 1-800-GAMBLER helpline on advertising and the ability for wagering-account holders to set limits and self-exclude; $2 of the $250 annual slot tax is appropriated to the Revolving Account for the Prevention and Treatment of Problem Gambling (roughly $0.3–0.4m a year on ~160,000–180,000 machines [estimate]); the minimum age is 21. Nevada does not operate a regulator-run statewide casino self-exclusion register comparable to New Jersey or Pennsylvania; exclusion is licensee-level, and the Board's List of Excluded Persons is a cheating/organised-crime instrument, not an RG tool. Advertising is not governed by a detailed code: there are no bonus or inducement bans, no broadcast restrictions, and no mandated promotional-term rules beyond general consumer-protection and the Regulation 5.011 'unsuitable methods of operation' standard, which the Board uses case-by-case. Compared with the UK or Spain this is a light-touch regime; compared with other US states it is average.",
+          "Enforcement is where Nevada differentiates. The 2026 press-release log shows the Board shutting down Kalshi's sports event contracts (24 Jul), winning at the Ninth Circuit (28 Aug), announcing a federal indictment of an alleged illegal bookmaker and money-launderer (30 Sep), adopting revised MICS, and convening a Commission hearing on further regulation amendments on 2 Dec 2026 (Notice 2026-62). Disciplinary complaints against major licensees for AML failures and unsuitable associations (the Resorts World and Wynn matters of 2024–25) carried eight-figure fines and executive findings of unsuitability. The practical implication for a prospective B2B entrant is that compliance infrastructure — AML, source-of-funds, cashless-account controls, RG tooling — is a licensing prerequisite and a sales differentiator with incumbents, not an after-thought."
+        ],
+        "table": {
+          "note": "Nevada payments, RG & advertising — rules snapshot",
+          "columns": [
+            "Rule / status",
+            "Detail",
+            "Source"
+          ],
+          "rows": [
+            {
+              "label": "Cash / TITO / casino credit",
+              "cells": [
+                "Permitted; markers enforceable",
+                "Central to Strip baccarat; cash-basis taxation",
+                "NRS 463.368"
+              ]
+            },
+            {
+              "label": "Cashless wagering accounts",
+              "cells": [
+                "Permitted since 2020",
+                "Debit/ACH/e-wallet funding; live at Resorts World, Boyd, Station, MGM, Caesars [not re-verified]",
+                "NGC Regs 5.225 & 14; MICS (Notice 2026-56)"
+              ]
+            },
+            {
+              "label": "Mobile sports account funding",
+              "cells": [
+                "Cage cash, debit/ACH, e-wallet",
+                "In-person registration required",
+                "NGC Reg 22"
+              ]
+            },
+            {
+              "label": "Deposit / stake / loss limits",
+              "cells": [
+                "None statutory",
+                "Licensee self-limit tools for wagering accounts",
+                "Reg 5.225 / 5.170"
+              ]
+            },
+            {
+              "label": "Minimum age",
+              "cells": [
+                "21",
+                "—",
+                "NRS 463.350"
+              ]
+            },
+            {
+              "label": "Self-exclusion",
+              "cells": [
+                "Licensee-level; no statewide RG register",
+                "Board 'Excluded Persons' list is a cheating/OC tool",
+                "Reg 5.170 / Reg 28 [not re-verified]"
+              ]
+            },
+            {
+              "label": "Problem-gambling funding",
+              "cells": [
+                "$2 per slot per year from slot tax",
+                "≈$0.3–0.4m/yr [estimate]",
+                "NRS 463.320 [not re-verified]"
+              ]
+            },
+            {
+              "label": "Advertising",
+              "cells": [
+                "No prescriptive code; RG message required",
+                "No bonus/inducement bans; case-by-case under 'unsuitable methods'",
+                "Reg 5.170 / 5.011"
+              ]
+            },
+            {
+              "label": "AML",
+              "cells": [
+                "Casinos are Title 31 financial institutions",
+                "SARs/CTRs; revised MICS 2026",
+                "31 CFR 1021; Notice 2026-56"
+              ]
+            },
+            {
+              "label": "Enforcement, 2026",
+              "cells": [
+                "Kalshi shut down (24 Jul); Ninth Circuit win (28 Aug); illegal-bookmaking indictment (30 Sep)",
+                "Regulation-amendment hearing 2 Dec 2026",
+                "NGCB press-release log; Notice 2026-62"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Payments and cashless",
+            "takeaway": "A cash-and-credit floor economy adopting cashless, with no statutory deposit, loss or stake limits.",
+            "points": [
+              "Floor runs on cash, ticket-in/ticket-out and casino credit; markers legally enforceable (NRS 463.368) and the backbone of Strip baccarat, explaining win/taxable divergence.",
+              "Cashless permitted since 2020 amendments to Regulations 5.225 and 14 allowing debit, ACH and e-wallet funding without in-person funding.",
+              "Resorts World launched the first fully cashless resort in 2021; Boyd, Station, MGM and Caesars have wallets, but adoption is a minority of handle; revised MICS (Notice 2026-56) tighten controls.",
+              "Mobile sports accounts funded at cage, debit/ACH or e-wallet; credit-card funding generally not offered; affordability left to licensee programmes and Title 31/AML thresholds.",
+              "Payment-rule details stated as previously known; not re-verified in this session."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Responsible gambling",
+            "takeaway": "RG is regulated by principle rather than prescription, with no regulator-run statewide casino self-exclusion register.",
+            "points": [
+              "Regulation 5.170 requires every nonrestricted licensee to run an RG programme: training, signage, 1-800-GAMBLER on advertising, account limits and self-exclusion.",
+              "$2 of the $250 annual slot tax funds problem-gambling prevention and treatment — roughly $0.3–0.4m a year on ~160,000–180,000 machines [estimate]; minimum age 21.",
+              "Exclusion is licensee-level; the Board's List of Excluded Persons is a cheating/organised-crime instrument, not an RG tool."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Advertising",
+            "takeaway": "No detailed advertising code: light-touch versus the UK or Spain, average compared with other US states.",
+            "points": [
+              "No bonus or inducement bans, no broadcast restrictions, no mandated promotional-term rules.",
+              "Only general consumer-protection and the Regulation 5.011 'unsuitable methods of operation' standard, applied case-by-case."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Enforcement posture",
+            "takeaway": "Enforcement is the most aggressive in the US on unlicensed and quasi-licensed product; compliance infrastructure is a licensing prerequisite and sales differentiator.",
+            "points": [
+              "2026 log: Kalshi sports event contracts shut down (24 Jul), Ninth Circuit win (28 Aug), federal indictment of alleged illegal bookmaker and money-launderer (30 Sep), revised MICS.",
+              "Commission hearing on further regulation amendments 2 Dec 2026 (Notice 2026-62).",
+              "Resorts World and Wynn matters of 2024–25 (AML failures, unsuitable associations) carried eight-figure fines and executive findings of unsuitability.",
+              "For a B2B entrant, AML, source-of-funds, cashless-account controls and RG tooling are not an after-thought."
+            ],
+            "quote": null
+          }
+        ]
+      }
+    ],
     "highlights": [
       {
-        "text": "Lowest casino tax in the US — 6.75% of GGR above $134,000/month under NRS 463.370, applied uniformly to slots, tables, retail and mobile sports and interactive poker, with no handle tax at state level and nominal licence fees ($500k/$250k interactive, $1,000 manufacturer). FY2025 all-in gaming taxes and fees were 10.2% of gaming revenue versus 20–51% effective burdens in most US online states.",
+        "text": "Lowest headline GGR tax of any major US gaming state — 6.75% top tier on gross revenue, no sports-betting surcharge, no stake tax — against a $15–16bn annual GGR base; October's $77.8m sports win carried at most ~$5.3m of state fee.",
         "tag": "structural"
       },
       {
-        "text": "Scale and resilience — a $16.2bn trailing-12-month GGR market (+2.3%), record $15.8bn in CY2025, 68 consecutive $1bn+ months, 2,996 licences and 149,000 slot devices. October's Strip +7.3% and convention attendance +11.5% show the destination engine still responds when the calendar co-operates.",
+        "text": "Regulator has decisively defended the licensed perimeter: Kalshi's sports event contracts shut down in Nevada (24 Jul 2026) and the Ninth Circuit ruled for the state (28 Aug 2026) — reducing the prediction-market threat to regulated sports betting and raising the value of a Nevada licence as a credential.",
         "tag": "structural"
       },
       {
-        "text": "Regulatory perimeter protection — the NGCB's unanimous Ninth Circuit win (28 Aug 2026) over Kalshi/Crypto.com/Robinhood, the July 2026 stipulation shutting Kalshi's Nevada sports contracts, and SB 256's disgorgement and felony penalties give licensed sportsbooks and casinos state-enforced protection from prediction-market and sweepstakes leakage that Third-Circuit states lack.",
+        "text": "Mobile sports is scaling inside the retail regime — record $53.1m win (+23.6%), ~72% of handle, 8.67% hold — creating demand among casino-affiliated books for platform, trading and risk technology that only licensed suppliers can provide.",
         "tag": "structural"
       },
       {
-        "text": "Cashless and wagering-account modernisation — Reg 5.225 amendments (2025–26) widening deposit/withdrawal methods, non-gaming use of account balances and reported remote account set-up create a supplier opportunity in wallets, KYC and loyalty integration across 456 nonrestricted and 2,072 restricted locations.",
-        "tag": "early"
-      },
-      {
-        "text": "High-end table and baccarat demand — Strip baccarat $221.1m in October (+90.6%) and $1.64bn over 12 months (+11.7%), with SB 459 opening private salons to all players, supports premium table systems, credit/marker tooling and ETG product.",
-        "tag": "mixed"
-      },
-      {
-        "text": "Easier Q4 comparisons and a firmer convention calendar — Q4-25 statewide revenue was flat and December 2025 Strip win fell 6.1%, so November–December 2026 (F1, NFR, holiday period) face low bars; sell-side expects a record calendar-2026 for Las Vegas if trends hold.",
+        "text": "Strip high-end play is back: baccarat win +90.6% to $221.1m (21.2% hold), Elko/Wendover +9.2%, visitation +1.3% with convention recovery and ADR +2.1% — positive for premium-segment and non-gaming spend into 2027 (Hard Rock reopening, F1, Sphere).",
         "tag": "one-off"
+      },
+      {
+        "text": "Uncapped, suitability-based licensing with no local-ownership, server-location or operator-count limits; the Board's June 2026 modernisation initiative targets faster investigations.",
+        "tag": "structural"
+      },
+      {
+        "text": "Cashless adoption and revised MICS create a replacement cycle in payments, player-account and compliance systems across 453 nonrestricted and ~2,000 restricted locations [count unverified].",
+        "tag": "early"
       }
     ],
     "lowlights": [
       {
-        "text": "The October beat is hold, not demand: ex-baccarat the state was ~-5% and the Strip ~-8%; slots fell 3.3% (penny -21%), blackjack -33.8%, Downtown -8.2%; taxable revenue -1.64% and November percentage-fee collections -5.27% (FYTD -3.17%). Underlying growth is 0–3% and volatile month to month.",
+        "text": "Growth quality is poor: ex-baccarat the Strip was ~−8% (derived), Strip slots −2.55%, Downtown −8.24%, Boulder Strip −4.75%, locals slot revenue −3.5% — the headline +3.52% rests on a hold spike that will mean-revert.",
+        "tag": "mixed"
+      },
+      {
+        "text": "The online channel is effectively closed to new entrants: no iCasino, single-operator poker, DFS requires a full licence, mobile sports tied to a land-based book with in-person registration — B2C entry is not a realistic option in the 1–2 year horizon.",
         "tag": "structural"
       },
       {
-        "text": "No online casino and no remote sportsbook registration — NRS 463.750 limits interactive gaming to poker, mobile accounts must be opened in person at a partner casino, and FanDuel/DraftKings are unlicensed. Neither constraint moved in the 2025 regular or special session; digital TAM is capped at ~$0.6bn sports GGR plus a sub-scale poker pool.",
-        "tag": "structural"
-      },
-      {
-        "text": "Profitability outside the top Strip tier is thin — FY2025 statewide net income fell 34.8% to $1.70bn; Strip net income -81.2% to $154m; South Lake Tahoe lost $50.1m; gaming is only 36% of resort revenue. Operators are managing costs, not expanding capacity, which limits B2B spend.",
-        "tag": "structural"
-      },
-      {
-        "text": "Visitation and air-capacity risk — 2025 visitation fell 7.5% to 38.5m (lowest since 2021), international -4.8%, airport passengers -5% in October after Spirit's exit; YTD 2026 visitors flat. Canadian and international softness and macro pressure on the value visitor are unresolved.",
+        "text": "Tax collections are falling while win rises (−5.27% in November; FYTD −3.17%; collections/win 5.67% vs 6.20%) — cash-basis marker timing today, but a flat General Fund line historically invites legislative scrutiny of deductions and fees in the 2027 session.",
         "tag": "watch"
       },
       {
-        "text": "Political transition — Democratic governor-elect Ford and an Assembly supermajority take office in January; although Ford pledged no tax increases and a two-thirds vote is required, luxury-tax, labour (right-to-work repeal) and budget pressures (SNAP cost-shift) create 2027 session risk, and the gaming rate debate (Hill's primary campaign) has been normalised.",
-        "tag": "governance"
+        "text": "Sports handle is structurally stagnant (CYTD −2.8% to $6.24bn; October was the first non-World-Cup month of 2026 with handle growth) as neighbouring states and online-first markets mature; win growth is hold-driven and volatile (August win −22.5%).",
+        "tag": "structural"
       },
       {
-        "text": "Federal tax and legal overhangs — the 90% cap on gambling-loss deductions (if not reversed) penalises high-volume and professional players who drive Nevada baccarat and poker; a Supreme Court resolution of the Ninth/Third Circuit split could still go against state regulators in 2027.",
-        "tag": "watch"
+        "text": "Entry cost and time: full suitability investigations of the company and its principals, 12–18 months and six-figure deposits for manufacturer/nonrestricted licences [estimate], continuous MICS/AML obligations, and an enforcement record of eight-figure fines and executive unsuitability findings.",
+        "tag": "structural"
       },
       {
-        "text": "Suitability and foreign-gaming exposure — Nevada licensees are accountable for conduct in every jurisdiction they operate in (Reg 5.011/NRS 463.720) and the NGCB has warned that participation in sports-event contracts elsewhere can jeopardise a Nevada licence; groups active in grey or prediction markets face a binary licensing risk.",
+        "text": "Data opacity: the NGCB publishes no licensee-level win or market shares (NRS confidentiality) and the October ARR PDF and statewide slot/table split were not obtained in this session — modelling must rely on area data and sell-side cuts.",
         "tag": "governance"
       }
     ],
     "forecast": {
-      "intro": "There is no formal regulator or state guidance for gaming win; the relevant official forecast is the Nevada Economic Forum's November 2026 General Fund projection, which assumes gaming percentage-fee revenue is flat across the FY2028-29 biennium (14.8% of $13.43bn). The October release moves the twelve-month run-rate from $16.11bn (to Sep-26) to $16.16bn (to Oct-26, +2.32%) with the Strip at $9.04bn (+1.92%), but November percentage-fee collections of $79.3m (-5.27%) and FYTD collections of $417.2m (-3.17%) show the tax take lagging win because of credit-play timing and a weaker slot base. The bridge from the prior run-rate to our view is driven by the Strip (baccarat hold and conventions) and offset by locals/Downtown softness; the regulatory bridge is driven by the Ninth Circuit ruling, the governor transition and incremental cashless rules rather than by any tax or licensing change.",
+      "intro": "Nevada issues no guidance; the bridge is the fiscal-year run-rate. Statewide FYTD win growth moved from +1.67% (Jul–Sep) to +2.15% (Jul–Oct) entirely on the Las Vegas Strip, where baccarat win nearly doubled at a 21.2% hold while slots and the locals market softened; percentage-fee collections moved the other way, from −2.67% (Jul–Oct) to −3.17% (Jul–Nov) as marker-heavy Strip win lagged into taxable revenue. Sports win hold jumped from 7.43% to 9.20% on football, lifting sports to 5.57% of GGR. On the rules side nothing moved on tax, while the regulatory perimeter hardened (Kalshi shutdown and Ninth Circuit win, revised MICS, 2 Dec 2026 regulation hearing).",
       "bridge": [
         {
-          "title": "12M statewide GGR run-rate (to Oct-26)",
-          "value": "$16.16bn",
-          "change": "+2.32% YoY; vs $15.80bn CY2025 record"
+          "title": "FYTD statewide win growth (Jul–Sep → Jul–Oct)",
+          "value": "+2.15%",
+          "change": "+48bp, all from Strip baccarat"
         },
         {
-          "title": "Strip contribution (12M)",
-          "value": "$9.04bn",
-          "change": "+1.92%; baccarat +11.7% = essentially all Strip growth"
-        },
-        {
-          "title": "FYTD percentage-fee collections (Jul–Nov 26)",
+          "title": "FYTD percentage-fee collections (Jul–Oct → Jul–Nov)",
           "value": "$417.2m",
-          "change": "-3.17% YoY; Nov -5.27% on Oct taxable revenue -1.64%"
+          "change": "−2.67% → −3.17%"
         },
         {
-          "title": "Analyst estimate: CY2026 statewide GGR",
-          "value": "≈$16.1–16.3bn (est.)",
-          "change": "+2–3% vs CY2025; Q4 comps easy (Q4-25 flat, Dec-25 Strip -6.1%)"
+          "title": "Strip baccarat win, October (YoY)",
+          "value": "$221.1m",
+          "change": "+90.6%; hold 21.2% (+258bp)"
+        },
+        {
+          "title": "Sports hold, October (YoY)",
+          "value": "9.20%",
+          "change": "+177bp; win +31.2% on handle +6.0%"
         }
       ],
-      "view": "**Market:** We expect calendar-2026 Nevada GGR of roughly $16.1–16.3bn (+2–3%, analyst estimate), a sixth consecutive record driven by Strip baccarat and a stronger convention calendar, with slots flat-to-down and Downtown/locals flat; 2027 growth of 1–3% with downside if international air capacity and the Canadian market do not recover and if the federal loss-deduction cap bites high-end play. Monthly Strip prints will keep swinging ±5–8% on table hold. **Tax:** the 6.75% rate stays through the 2027 session — a no-new-taxes governor, a two-thirds hurdle and the industry's lobbying weight make a change improbable before 2029, but the Economic Forum's flat gaming-tax assumption and a luxury-services tax debate mean the issue is now politically live; the effective state take should stay ~6.2% of taxable revenue and ~10% of gaming revenue all-in. **Licensing/online:** no iGaming and no remote sportsbook registration in the 12–24 month window; expect incremental Reg 5.225/Reg 14 modernisation (remote wagering accounts, broader funding methods, cloud/service-provider deregulation) and continued tightening of the illegal-gaming perimeter. **Enforcement:** the NGCB's prediction-market position is now backed by the Ninth Circuit; a Supreme Court petition in 2027 is the swing factor — a reversal would reopen the Nevada sports market to CFTC-regulated exchanges, an affirmance would entrench the licensed-book model nationally. **Leverage/credit direction:** operator balance sheets face thin Strip margins (FY2025 Strip net income $154m) and rising labour costs; expect consolidation rather than greenfield capacity, with the Hard Rock (ex-Mirage) reopening the only major Strip addition in sight.",
+      "view": "**Market.** We model FY2027 (Jul 2026–Jun 2027) statewide win of roughly $16.1–16.4bn, +1–3% on an estimated ~$15.9bn FY2026 base [both estimates: FY2026 built from $13,315m through April plus ~$1.3bn/month for May–June], with the Strip mid-single-digit on baccarat, F1/Sphere/convention calendar and the 2027 Hard Rock reopening, the locals and Downtown markets flat-to-down 2%, and the north flat. Baccarat hold will normalise toward 13–15%, so the Strip's year-on-year print should fade sharply from Q1 2027. **Sports:** win +8–12% in FY2027 at a 7.5–8.5% hold with handle flat-to-+2%; mobile reaches 75% of handle by end-2027 absent remote registration. **Tax:** no rate change in FY2027; collections track taxable revenue −1% to +2% as markers are collected, with the 2027 Legislature (Feb–Jun) the venue for any fee or deduction review — we see rate rises as unlikely (the industry is the state's largest employer and lobby) but a revisit of transferable credits and per-device fees as possible. **Rules:** online casino remains off the table before 2029 at the earliest; remote registration for mobile sports has a sub-30% chance of passing in 2027 [judgement]; prediction markets stay excluded from Nevada pending federal litigation; AML/MICS and cashless-account controls tighten further. **Leverage/direction for an entrant:** the market is stable, low-taxed and closed to B2C online; value accrues to B2B suppliers with Nevada licensure and compliance depth.",
       "watch": [
-        "November 2026 NGCB release (due ~30 Dec 2026): F1 weekend and NFR; whether baccarat hold normalises and whether slot win turns positive against a -1.6% Nov-25 comp.",
-        "Supreme Court certiorari activity on the Kalshi/Nevada (Ninth Circuit No. 25-7516) vs New Jersey (Third Circuit) split, and any CFTC rulemaking on sports-event contracts.",
-        "Governor-elect Ford's January 2027 budget and the 84th session (from 1 Feb 2027): luxury-services tax, right-to-work repeal, any gaming-fee or LET amendments, and bills on remote sportsbook registration or iGaming (none filed to date).",
-        "Nevada Gaming Commission final action and effective dates on Reg 5.225/5.240/5.242 amendments (wagering-account funding methods, remote account set-up) — verify against NGC minutes.",
-        "Federal: outcome of the Titus/Digital Asset Tax Certainty Act effort to restore the 100% gambling-loss deduction before the 90% cap takes effect.",
-        "LVCVA monthly data: international and Canadian visitation, Harry Reid passenger counts post-Spirit, 2027 convention calendar; and the NGCB 2026 Gaming Abstract (June 2027) for Strip margin trends.",
-        "NGCB leadership continuity (Chair Dreitzer) and the Commission's posture on foreign-gaming compliance for licensees active in prediction markets outside Nevada."
+        "NGCB November 2026 release (late Dec 2026): whether Strip baccarat hold normalises and whether non-Strip Clark County stabilises; F1 Las Vegas Grand Prix (Nov) comparison.",
+        "Percentage-fee collections for December/January and the gap to reported win — a persistent collections/win ratio below ~6% signals marker-collection stress at the high end.",
+        "Outcome of the 2 Dec 2026 Nevada Gaming Commission hearing on regulation amendments (Notice 2026-62) and implementation of revised MICS (Notice 2026-56), including any cashless/wagering-account changes.",
+        "2027 Nevada Legislature bill drafts (pre-filing from Dec 2026): remote mobile-sports registration, online gaming, problem-gambling funding, fee/deduction changes, and any response to softer General Fund gaming revenue.",
+        "Federal prediction-market developments — Kalshi/CFTC litigation and rule-making — and whether other states follow Nevada's Ninth Circuit precedent.",
+        "FY2026 Nevada Gaming Abstract (June 2027) for the full-year gaming/non-gaming split, licensee counts by revenue band and Strip margin trends; LVCVA monthly visitation and convention attendance.",
+        "Hard Rock Las Vegas (ex-Mirage) 2027 reopening, Fontainebleau ramp and Strip capacity additions vs. room-rate and slot-volume trends."
       ]
     },
-    "confidence": "HIGH",
-    "confidenceNote": "Market, product, regional, tax-collection, fee-schedule, licence-count and FY2025 Abstract figures are taken directly from Nevada Gaming Control Board primary documents (30 Nov 2026 press release, October 2026 Monthly Revenue Report incl. taxable-revenue appendix, Tax & License fee schedule, June 2026 Board informational report, 2025 Abstract release) and cross-checked against Fox5, Yogonet, Focus Gaming News, RG.org and casino.org. FX: not applicable — Nevada reports in USD, so no conversion was made. Items flagged as derived/estimates: sports handle (win ÷ win%), ex-baccarat growth (prior-year baccarat back-solved from reported % change), non-Strip aggregates, slot handle and per-unit yields, CY2026 GGR estimate. Items not verified against a primary source: the September 2026 NGC approval of remote cashless wagering-account set-up (trade press only); the effective date of the federal 90% gambling-loss deduction cap (House language cites 1 Jan 2027); operator-level market shares (NGCB does not publish — shown as n/a); the NGCB prediction-market timeline page itself could not be fetched, so the litigation chronology relies on the NGCB press-release index and secondary reports of the Ninth Circuit opinion.",
+    "confidence": "MEDIUM",
+    "confidenceNote": "Reporting currency is USD — no FX conversion required. Headline figures (statewide, area, FYTD win; percentage-fee collections; licensee count) are the NGCB's 30 Nov 2026 release as quoted verbatim and consistently by Fox5, Yogonet, Focus GN, Gaming Intelligence, RG.org, CDC Gaming, LVRJ, Gambling.com and GSM; sports win/hold/mobile figures are NGCB data as reported by RG.org, LegalSportsBetting and TheLines (handle is derived = win ÷ hold). The NGCB October Abbreviated Revenue Release PDF (mrroct2026.pdf, linked from the Board's press-release index and hosted by Carson Now) could not be opened directly in this session because the fetch tool became unavailable; statewide October slot/table/baccarat win levels were therefore not obtained (shown n/a; September levels given for context) and Strip baccarat/slot figures rely on Deutsche Bank/Citizens reads of the NGCB detail. Statutory and regulatory parameters (NRS 463.370 tiers, slot tax, interactive-gaming fees, Regs 5.170/5.225/22, DFS opinion, lottery prohibition), operator ownership and payment-product details are stated from the statute and framework as previously known and are flagged [not re-verified] where applicable. Items marked [estimate] or [derived] are the analyst's calculations; the restricted-location count and sports-book count are [unverified].",
     "sources": [
       {
-        "label": "NGCB press release – October 2026 Nevada Gaming Revenues and Collections (30 Nov 2026)",
-        "kind": "primary",
-        "url": "https://www.gaming.nv.gov/contentassets/a33ba6284fa04aac891eba2bc6f26489/mrroct2026.pdf"
-      },
-      {
-        "label": "NGCB Monthly Revenue Report (GRI) – October 2026, incl. statewide, Strip and taxable-revenue appendix",
-        "kind": "primary",
-        "url": "https://www.gaming.nv.gov/contentassets/a7958398526e4e309d248ea35a2a20dd/monthly-revenue-report----october-2026.pdf"
-      },
-      {
-        "label": "NGCB Gaming Revenue Information index (monthly reports 2004–2026)",
-        "kind": "primary",
-        "url": "https://www.gaming.nv.gov/about-us/gaming-revenue-information-gri/"
-      },
-      {
-        "label": "NGCB Tax & License Division – License Fees and Tax Rate Schedule (NRS 463.370 et seq.)",
-        "kind": "primary",
-        "url": "https://www.gaming.nv.gov/divisions/tax-license-division/license-fees-and-tax-rate-schedule/"
-      },
-      {
-        "label": "NGCB – Nevada Gaming Abstract 2025 press release (10 Jun 2026)",
-        "kind": "primary",
-        "url": "https://www.gaming.nv.gov/siteassets/content/about/abstract/nevada-gaming-abstract-2025-press-release.pdf"
-      },
-      {
-        "label": "NGCB – Board Informational Report (June 2026): licence counts, devices, employees",
-        "kind": "primary",
-        "url": "https://www.gaming.nv.gov/siteassets/content/about/board-informational-report-june-2026.pdf"
-      },
-      {
-        "label": "NGCB – Press Releases / Public Statements index incl. Kalshi litigation filings and 'Ninth Circuit Rules in Favor of Nevada'",
+        "label": "Nevada Gaming Control Board — Press Releases / Public Statements index (lists 'October 2026 Nevada Gaming Revenues and Collections', 30 Nov 2026; Kalshi, indictment and modernisation releases)",
         "kind": "primary",
         "url": "https://www.gaming.nv.gov/about-us/press-releases-public-statements/"
       },
       {
-        "label": "NGCB – Ninth Circuit Rules in Favor of Nevada (28 Aug 2026)",
+        "label": "Nevada Gaming Control Board — Abbreviated Revenue Release (ARR) methodology page",
         "kind": "primary",
-        "url": "https://www.gaming.nv.gov/siteassets/content/about/press-release/ninth-circuit-rules-in-favor-of-nevada.pdf"
+        "url": "https://www.gaming.nv.gov/about-us/abbreviated-revenue-release-arr/"
       },
       {
-        "label": "NGCB – Proposed amendments to NGC Regulations 5.225, 5.240, 5.242 (draft 27 Jan 2026)",
+        "label": "NGCB — August 2026 Nevada Gaming Revenues and Collections (ARR PDF, released 30 Sep 2026)",
         "kind": "primary",
-        "url": "https://www.gaming.nv.gov/contentassets/6ae76d4266b94c4880bfd017987b6c37/ngc-regs.-5.225-5.240-5.242-draft-01.27.2026.pdf"
+        "url": "https://www.gaming.nv.gov/siteassets/content/about/abb-revenue/mrraug2026.pdf"
       },
       {
-        "label": "Nevada Revised Statutes Chapter 463 – Licensing and Control of Gaming",
+        "label": "NGCB — April 2026 Nevada Gaming Revenues and Collections (ARR PDF; FYTD Jul-25–Apr-26 $13,315m)",
         "kind": "primary",
-        "url": "https://www.leg.state.nv.us/Division/Legal/LawLibrary/NRs/NRS-463.html"
+        "url": "https://www.gaming.nv.gov/siteassets/content/about/abb-revenue/mrrapr2026.pdf"
       },
       {
-        "label": "Nevada Legislature – Bills signed by the Governor, 83rd (2025) Session (SB 256, SB 459, AB 58, SB 46, SB 203)",
+        "label": "NGCB / NGC Informational Report, Feb 2026 (2025 Gaming Abstract: 305 licensees, $30.8bn total revenue, $11.2bn gaming)",
         "kind": "primary",
-        "url": "https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Bills/SignedByGovernor"
+        "url": "https://www.gaming.nv.gov/siteassets/content/about/board-informational-report-02.20.26.pdf"
       },
       {
-        "label": "Nevada Secretary of State – 2026 General Election results (Governor)",
+        "label": "NGCB / NGC home page — 'What's New' (Notices 2026-54, 2026-56 MICS, 2026-59 Group I/II thresholds, 2026-62 hearing 2 Dec 2026)",
         "kind": "primary",
-        "url": "https://silverstateelection.nv.gov/"
+        "url": "https://www.gaming.nv.gov/"
       },
       {
-        "label": "Las Vegas Sun – LVCVA October 2026 visitation and convention statistics",
+        "label": "Carson Now — October gaming revenue up 4.3% in Carson area (hosts NGCB 'mrroct2026' ARR PDF download)",
         "kind": "secondary",
-        "url": "https://lasvegassun.com/news/2026/dec/01/las-vegas-visitation-convention-attendance-rise-in/"
+        "url": "https://www.carsonnow.org/12/01/2026/october-gaming-revenue-up-4-3-percent-in-carson-area-3-52-percent-statewide"
       },
       {
-        "label": "Yogonet – Nevada gaming revenue rises 3.52% in October (lead article; Citizens commentary)",
-        "kind": "secondary",
-        "url": "https://www.yogonet.com/international/news/2026/12/01/127557-nevada-gaming-revenue-rises-352-in-october-as-las-vegas-strip-gains-732-"
-      },
-      {
-        "label": "Focus Gaming News – Nevada gaming revenue up 3.52% to US$1.4bn as Strip leads (lead article)",
-        "kind": "secondary",
-        "url": "https://focusgn.com/nevada-gaming-revenue-strip-growth"
-      },
-      {
-        "label": "Fox5 Vegas – Report: Nevada gaming revenue up 3.52% in October",
+        "label": "FOX5 Las Vegas — Report: Nevada gaming revenue up 3.52% in October (full NGCB area breakdown)",
         "kind": "secondary",
         "url": "https://www.fox5vegas.com/2026/11/30/report-nevada-gaming-revenue-up-352-october/"
       },
       {
-        "label": "RG.org – Nevada sports betting October 2026 (derived handle methodology)",
+        "label": "Yogonet — Nevada gaming revenue rises 3.52% in October as Las Vegas Strip gains 7.32% (453 licensees; Citizens baccarat hold 21.2%; FYTD collections)",
+        "kind": "secondary",
+        "url": "https://www.yogonet.com/international/news/2026/12/01/127557-nevada-gaming-revenue-rises-352-in-october-as-las-vegas-strip-gains-732-"
+      },
+      {
+        "label": "Focus Gaming News — Nevada gaming revenue up 3.52% to US$1.4bn as Strip leads (percentage-fee collections $79.3m, −5.27%)",
+        "kind": "secondary",
+        "url": "https://focusgn.com/nevada-gaming-revenue-strip-growth"
+      },
+      {
+        "label": "Gaming Intelligence — Nevada posts 4% increase in October gambling revenue",
+        "kind": "secondary",
+        "url": "https://www.gamingintelligence.com/finance/239316-nevada-posts-4-increase-in-october-gambling-revenue/"
+      },
+      {
+        "label": "Las Vegas Review-Journal — Strip baccarat play boosts county, state October gaming win (Deutsche Bank; LVCVA visitation, occupancy, ADR)",
+        "kind": "secondary",
+        "url": "https://www.reviewjournal.com/business/casinos-gaming/strip-baccarat-play-boosts-county-state-october-gaming-win-3920775/"
+      },
+      {
+        "label": "RG.org — Nevada Sports Betting October 2026: $845.8M handle, $77.8M win (NGCB sports win/hold; TTM; mobile)",
         "kind": "secondary",
         "url": "https://rg.org/news/gambling-industry/nevada-october-2026-sports-betting-revenue-report"
       },
       {
-        "label": "Casino.org – Las Vegas Strip revenue jumps 7% as conventions, baccarat deliver (airport, Morgan Stanley commentary)",
+        "label": "RG.org — Nevada October gaming win up 3.5% to $1.4B; Strip up 7.3%",
         "kind": "secondary",
-        "url": "https://www.casino.org/news/las-vegas-strip-revenue-jumps-as-conventions-baccarat-deliver/"
+        "url": "https://rg.org/news/gambling-industry/nevada-october-2026-gaming-win-las-vegas-strip-baccarat"
       },
       {
-        "label": "American Gaming Association – State of the States 2026: Nevada (CY2025 $15.80bn; prediction-market notices)",
+        "label": "LegalSportsBetting — Nevada mobile sportsbooks set win record as parlay cards fade (mobile $53.1m; 72.4% of handle)",
         "kind": "secondary",
-        "url": "https://www.americangaming.org/wp-content/uploads/2025/02/Nevada_Overview.pdf"
+        "url": "https://www.legalsportsbetting.com/news/nevada-mobile-sportsbooks-set-win-record-as-parlay-cards-fade-12-02-2026/"
       },
       {
-        "label": "American Gaming Association – Nevada Gaming Regulatory Factsheet (RG, self-exclusion, cashless)",
+        "label": "TheLines — Nevada sports betting revenue surges to $78 million for October (football $522.9m handle; retail $233.8m; CYTD handle)",
         "kind": "secondary",
-        "url": "https://www.americangaming.org/wp-content/uploads/2026/03/Nevada_Regulatory_Factsheet.pdf"
+        "url": "https://www.thelines.com/legal-betting/nevada-sports-betting-revenue-surges-to-78-million-for-october/"
       },
       {
-        "label": "The Nevada Independent – Vegas Strip gaming and tourism struggled in 2025 (CY2025 Strip $8.8bn, baccarat $1.4bn)",
+        "label": "CDC Gaming — Nevada: gaming revenue mixed in October",
         "kind": "secondary",
-        "url": "https://thenevadaindependent.com/article/a-challenging-environment-vegas-strip-gaming-and-tourism-struggled-in-2025"
+        "url": "https://cdcgaming.com/nevada-gaming-revenue-mixed-in-october/"
       },
       {
-        "label": "iGaming Business – Prediction market roundup: Nevada's Ninth Circuit win over Kalshi",
+        "label": "Gambling.com — Nevada October gaming win up 3.5% to $1.4 billion (locals slot handle/hold)",
         "kind": "secondary",
-        "url": "https://igamingbusiness.com/prediction-markets/prediction-market-roundup-82826/"
+        "url": "https://www.gambling.com/us/news/nevada-october-gaming-win-up-almost-one-and-a-half-billion-dollars"
       },
       {
-        "label": "Nevada Current – Ninth Circuit win for Nevada over Kalshi sets up potential Supreme Court showdown",
+        "label": "GSM Global News — Nevada gaming win rises 3.5% to $1.40bn in October as Strip baccarat surges (Strip slot −2.55%)",
         "kind": "secondary",
-        "url": "https://nevadacurrent.com/2026/08/28/ninth-circuit-win-for-nevada-over-kalshi-sets-up-potential-supreme-court-showdown/"
+        "url": "https://gsmglobalnews.com/article/d20261130-sub9040-nvgaming1.html"
       },
       {
-        "label": "CNBC – US appeals court rules against prediction markets (CFTC suits against states)",
+        "label": "Yogonet — Nevada gaming win flat at $1.28bn in September (statewide slot/table split, coin-in, October collections)",
         "kind": "secondary",
-        "url": "https://www.cnbc.com/2026/08/28/appeals-court-rules-against-prediction-markets-tees-up-scotus-fight.html"
+        "url": "https://www.yogonet.com/international/news/2026/10/29/127089-nevada-gaming-win-flat-at-128-billion-in-september-visitation-slightly-up"
       },
       {
-        "label": "Las Vegas Review-Journal – Special session; FanDuel/DraftKings won't be licensed for Nevada sportsbooks (Nov 2025 industry notice)",
+        "label": "World Casino Directory — Nevada casino gaming revenue slips 0.05% in September (taxable revenue $1,264m)",
         "kind": "secondary",
-        "url": "https://www.reviewjournal.com/news/politics-and-government/nevada/governor-calls-special-session-to-address-16-different-bills-3536917/"
+        "url": "https://news.worldcasinodirectory.com/nevada-casino-gaming-revenue-slips-0-05-in-september-124891"
       },
       {
-        "label": "Stateside – 2025 State Legislative Session Takeaways: Nevada (SB 256, SB 459)",
+        "label": "FOX5 Las Vegas — September 2026 report (October percentage-fee collections $81.1m, −6.77%; FYTD +1.67%)",
         "kind": "secondary",
-        "url": "https://www.stateside.com/blog/2025-state-legislative-session-takeaways-nevada"
+        "url": "https://www.fox5vegas.com/2026/10/29/report-nevada-gaming-wins-september-about-even-with-revenue-year-earlier/"
       },
       {
-        "label": "This Is Reno – Economic Forum $13.43bn FY2027-29 revenue forecast; gaming taxes 14.8%",
+        "label": "LegalSportsBetting — Nevada sportsbook win falls 22.5% on football's 75% drop (August 2026)",
         "kind": "secondary",
-        "url": "https://thisisreno.com/2026/11/nevada-biennium-budget-projections/"
+        "url": "https://www.legalsportsbetting.com/news/nevada-sportsbook-win-falls-22-5-on-football-s-75-drop-10-01-2026/"
       },
       {
-        "label": "Nevada News and Views – Forecast approved; gaming taxes expected flat; two-thirds rule and Ford pledge",
+        "label": "Covers.com — Nevada betting revenue & handle tracker (1949 legalisation; in-person registration; lifetime handle/win)",
         "kind": "secondary",
-        "url": "https://nevadanewsandviews.com/nevada-approves-13-43-billion-revenue-forecast-but-gaming-taxes-are-expected-to-remain-flat/"
+        "url": "https://www.covers.com/betting/usa/nevada/betting-revenue-tracker"
       },
       {
-        "label": "KTNV – Luxury tax, right-to-work repeal on 2027 agenda (session opens 1 Feb 2027)",
+        "label": "UNLV Center for Gaming Research — Nevada gaming statistics: October historical comparison",
         "kind": "secondary",
-        "url": "https://www.ktnv.com/news/luxury-tax-right-to-work-repeal-on-2027-agenda"
+        "url": "https://gaming.library.unlv.edu/reports/NV_oct.pdf"
       },
       {
-        "label": "GGB Magazine – Nevada gubernatorial candidate (Hill) proposes higher casino taxes (Jun 2026)",
+        "label": "SoloAzar — Nevada gaming revenue rises 3.52% to $1.39bn in October",
         "kind": "secondary",
-        "url": "https://ggbmagazine.com/articles/nevada-gubernatorial-candidate-proposes-higher-casino-taxes/"
-      },
-      {
-        "label": "Fox5 Vegas – Nevada lawmakers push to halt 2027 federal tax hike on gambling losses (Sep 2026)",
-        "kind": "secondary",
-        "url": "https://www.fox5vegas.com/2026/09/16/nevada-lawmakers-push-halt-upcoming-2027-tax-hike-gambling-losses/"
-      },
-      {
-        "label": "GamblingBet (trade) – Nevada approves expanded remote cashless wagering accounts (Sep 2026) [unverified]",
-        "kind": "secondary",
-        "url": "https://gamblingbet.co.uk/nevada-gaming-control-board-approves-cashless-betting-pilot-for-las-vegas-strip-casinos/"
-      },
-      {
-        "label": "BettingUSA – Nevada sports betting: in-person registration requirement",
-        "kind": "secondary",
-        "url": "https://www.bettingusa.com/states/nv/"
+        "url": "https://www.soloazar.com/en/category/gaming/nevada-gaming-revenue-rises-352-to-139-billion-in-october"
       }
     ],
+    "sharePriceReaction": "",
     "docType": "regulator"
   }
 }

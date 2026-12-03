@@ -7310,16 +7310,62 @@
   },
   {
     "key": "juris|nevada|OCTOBER 2026",
-    "attempts": 1,
-    "lastAttempt": "2026-12-02T11:26:42.244Z",
-    "status": "failed",
-    "error": "seg.narrative is not iterable",
+    "attempts": 2,
+    "lastAttempt": "2026-12-03T15:23:34.519Z",
+    "status": "done",
+    "error": null,
     "type": "jurisdiction",
     "company": {
       "name": "Nevada",
-      "ticker": ""
+      "ticker": "",
+      "exchange": ""
     },
-    "period": "OCTOBER 2026"
+    "period": "OCTOBER 2026",
+    "slug": "NEVADA-OCTOBER-2026",
+    "published": "2026-12-03",
+    "verdict": "October 2026 was a Strip-and-baccarat month: statewide gaming win (GGR) rose 3.52% to $1,397.7m, but the entire increase came from the Las Vegas Strip (+7.32% to $803.7m), where baccarat win nearly doubled to $221.1m on a 21.2% hold, while slots, Downtown, the Boulder Strip and the locals market softened and percentage-fee collections fell 5.27% to $79.3m. Sports books posted their best October on record ($77.8m win, 9.20% hold, record $53.1m mobile win). For an operator, Nevada remains the largest, lowest-taxed and most retail-centric US gaming market — no online casino, poker-only iGaming, in-person mobile-sports registration — and its regulator has just won its fight to keep prediction markets out; the realistic opportunity is B2B supply to incumbents, not B2C entry.",
+    "kpis": [
+      {
+        "label": "Statewide gaming win (GGR), Oct-26",
+        "value": "$1,397.7m",
+        "delta": "+3.52% YoY; 68th straight month >$1bn",
+        "dir": "up"
+      },
+      {
+        "label": "Las Vegas Strip win",
+        "value": "$803.7m",
+        "delta": "+7.32% YoY; 57.5% of state",
+        "dir": "up"
+      },
+      {
+        "label": "Sports pool win",
+        "value": "$77.8m",
+        "delta": "+31.2% YoY; hold 9.20% vs 7.43%",
+        "dir": "up"
+      },
+      {
+        "label": "Percentage-fee collections (Nov, on Oct GGR)",
+        "value": "$79.3m",
+        "delta": "−5.27% YoY; FYTD $417.2m (−3.17%)",
+        "dir": "down"
+      },
+      {
+        "label": "FYTD gaming win (Jul–Oct FY27)",
+        "value": "$5,332.6m",
+        "delta": "+2.15% YoY (from +1.67% through Sep)",
+        "dir": "up"
+      },
+      {
+        "label": "Las Vegas visitation, Oct (LVCVA)",
+        "value": "3.45m",
+        "delta": "+1.3% YoY; occupancy 84.2%, ADR $208.11",
+        "dir": "up"
+      }
+    ],
+    "confidence": "MEDIUM",
+    "releaseDate": "30 Nov 2026 (NGCB \"October 2026 Nevada Gaming Revenues and Collections\")",
+    "model": "claude-fable-5-1",
+    "costUsd": 4.27
   },
   {
     "key": "juris|alberta|OCTOBER 2026",
@@ -7615,5 +7661,300 @@
     "releaseDate": "24 Nov 2026 (SDCG October 2026 Monthly Statistics; trade coverage 1 Dec 2026)",
     "model": "claude-fable-5-1",
     "costUsd": 3.52
+  },
+  {
+    "key": "juris|new hampshire|OCTOBER 2026",
+    "attempts": 1,
+    "lastAttempt": "2026-12-03T15:43:44.142Z",
+    "status": "done",
+    "error": null,
+    "type": "jurisdiction",
+    "slug": "NEW-HAMPSHIRE-OCTOBER-2026",
+    "published": "2026-12-03",
+    "company": {
+      "name": "New Hampshire",
+      "ticker": "",
+      "exchange": ""
+    },
+    "period": "OCTOBER 2026",
+    "verdict": "October 2026 confirms New Hampshire as a small, mature, single-operator sports-betting market whose growth has shifted from volume to margin: handle +2.8% YoY to $93.5m (best month of CY2026) while GGR +15.5% to $10.9m on an 11.67% hold, and the state's take rose a slower +13.4% to $4.65m because the retail revenue share was cut from 45% to 30% of GGR under the DraftKings extension. For B2Tech the message is unchanged — there is no online entry route before 30 June 2028 (option to 2030), the effective 43.35%-of-GGR state take sets a prohibitive bidding bar, and the live opportunities in NH are adjacent: charitable-casino/VLT supply, an iGaming framework that keeps stalling in the House, and an unresolved prediction-markets channel.",
+    "kpis": [
+      {
+        "label": "Handle (Oct-26)",
+        "value": "$93.5m",
+        "delta": "+2.8% YoY / +7.9% MoM",
+        "dir": "up"
+      },
+      {
+        "label": "GGR (Oct-26)",
+        "value": "$10.9m",
+        "delta": "+15.5% YoY / −0.1% MoM",
+        "dir": "up"
+      },
+      {
+        "label": "Hold (GGR/handle)",
+        "value": "11.67%",
+        "delta": "+128bp YoY (10.39%)",
+        "dir": "up"
+      },
+      {
+        "label": "State revenue share",
+        "value": "$4.65m",
+        "delta": "+13.4% YoY; 42.6% of GGR",
+        "dir": "up"
+      },
+      {
+        "label": "Online share of handle",
+        "value": "90.0%",
+        "delta": "94.6% of GGR; +25bp YoY",
+        "dir": "up"
+      },
+      {
+        "label": "FY27 YTD GGR (Jul–Oct)",
+        "value": "$35.8m",
+        "delta": "+22.7% YoY; handle +9.2%",
+        "dir": "up"
+      }
+    ],
+    "confidence": "HIGH",
+    "releaseDate": "Late Nov 2026 (NH Lottery FY27 Sports Betting Summary, unaudited; trade coverage 30 Nov–2 Dec 2026)",
+    "model": "claude-fable-5-1",
+    "costUsd": 4.36
+  },
+  {
+    "key": "juris|illinois|9M 2026",
+    "attempts": 1,
+    "lastAttempt": "2026-12-03T15:56:42.365Z",
+    "status": "done",
+    "error": null,
+    "type": "jurisdiction",
+    "slug": "ILLINOIS-9M-2026",
+    "published": "2026-12-03",
+    "company": {
+      "name": "Illinois",
+      "ticker": "",
+      "exchange": ""
+    },
+    "period": "9M 2026",
+    "verdict": "Illinois is the second-largest US sports-betting market by handle but has stopped growing: 9M 2026 handle was $10,976.7m (+0.2% YoY) and adjusted gross receipts $1,015.2m (+0.3%), with bet counts down ~14% after the $0.25/$0.50 per-wager tax layered onto a 20–40% graduated privilege tax that now absorbs ~39% of AGR. A FanDuel/DraftKings duopoly takes two-thirds of revenue, licensing is tethered to casinos and tracks (the three $20m online-only licences have never been issued), and the regulator is tightening (credit-card ban, uniform ad rules, prediction-market cease-and-desists, fantasy contests brought under the Act at 15%). It is a scale-and-partner market, not a greenfield.",
+    "kpis": [
+      {
+        "label": "9M-26 handle (all channels)",
+        "value": "$10,976.7m",
+        "delta": "+0.2% YoY",
+        "dir": "up"
+      },
+      {
+        "label": "9M-26 AGR (pre-tax)",
+        "value": "$1,015.2m",
+        "delta": "+0.3% YoY",
+        "dir": "up"
+      },
+      {
+        "label": "9M-26 hold (AGR/handle)",
+        "value": "9.25%",
+        "delta": "≈flat vs 9M-25",
+        "dir": "flat"
+      },
+      {
+        "label": "Online share of handle (Sep-26)",
+        "value": "98.2%",
+        "delta": "$1,403.3m of $1,429.0m",
+        "dir": "flat"
+      },
+      {
+        "label": "Sep-26 state tax / effective rate",
+        "value": "$41.8m / 39.1%",
+        "delta": "vs 38.6% Sep-25, 28.4% Sep-24",
+        "dir": "up"
+      },
+      {
+        "label": "Bets accepted 9M-26 (calc.)",
+        "value": "−14% YoY",
+        "delta": "Jan 28.8m vs 36.0m",
+        "dir": "down"
+      }
+    ],
+    "confidence": "MEDIUM",
+    "releaseDate": "~25 Nov 2026 (IGB September 2026 monthly sports wagering report; trade coverage 25 Nov–1 Dec 2026)",
+    "model": "claude-fable-5-1",
+    "costUsd": 6.42
+  },
+  {
+    "key": "juris|tennessee|OCTOBER 2026",
+    "attempts": 1,
+    "lastAttempt": "2026-12-03T16:12:29.640Z",
+    "status": "done",
+    "error": null,
+    "type": "jurisdiction",
+    "slug": "TENNESSEE-OCTOBER-2026",
+    "published": "2026-12-03",
+    "company": {
+      "name": "Tennessee",
+      "ticker": "",
+      "exchange": ""
+    },
+    "period": "OCTOBER 2026",
+    "verdict": "Tennessee posted an all-time record in October 2026 — $673.7m gross wagers, $669.3m taxable gross handle and $12.38m privilege tax — but the YoY growth rate has collapsed to +2.4% from +19% a year earlier, and the regulator still publishes no GGR, so the headline hides a maturing, volume-taxed, nine-operator online-only market. The real story this quarter is regulatory: the Sixth Circuit's 25 Sept ruling restored the state's power to enforce its gambling law against Kalshi-style sports contracts, the sweepstakes ban is law, and the SWC is escalating against offshore books — a favourable enforcement backdrop for licensed operators, but one coupled to the only handle-based tax in the US, which punishes low-hold and promo-heavy strategies.",
+    "kpis": [
+      {
+        "label": "Gross handle (taxable), Oct-26",
+        "value": "$669.3m",
+        "delta": "+2.4% YoY / +13.7% MoM; all-time record",
+        "dir": "up"
+      },
+      {
+        "label": "Gross wagers, Oct-26",
+        "value": "$673.7m",
+        "delta": "+2.4% YoY / +13.8% MoM; record",
+        "dir": "up"
+      },
+      {
+        "label": "Privilege tax assessed (1.85% of handle)",
+        "value": "$12.38m",
+        "delta": "+2.4% YoY; record month",
+        "dir": "up"
+      },
+      {
+        "label": "Jan–Oct 2026 gross handle",
+        "value": "$5.01bn",
+        "delta": "+8% vs $4.64bn Jan–Oct 2025; YTD tax $92.8m",
+        "dir": "up"
+      },
+      {
+        "label": "Licensed sportsbooks",
+        "value": "9",
+        "delta": "vs 12 platforms licensed in SWC's Nov-25 count",
+        "dir": "down"
+      },
+      {
+        "label": "GGR / hold",
+        "value": "Not reported",
+        "delta": "SWC stopped publishing AGI/payouts Jul-23",
+        "dir": "flat"
+      }
+    ],
+    "confidence": "MEDIUM",
+    "releaseDate": "c. 10 Nov 2026 (SWC October 2026 Monthly Sports Gaming Report; trade coverage 13–14 Nov 2026)",
+    "model": "claude-fable-5-1",
+    "costUsd": 3.54
+  },
+  {
+    "key": "juris|iowa|OCTOBER 2026",
+    "attempts": 1,
+    "lastAttempt": "2026-12-03T16:24:22.662Z",
+    "status": "done",
+    "error": null,
+    "type": "jurisdiction",
+    "slug": "IOWA-OCTOBER-2026",
+    "published": "2026-12-03",
+    "company": {
+      "name": "Iowa",
+      "ticker": "",
+      "exchange": ""
+    },
+    "period": "OCTOBER 2026",
+    "verdict": "Iowa's October 2026 print is a hold story, not a demand story: sports handle slipped 2.0% YoY to $314.5m yet was the best month of calendar 2026, and the 6.15% casino \"decline\" to $132.6m is mostly the 1 July switch to ex-promotional-play AGR — state casino tax actually rose 2.5%. For an entrant the market is cheap (6.75% sports tax, $45k licence, idle skins) but small and hardening into a DraftKings–FanDuel duopoly (72.4% of online handle), while Cedar Crossing's 19 Nov opening as the 20th casino reshuffles the land-based map.",
+    "kpis": [
+      {
+        "label": "Sports handle (Oct-26)",
+        "value": "$314.5m",
+        "delta": "-2.0% YoY; +8.4% MoM",
+        "dir": "down"
+      },
+      {
+        "label": "Sports net receipts (GGR)",
+        "value": "$28.2m",
+        "delta": "-2.4% YoY; hold 8.96%",
+        "dir": "down"
+      },
+      {
+        "label": "Casino AGR (19 casinos, ex-promo)",
+        "value": "$132.6m",
+        "delta": "-6.15% YoY headline (basis change)",
+        "dir": "down"
+      },
+      {
+        "label": "State tax: casino + sports",
+        "value": "$29.1m",
+        "delta": "+2.1% YoY; +4.4% MoM",
+        "dir": "up"
+      },
+      {
+        "label": "Online share of sports handle",
+        "value": "95.3%",
+        "delta": "+1.2pp YoY",
+        "dir": "up"
+      },
+      {
+        "label": "DraftKings + FanDuel online share",
+        "value": "72.4%",
+        "delta": "+2.8pp YoY",
+        "dir": "up"
+      }
+    ],
+    "confidence": "HIGH",
+    "releaseDate": "c. 10 Nov 2026 (IRGC October 2026 Sports Wagering and Gaming Revenue reports; trade coverage 11–13 Nov 2026)",
+    "model": "claude-fable-5-1",
+    "costUsd": 6.87
+  },
+  {
+    "key": "juris|louisiana|OCTOBER 2026",
+    "attempts": 1,
+    "lastAttempt": "2026-12-03T16:44:36.273Z",
+    "status": "done",
+    "error": null,
+    "type": "jurisdiction",
+    "slug": "LOUISIANA-OCTOBER-2026",
+    "published": "2026-12-03",
+    "company": {
+      "name": "Louisiana",
+      "ticker": "",
+      "exchange": ""
+    },
+    "period": "OCTOBER 2026",
+    "verdict": "October 2026 was a hold-driven, not a growth-driven, month for Louisiana: sports handle slipped 1.9% YoY to $450.3m against the record Oct-25 comparable, yet net proceeds rose 15.2% to $59.4m because mobile hold hit 13.2% (parlays = 71% of mobile win), while casino GGR grew 3.1% to $213.2m on Caesars New Orleans (+12.7%) and Lake Charles. The regulatory story is enforcement, not expansion: a 21.5% mobile tax in force since Aug-25, sweepstakes/offshore racketeering statutes live since 1 Aug 2026, and a statewide TRO against ten prediction-market platforms (13 Nov 2026) now being contested by the CFTC and DOJ in federal court — a market that protects its licensed incumbents but offers no online-casino path and only partner-dependent entry.",
+    "kpis": [
+      {
+        "label": "Regulated GGR ex-video poker (casino GGR + SB net proceeds)",
+        "value": "$272.6m",
+        "delta": "+5.6% YoY; +14.1% MoM",
+        "dir": "up"
+      },
+      {
+        "label": "Sports betting handle (mobile + retail)",
+        "value": "$450.3m",
+        "delta": "−1.9% YoY vs record Oct-25; +11.1% MoM",
+        "dir": "down"
+      },
+      {
+        "label": "Sports betting net proceeds",
+        "value": "$59.4m",
+        "delta": "+15.2% YoY; blended hold 13.2% vs 11.2%",
+        "dir": "up"
+      },
+      {
+        "label": "Mobile hold (net proceeds ÷ handle)",
+        "value": "13.2%",
+        "delta": "+2.1pp YoY (11.1%); +2.9pp MoM (10.3%)",
+        "dir": "up"
+      },
+      {
+        "label": "Casino GGR (15 riverboats + Caesars NO + 4 racinos)",
+        "value": "$213.2m",
+        "delta": "+3.1% YoY; +9.1% MoM",
+        "dir": "up"
+      },
+      {
+        "label": "State gaming tax/fees (ex-video poker, ex-local)",
+        "value": "$56.3m",
+        "delta": "+4.7% YoY (derived); SB tax +17.0%",
+        "dir": "up"
+      }
+    ],
+    "confidence": "HIGH",
+    "releaseDate": "17 Nov 2026 (LSP Gaming Audit sports-wagering and casino activity reports for October 2026)",
+    "model": "claude-fable-5-1",
+    "costUsd": 5.97
   }
 ]

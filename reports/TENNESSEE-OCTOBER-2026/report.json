@@ -1,0 +1,1691 @@
+{
+  "company": {
+    "name": "Tennessee",
+    "ticker": "",
+    "exchange": ""
+  },
+  "period": "OCTOBER 2026",
+  "model": "claude-fable-5-1",
+  "usage": {
+    "input": 1116875,
+    "output": 45463,
+    "searches": 15,
+    "fetches": 10,
+    "uncached": 56,
+    "cacheRead": 1036397,
+    "cacheWrite": 80422,
+    "turns": 1
+  },
+  "prepared": "3 Dec 2026",
+  "report": {
+    "releaseDate": "c. 10 Nov 2026 (SWC October 2026 Monthly Sports Gaming Report; trade coverage 13–14 Nov 2026)",
+    "currency": "USD (market reports in USD; tables in $ millions unless stated)",
+    "verdict": "Tennessee posted an all-time record in October 2026 — $673.7m gross wagers, $669.3m taxable gross handle and $12.38m privilege tax — but the YoY growth rate has collapsed to +2.4% from +19% a year earlier, and the regulator still publishes no GGR, so the headline hides a maturing, volume-taxed, nine-operator online-only market. The real story this quarter is regulatory: the Sixth Circuit's 25 Sept ruling restored the state's power to enforce its gambling law against Kalshi-style sports contracts, the sweepstakes ban is law, and the SWC is escalating against offshore books — a favourable enforcement backdrop for licensed operators, but one coupled to the only handle-based tax in the US, which punishes low-hold and promo-heavy strategies.",
+    "kpis": [
+      {
+        "label": "Gross handle (taxable), Oct-26",
+        "value": "$669.3m",
+        "delta": "+2.4% YoY / +13.7% MoM; all-time record",
+        "dir": "up"
+      },
+      {
+        "label": "Gross wagers, Oct-26",
+        "value": "$673.7m",
+        "delta": "+2.4% YoY / +13.8% MoM; record",
+        "dir": "up"
+      },
+      {
+        "label": "Privilege tax assessed (1.85% of handle)",
+        "value": "$12.38m",
+        "delta": "+2.4% YoY; record month",
+        "dir": "up"
+      },
+      {
+        "label": "Jan–Oct 2026 gross handle",
+        "value": "$5.01bn",
+        "delta": "+8% vs $4.64bn Jan–Oct 2025; YTD tax $92.8m",
+        "dir": "up"
+      },
+      {
+        "label": "Licensed sportsbooks",
+        "value": "9",
+        "delta": "vs 12 platforms licensed in SWC's Nov-25 count",
+        "dir": "down"
+      },
+      {
+        "label": "GGR / hold",
+        "value": "Not reported",
+        "delta": "SWC stopped publishing AGI/payouts Jul-23",
+        "dir": "flat"
+      }
+    ],
+    "summary": [
+      "**Record month, slowing market.** The Tennessee Sports Wagering Council (SWC) October 2026 report shows gross wagers of $673.7m, adjustments of $4.5m, taxable gross handle of $669,278,842 and privilege tax assessed of $12,381,659 — all monthly records. But gross handle is only +2.4% YoY (vs $653.7m in Oct-25), against +19.3% in Oct-25 and +23.4% in Oct-24: the market is maturing fast.",
+      "**Structure: 100% online, sports-only.** Tennessee has no commercial casinos, no retail sportsbooks, no kiosks and no iGaming. The only regulated products are mobile sports wagering (SWC), paid fantasy sports (SWC licence, 6% tax on adjusted revenue collected by the Dept of Revenue) and the state lottery. Online penetration of regulated sports betting is therefore 100% by construction.",
+      "**Size: ~$6bn a year of handle; GGR unpublished.** FY2026 (Jul-25–Jun-26) gross handle was ~$6.00bn (+7.3% vs $5.59bn in FY2025) with privilege tax of ~$111.0m (vs $103.4m); calendar 2025 handle was $5.87bn (+10.8%) with $107.6m tax. The SWC has not published payouts or adjusted gross income since the July 2023 switch to a handle tax, so GGR, hold and NGR are n/a from the regulator; the AGA estimated 2025 GGR at $700.2m (an estimate, implying ~11.9% hold).",
+      "**YTD 2026: +8% handle, +8% tax.** January–October 2026 gross handle is $5.01bn (vs $4.64bn), with $92.8m privilege tax. Growth decelerated through the autumn (Sep +4.9% YoY, Oct +2.4%), so full-year 2026 handle is tracking ~$6.3bn (+7%, our estimate) and tax ~$116m (estimate).",
+      "**Cumulative fiscal take nears $500m.** Privilege tax since the 1 Nov 2020 launch totals ~$493.9m; the $500m mark should be crossed in the November 2026 report. Statutory split: 80% Lottery for Education Account (2025 legislation altered the onward use of this share — mechanism [unverified]), 15% to local governments, 5% to mental health/problem-gambling services (T.C.A. §4-49-104(e)).",
+      "**Unique tax base: 1.85% of gross handle.** Since 1 Jul 2023 (Public Chapter 450) Tennessee is the only US state taxing stakes rather than revenue. Deductible: federal 0.25% excise and voided/cancelled wagers; not deductible: winning payouts or promotional wagers/payouts. At a 10% hold, 1.85% of handle equals 18.5% of GGR; at 8% hold it is 23.1%; at 12% it is 15.4%. Adjustments were 0.67% of wagers in October ($4.5m), of which ~$1.7m is the federal excise.",
+      "**Licensing is open-entry but not cheap.** No cap on licences and no casino-tether or in-state partner requirement; $50,000 non-refundable application fee, $750,000 annual licence fee (year one), then tiered at $750,000 for licensees with ≥$100m gross wagers in the prior 12 months or $375,000 below that; vendor registration $150,000 over three years ($75,000 for data-feed/software vendors). Fines capped at $25,000 per violation (T.C.A. §4-49-127).",
+      "**Nine licensees, consolidating.** The SWC register (6 Oct 2026) lists FanDuel, DraftKings (Crown TN Gaming LLC), BetMGM, Caesars (American Wagering Inc.), Fanatics, bet365 (Hillside (Tennessee) LLC, Feb-25), Hard Rock Bet (Seminole Hard Rock Digital, Jul-22), theScore Bet (Penn) and Bally Bet. The SWC's Nov-25 presentation referenced annual licensure of 12 platforms; VIP Play appeared on third-party lists in March 2026 but not on the October register. Operator-level handle and share are not disclosed by the SWC — market shares are n/a from primary sources.",
+      "**Fantasy and vendors.** 16 licensed fantasy operators were on the register on 6 Oct 2026 (19 at Nov-25) and 59 registered vendors (Nov-25). Fantasy is taxed at 6% of adjusted revenues, quarterly, to the Department of Revenue — a separate regime from the 1.85% handle tax.",
+      "**Enforcement is escalating against the unlicensed market.** By 9 Sep 2026 the SWC had served 30 illegal entities with cease-and-desist demands and assessed $1.25m of fines on offshore books (incl. $100,000 to ThunderPick.io and HeritageSports.eu); nine operators (Bovada, Sportszino, BetWhale, Kickr, VoltageBet among them) have exited. Further C&Ds went to Sportbet and FullStarSportsbook on 30 Sep 2026.",
+      "**Prediction markets: the state won round two.** After the SWC's 9 Jan 2026 C&Ds to Kalshi, Polymarket and Crypto.com, Kalshi obtained a TRO (12 Jan) and preliminary injunction (Feb-26) in M.D. Tenn. On 25 Sep 2026 the Sixth Circuit (KalshiEX v. Schuler/Orgel, Nos. 26-3196/26-5235) vacated that injunction, holding Kalshi had not shown its sports-event contracts are CEA 'swaps' and that the CEA does not preempt Tennessee's gambling law. Kalshi petitioned for rehearing on 9 Oct; a circuit split with the Third Circuit persists.",
+      "**Underdog is the next test case.** The SWC issued a C&D to Underdog on 9 Oct 2026 over sports event contracts offered in Tennessee since August, explicitly putting its affiliate's fantasy licence at risk; Underdog sued AG Skrmetti and SWC officials in federal court in mid-October. The SWC's willingness to use licence leverage is a signal to any licensee contemplating a hybrid exchange product.",
+      "**Sweepstakes casinos are banned.** SB 2136/HB 1885 (Public Chapter 1117) was signed 22 May 2026, outlawing dual-currency sweepstakes casino models under the Consumer Protection Act with felony exposure for operating or promoting; most major platforms (Chumba, LuckyLand, Global Poker, McLuck, WOW Vegas etc.) had already exited after AG C&Ds in late 2025.",
+      "**Compliance culture is tightening on licensees too.** On 6 Oct 2026 the Council approved $4,314.45 of settled fines on Caesars (118 wagers accepted on banned NCAA prop markets; a self-excluded user allowed to open an account after manual KYC override). Chair Billy Orgel and member Hanes Torbett attacked the 'human error' defence and floated escalating flat fines — expect a harsher penalty schedule.",
+      "**Payments and RG rules are conventional but strict on credit.** Credit-card funding and any extension of credit are prohibited by statute; accounts fund via cash-initiated methods (ACH/bank transfer, debit). Rules require suspension after five failed deposit attempts in 24 hours, a statewide self-exclusion list run by the SWC (no marketing to self-excluded persons) plus licensee lists, player-set deposit/wager/time limits, 21+ and in-state geolocation. No college player props or in-game college team props; entertainment/non-sport markets are illegal.",
+      "**Player-side tax is light.** Tennessee has no state income tax on wagering winnings (Hall tax repealed from 2021); only federal tax applies — a demand-side plus relative to neighbouring markets.",
+      "**Read-through for B2Tech.** Tennessee is an addressable, open-licence, 7.2m-population online market with ~$6bn annual handle and no casino gatekeepers — but entry costs ~$0.8m fixed in year one plus 2.1% of handle (state + federal) before marketing, the national majors already hold the volume, and growth has slowed to low single digits. The handle tax makes bonus-led acquisition structurally expensive; a differentiated, low-promo, high-margin product is the only credible angle, and the state's new legal footing against prediction markets modestly protects the licensed pool."
+    ],
+    "groupTable": {
+      "note": "US $m — Tennessee online sports wagering (SWC)",
+      "columns": [
+        "Oct-26",
+        "MoM",
+        "YoY",
+        "Jan–Oct 26",
+        "YTD YoY"
+      ],
+      "rows": [
+        {
+          "label": "Volume (SWC monthly report)",
+          "kind": "group",
+          "cells": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "Gross wagers",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "673.7",
+            "+13.8%",
+            "+2.4%",
+            "n/a",
+            "n/a"
+          ],
+          "footnote": "Sep-26 $591.9m; Oct-25 $658.0m. Record month."
+        },
+        {
+          "label": "Adjustments (voids/cancels + federal 0.25% excise)",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "4.5",
+            "vs 3.3",
+            "vs 4.3",
+            "n/a",
+            "n/a"
+          ],
+          "footnote": "0.67% of gross wagers; ~$1.7m is federal excise (est.)"
+        },
+        {
+          "label": "Gross handle (taxable)",
+          "kind": "emphasis",
+          "cells": [
+            "669.3",
+            "+13.7%",
+            "+2.4%",
+            "5,010",
+            "+8.0%"
+          ],
+          "footnote": "$669,278,842; prior record $653.7m (Oct-25). Jan–Oct 2025: $4,640m"
+        },
+        {
+          "label": "Privilege tax assessed (1.85% of handle)",
+          "kind": "emphasis",
+          "cells": [
+            "12.38",
+            "+13.8%",
+            "+2.4%",
+            "92.8",
+            "~+8%"
+          ],
+          "footnote": "$12,381,659; Oct-25 $12.1m; Sep-26 $10.88m"
+        },
+        {
+          "label": "Federal excise (0.25% of handle, est.)",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "~1.7",
+            "",
+            "",
+            "~12.5",
+            ""
+          ],
+          "footnote": "Estimate; deductible from gross wagers"
+        },
+        {
+          "label": "GGR / AGI / hold",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "not reported",
+            "—",
+            "—",
+            "not reported",
+            "—"
+          ],
+          "footnote": "SWC ceased publishing payouts/AGI from Jul-23 (FAQ). AGA est. CY2025 GGR $700.2m (estimate)"
+        },
+        {
+          "label": "Channel split",
+          "kind": "group",
+          "cells": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "Online share of regulated sports handle",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "100%",
+            "flat",
+            "flat",
+            "100%",
+            "flat"
+          ],
+          "footnote": "No retail sportsbooks, kiosks or casinos authorised"
+        },
+        {
+          "label": "Retail / iGaming / casino GGR",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "0 (not authorised)",
+            "—",
+            "—",
+            "0",
+            "—"
+          ]
+        },
+        {
+          "label": "Annual context",
+          "kind": "group",
+          "cells": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "FY2026 gross handle (Jul-25–Jun-26)",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "~6,000",
+            "",
+            "+7.3%",
+            "",
+            ""
+          ],
+          "footnote": "FY2025 $5,590.6m; FY2024 $4,733.5m (SWC/Comptroller)"
+        },
+        {
+          "label": "FY2026 privilege tax",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "~111.0",
+            "",
+            "+7.3%",
+            "",
+            ""
+          ],
+          "footnote": "FY2025 $103.4m; FY2024 $87.6m; SWC FY2026 estimate was $109.4m"
+        },
+        {
+          "label": "Cumulative privilege tax since Nov-20",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "~493.9",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "footnote": "CY2025 $107.6m; $500m likely crossed in Nov-26 report"
+        },
+        {
+          "label": "Tax & licensing",
+          "kind": "group",
+          "cells": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "Tax base / rate",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "1.85% of gross handle",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "footnote": "Since 1 Jul 2023 (PC 450); previously 20% of AGI with 10% min. hold"
+        },
+        {
+          "label": "Effective rate on GGR at 8% / 10% / 12% hold",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "23.1% / 18.5% / 15.4%",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "footnote": "Analyst calculation; excludes federal excise"
+        },
+        {
+          "label": "Licensed sportsbook operators",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "9",
+            "",
+            "vs 12 (Nov-25 SWC count)",
+            "",
+            ""
+          ],
+          "footnote": "SWC register 6 Oct 2026"
+        },
+        {
+          "label": "Licensed fantasy operators / registered vendors",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "16 / 59",
+            "",
+            "vs 19 / 59 (Nov-25)",
+            "",
+            ""
+          ],
+          "footnote": "Vendor count as at Nov-25"
+        },
+        {
+          "label": "Operator licence fee (annual)",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "$750,000 (≥$100m wagers) / $375,000 (<$100m)",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "footnote": "Plus $50,000 non-refundable application fee; year one always $750,000"
+        },
+        {
+          "label": "Vendor registration fee (3-year)",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "$150,000 ($75,000 data/software)",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "footnote": "Paid in three annual instalments"
+        }
+      ]
+    },
+    "segments": [
+      {
+        "name": "Online sports betting — volume, seasonality and growth",
+        "headline": "Record $669.3m taxable handle, but YoY growth has fallen from +19% to +2.4% in twelve months; the market is maturing and the regulator publishes no revenue line.",
+        "narrative": [
+          "**Volume.** The SWC's October 2026 Monthly Sports Gaming Report records $673.7m of gross wagers, $4.5m of adjustments and $669,278,842 of gross handle, on which $12,381,659 of privilege tax was assessed — exactly 1.85%. Gross wagers rose 13.8% on September's $591.9m and 2.4% on October 2025's $658.0m; taxable handle rose 13.7% MoM and 2.4% YoY. October is structurally the peak month (NFL, college football, MLB post-season, NBA/NHL openers); the record follows a $588.6m September that is now the fifth-largest month in state history.",
+          "**Trajectory.** The October series — $375.3m (2021), $405.3m gross wagers (2022), $443.8m (2023), $547.8m (2024), $653.7m (2025), $669.3m (2026) — shows growth of roughly +8%, +9%, +23%, +19% and now +2.4%. January–October 2026 handle of $5.01bn is +8% on $4.64bn, so the deceleration is concentrated in the autumn: September was +4.9% and October +2.4%. Two readings are possible and both probably apply: the market has reached per-capita saturation for a nine-operator product set (October handle ≈ $93 per resident on a ~7.2m population, our calculation), and from February to late September 2026 Kalshi was operating sports-event contracts in Tennessee under a federal injunction, siphoning NFL/college volume that the SWC cannot count. The SWC's own commentary on the latter is not in the report.",
+          "**Revenue is invisible.** Since 1 July 2023 the SWC collects and publishes only gross wagers, adjustments, gross handle and tax, because payouts and AGI are no longer needed to assess tax (SWC FAQ). GGR, hold and promotional spend are therefore unavailable from the regulator. Third-party estimates exist — the AGA put 2025 GGR at $700.2m (+22.1%) by applying an adjusted national hold to SWC handle, and RG.org modelled an 11.19% hold in March 2026 — but these are models, not reported data. For October 2026 an 8–12% hold range implies GGR of roughly $54–80m (estimate). Any operator entering must model Tennessee P&L on its own hold assumptions.",
+          "**Fiscal years.** FY2024 handle was $4.73bn (tax $87.6m); FY2025 $5.59bn ($103.4m); FY2026 ~$6.00bn (~$111.0m, +7.3%, per tallies of the monthly SWC reports), modestly ahead of the SWC's own $109.4m estimate given to the State Funding Board. Calendar 2025 handle was $5.87bn (+10.8%) with $107.6m tax, and cumulative tax since launch stood at ~$493.9m after October 2026. The Council told the Comptroller's board it assumes a 'conservative' 5% growth in privilege tax for FY2026–FY2028 ($114.9m FY2027, $120.6m FY2028).",
+          "**Product scope.** Wagering is confined to sporting events; entertainment, political and novelty markets are illegal; college player props and in-game college team props are prohibited (Caesars was fined in October for 118 wagers on banned NCAA prop markets); in-play markets must use official league data under the Sports Gaming Act. Parlay and SGP mix — the key driver of hold in other states — is not disclosed, so Tennessee's actual margin profile remains opaque.",
+          "**Commercial implication.** For a challenger, the volume is real (~$6bn/yr) but incremental growth is now low single digits and skewed to the football season; the absence of operator-level data means share must be inferred from national patterns (FanDuel/DraftKings dominant), and the handle tax removes the usual lever of promo-led share-taking. The relevant question is not 'is the market growing' but 'can a differentiated product hold ≥10% while paying 2.1% of every stake to the state and federal governments'."
+        ],
+        "table": {
+          "note": "US $m — October series (SWC monthly reports)",
+          "columns": [
+            "Oct-26",
+            "Sep-26",
+            "Oct-25",
+            "Oct-24",
+            "Oct-23"
+          ],
+          "rows": [
+            {
+              "label": "Gross wagers",
+              "kind": "line",
+              "cells": [
+                "673.7",
+                "591.9",
+                "658.0",
+                "551.2",
+                "445.2"
+              ]
+            },
+            {
+              "label": "Adjustments",
+              "kind": "line",
+              "indent": true,
+              "cells": [
+                "4.5",
+                "3.3",
+                "4.3",
+                "3.4",
+                "1.4"
+              ],
+              "footnote": "Oct-25 and Sep-26 adjustments derived from reported wagers minus handle"
+            },
+            {
+              "label": "Gross handle (taxable)",
+              "kind": "emphasis",
+              "cells": [
+                "669.3",
+                "588.6",
+                "653.7",
+                "547.8",
+                "443.8"
+              ]
+            },
+            {
+              "label": "Privilege tax assessed",
+              "kind": "emphasis",
+              "cells": [
+                "12.38",
+                "10.88",
+                "12.1",
+                "10.13",
+                "8.19"
+              ],
+              "footnote": "Oct-24 tax computed at 1.85%; others as reported"
+            },
+            {
+              "label": "Gross handle YoY",
+              "kind": "line",
+              "cells": [
+                "+2.4%",
+                "+4.9%",
+                "+19.3%",
+                "+23.4%",
+                "~+9.5%"
+              ],
+              "footnote": "Oct-23 vs Oct-22 gross wagers ($405.3m); base definitions differ pre-Jul-23"
+            },
+            {
+              "label": "Adjustments % of wagers",
+              "kind": "line",
+              "cells": [
+                "0.67%",
+                "0.56%",
+                "0.65%",
+                "0.62%",
+                "0.31%"
+              ]
+            },
+            {
+              "label": "Implied GGR @10% hold (estimate)",
+              "kind": "line",
+              "cells": [
+                "~67",
+                "~59",
+                "~65",
+                "~55",
+                "~44"
+              ],
+              "footnote": "Analyst illustration only — SWC does not publish GGR"
+            },
+            {
+              "label": "Jan–Oct cumulative handle",
+              "kind": "line",
+              "cells": [
+                "5,010",
+                "4,341",
+                "4,640",
+                "n/a",
+                "n/a"
+              ],
+              "footnote": "Sep-26 YTD derived (5,010 − 669)"
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "October volume",
+            "takeaway": "Record $669,278,842 taxable handle in October 2026, but YoY growth has fallen from +19% to +2.4% in twelve months.",
+            "points": [
+              "SWC October 2026 report: $673.7m gross wagers, $4.5m adjustments, $669,278,842 gross handle, $12,381,659 privilege tax — exactly 1.85%.",
+              "Gross wagers rose 13.8% on September's $591.9m and 2.4% on October 2025's $658.0m; taxable handle +13.7% MoM, +2.4% YoY.",
+              "October is structurally the peak month (NFL, college football, MLB post-season, NBA/NHL openers); September's $588.6m is the fifth-largest month in state history."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Growth trajectory",
+            "takeaway": "October handle series shows growth decelerating from roughly +23% and +19% to +2.4% in 2026; the market is maturing.",
+            "points": [
+              "October series: $375.3m (2021), $405.3m gross wagers (2022), $443.8m (2023), $547.8m (2024), $653.7m (2025), $669.3m (2026); growth roughly +8%, +9%, +23%, +19%, +2.4%.",
+              "January–October 2026 handle $5.01bn, +8% on $4.64bn; deceleration concentrated in autumn — September +4.9%, October +2.4%.",
+              "Per-capita saturation likely: October handle ≈ $93 per resident on a ~7.2m population (our calculation) for a nine-operator product set.",
+              "From February to late September 2026 Kalshi ran sports-event contracts under a federal injunction, siphoning NFL/college volume the SWC cannot count; SWC commentary absent."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Revenue invisible",
+            "takeaway": "Since 1 July 2023 the SWC publishes only wagers, adjustments, handle and tax; GGR, hold and promo spend are unavailable from the regulator.",
+            "points": [
+              "AGA estimated 2025 GGR at $700.2m (+22.1%) using an adjusted national hold; RG.org modelled an 11.19% hold in March 2026 — models, not reported data.",
+              "For October 2026 an 8–12% hold range implies GGR of roughly $54–80m (estimate).",
+              "Any operator entering must model Tennessee P&L on its own hold assumptions."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Fiscal years",
+            "takeaway": "FY2026 handle ~$6.00bn with ~$111.0m tax (+7.3%), modestly ahead of the SWC's own $109.4m estimate.",
+            "points": [
+              "FY2024 handle $4.73bn (tax $87.6m); FY2025 $5.59bn ($103.4m); FY2026 ~$6.00bn (~$111.0m) per tallies of monthly SWC reports.",
+              "Calendar 2025 handle $5.87bn (+10.8%) with $107.6m tax; cumulative tax since launch ~$493.9m after October 2026.",
+              "Council assumes 'conservative' 5% privilege tax growth for FY2026–FY2028: $114.9m FY2027, $120.6m FY2028."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Product scope",
+            "takeaway": "Wagering is confined to sporting events and parlay/SGP mix is undisclosed, so Tennessee's actual margin profile remains opaque.",
+            "points": [
+              "Entertainment, political and novelty markets are illegal; college player props and in-game college team props prohibited.",
+              "Caesars fined in October for 118 wagers on banned NCAA prop markets.",
+              "In-play markets must use official league data under the Sports Gaming Act."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Commercial implication",
+            "takeaway": "Volume is real (~$6bn/yr) but incremental growth is low single digits, football-skewed, and the handle tax removes promo-led share-taking.",
+            "points": [
+              "Absence of operator-level data means share must be inferred from national patterns (FanDuel/DraftKings dominant).",
+              "Relevant question: can a differentiated product hold ≥10% while paying 2.1% of every stake to state and federal governments."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Licensing regime and operator landscape",
+        "headline": "Open-entry licensing with a $750,000 annual fee and no casino tether; nine national brands remain after consolidation, and the SWC discloses no operator-level data.",
+        "narrative": [
+          "**Legal basis and regulator.** The Tennessee Sports Gaming Act (HB 1/SB 16, 2019; T.C.A. §4-49-101 et seq.) authorised online-only sports wagering, which launched 1 November 2020 under the Tennessee Education Lottery. Public Chapter 593 (2021) transferred regulation to the Sports Wagering Advisory Council from 1 January 2022, since renamed the Sports Wagering Council (SWC), an independent body with a nine-member council (Chair Billy Orgel), Executive Director Mary Beth Thomas and a staff of about 20. The SWC licenses operators, registers vendors, licenses fantasy operators, assesses the privilege tax, audits licensees and pursues unlicensed operators; its rules sit in Chapter 1350 of the Tennessee administrative code.",
+          "**Licence types and fees.** A Sports Gaming Operator Licence carries a $50,000 non-refundable application fee and a $750,000 annual licence fee in the first year; from the second year the fee is tiered — $750,000 for licensees with ≥$100m of gross wagers in the preceding 12 months, $375,000 below that (PC 450, 2023). Vendors (platform, risk, payments, geolocation etc.) register for three years at $150,000 paid in $50,000 instalments; sports data-feed and software vendors pay $75,000 over three years. Key personnel must be individually approved; changes in key personnel or 5% ownership must be reported within three business days. There is no licence cap, no requirement to partner with a land-based entity (there is none), and no local-ownership rule — Tennessee is one of the few genuinely open US markets. Operators must satisfy technical standards (Chapter 1350-03), responsible-gaming plans, geofencing and reporting (daily/weekly/monthly tax calculations; monthly report by the fifth business day).",
+          "**Who is licensed.** The SWC register on 6 October 2026 listed nine sportsbooks: FanDuel, DraftKings (Crown TN Gaming LLC), BetMGM (BetMGM LLC), Caesars Sportsbook (American Wagering Inc.), Fanatics Sportsbook, bet365 (Hillside (Tennessee) LLC, licensed 11 Feb 2025), Hard Rock Bet (Seminole Hard Rock Digital LLC, 27 Jul 2022), theScore Bet (Penn) and Bally Bet. The field has thinned: the SWC's November 2025 presentation to the State Funding Board referred to annual licensure of 12 sports betting platforms, and VIP Play appeared on third-party lists in March 2026 but not on the October register; earlier exits include Action 24/7, Wagr, SuperBook and Betly. Licence count is therefore 9 versus 12 a year earlier — exits, not denials, drive the change.",
+          "**Market shares.** The SWC does not publish operator-level handle or revenue and Tennessee has no public operator reporting, so leader shares are n/a from primary sources. National patterns (FanDuel and DraftKings together typically 65–75% of US online handle, BetMGM, Caesars, Fanatics and bet365 fighting for the rest) are the only available guide; a ≥$100m-wagers threshold for the full licence fee implies some of the smaller brands may be under that line.",
+          "**Fantasy sports.** Paid fantasy operators are separately licensed by the SWC (16 on the register at 6 Oct 2026, 19 a year earlier) and taxed at 6% of adjusted revenues via quarterly returns to the Department of Revenue. The Underdog dispute shows the SWC treats a fantasy licence as leverage over affiliated unlicensed products.",
+          "**Commercial implication.** The fixed cost of entry (~$0.8m in year one, ~$0.75m p.a. thereafter at scale, plus vendor fees passed through) is modest for a funded operator but material against a sub-$100m handle book paying 2.1% of stakes in state and federal levies before marketing. With no exclusivity, no skins and a transparent rulebook, Tennessee is easy to enter and hard to win; the practical barrier is customer acquisition against entrenched nationals in a market where promo stakes are themselves taxed."
+        ],
+        "table": {
+          "note": "Licensing — Tennessee Sports Gaming Act / SWC Rules Ch. 1350-01",
+          "columns": [
+            "Item",
+            "Terms",
+            "Source / note"
+          ],
+          "rows": [
+            {
+              "label": "Operator application fee",
+              "kind": "line",
+              "cells": [
+                "$50,000 non-refundable, credited against licence fee",
+                "Rule 1350-01-.05; T.C.A. §4-49"
+              ]
+            },
+            {
+              "label": "Operator annual licence fee",
+              "kind": "emphasis",
+              "cells": [
+                "$750,000 year one; thereafter $750,000 (≥$100m wagers) or $375,000 (<$100m)",
+                "PC 450 (2023), Fiscal Memo FM1360"
+              ]
+            },
+            {
+              "label": "Vendor registration (3-yr)",
+              "kind": "line",
+              "cells": [
+                "$150,000 ($50,000 at registration + two anniversaries)",
+                "Rule 1350-01-.04"
+              ]
+            },
+            {
+              "label": "Data-feed / software vendor (3-yr)",
+              "kind": "line",
+              "cells": [
+                "$75,000 ($25,000 instalments)",
+                "Rule 1350-01-.04"
+              ]
+            },
+            {
+              "label": "Licence cap / tether",
+              "kind": "line",
+              "cells": [
+                "None; no land-based partner required",
+                "Act"
+              ]
+            },
+            {
+              "label": "Administrative fine cap",
+              "kind": "line",
+              "cells": [
+                "Up to $25,000 per violation",
+                "T.C.A. §4-49-127; SWC audit 2024"
+              ]
+            },
+            {
+              "label": "Licensed sportsbooks (6 Oct 2026)",
+              "kind": "emphasis",
+              "cells": [
+                "9: FanDuel, DraftKings, BetMGM, Caesars, Fanatics, bet365, Hard Rock Bet, theScore Bet, Bally Bet",
+                "SWC register; 12 platforms cited Nov-25"
+              ]
+            },
+            {
+              "label": "bet365 — Hillside (Tennessee) LLC",
+              "kind": "line",
+              "indent": true,
+              "cells": [
+                "Licensed 11 Feb 2025",
+                "SWC register"
+              ]
+            },
+            {
+              "label": "Hard Rock Bet — Seminole Hard Rock Digital",
+              "kind": "line",
+              "indent": true,
+              "cells": [
+                "Licensed 27 Jul 2022",
+                "SWC register"
+              ]
+            },
+            {
+              "label": "FanDuel / DraftKings / BetMGM",
+              "kind": "line",
+              "indent": true,
+              "cells": [
+                "Launch cohort, 1 Nov 2020",
+                "SWC register"
+              ]
+            },
+            {
+              "label": "Fantasy operators / vendors",
+              "kind": "line",
+              "cells": [
+                "16 licensed fantasy operators (Oct-26); 59 registered vendors (Nov-25)",
+                "SWC register; State Funding Board"
+              ]
+            },
+            {
+              "label": "Operator market shares",
+              "kind": "line",
+              "cells": [
+                "n/a — not disclosed by SWC",
+                "No operator-level reporting"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Legal basis",
+            "takeaway": "The 2019 Sports Gaming Act authorised online-only wagering, launched 1 November 2020, now regulated by the independent Sports Wagering Council.",
+            "points": [
+              "Tennessee Sports Gaming Act (HB 1/SB 16, 2019; T.C.A. §4-49-101 et seq.); launched under the Tennessee Education Lottery.",
+              "Public Chapter 593 (2021) transferred regulation to the Sports Wagering Advisory Council from 1 January 2022, since renamed the SWC.",
+              "Nine-member council (Chair Billy Orgel), Executive Director Mary Beth Thomas, staff of about 20; rules in Chapter 1350 of the administrative code.",
+              "SWC licenses operators, registers vendors, licenses fantasy operators, assesses privilege tax, audits licensees and pursues unlicensed operators."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Licence fees",
+            "takeaway": "Open-entry licensing: $50,000 application fee, $750,000 annual fee, no licence cap and no land-based tether.",
+            "points": [
+              "From year two fee is tiered: $750,000 for ≥$100m gross wagers in preceding 12 months, $375,000 below that (PC 450, 2023).",
+              "Vendors register for three years at $150,000 in $50,000 instalments; data-feed and software vendors pay $75,000 over three years.",
+              "Key personnel individually approved; changes in key personnel or 5% ownership reported within three business days.",
+              "No local-ownership rule; operators must meet technical standards (Chapter 1350-03), RG plans, geofencing and daily/weekly/monthly reporting."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Licensed operators",
+            "takeaway": "Nine sportsbooks on the 6 October 2026 register versus 12 a year earlier; exits, not denials, drive the change.",
+            "points": [
+              "FanDuel, DraftKings (Crown TN Gaming LLC), BetMGM, Caesars (American Wagering Inc.), Fanatics, bet365 (Hillside (Tennessee) LLC, 11 Feb 2025), Hard Rock Bet (27 Jul 2022), theScore Bet (Penn), Bally Bet.",
+              "November 2025 SWC presentation referred to 12 platforms; VIP Play on third-party lists in March 2026 but not October register.",
+              "Earlier exits include Action 24/7, Wagr, SuperBook and Betly."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Market shares",
+            "takeaway": "The SWC publishes no operator-level handle or revenue, so leader shares are n/a from primary sources.",
+            "points": [
+              "National patterns are the only guide: FanDuel and DraftKings typically 65–75% of US online handle; BetMGM, Caesars, Fanatics, bet365 fight for the rest.",
+              "The ≥$100m-wagers fee threshold implies some smaller brands may be under that line."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Fantasy sports",
+            "takeaway": "Paid fantasy is separately licensed (16 operators at 6 Oct 2026, 19 a year earlier) and taxed at 6% of adjusted revenues.",
+            "points": [
+              "Tax paid via quarterly returns to the Department of Revenue.",
+              "The Underdog dispute shows the SWC treats a fantasy licence as leverage over affiliated unlicensed products."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Commercial implication",
+            "takeaway": "Entry cost (~$0.8m year one, ~$0.75m p.a. at scale) is modest, but Tennessee is easy to enter and hard to win.",
+            "points": [
+              "Fixed cost is material against a sub-$100m handle book paying 2.1% of stakes in state and federal levies before marketing.",
+              "No exclusivity, no skins, transparent rulebook; the practical barrier is customer acquisition against entrenched nationals where promo stakes are taxed."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Tax regime and fiscal take",
+        "headline": "The only handle tax in the US — 1.85% of stakes plus 0.25% federal excise — delivers the state ~$111m a year with zero hold risk, and transfers all margin volatility to operators.",
+        "narrative": [
+          "**Base and rate.** T.C.A. §4-49-104 imposes a privilege tax of 1.85% on each licensee's gross handle, payable monthly on the preceding calendar month. Licensees may deduct the federal excise tax paid (0.25% of wagers) and account for cancelled or voided wagers; they may not deduct winning payouts, promotional wagers or promotional payouts. The regime took effect 1 July 2023 under Public Chapter 450, replacing a 20% tax on adjusted gross income that had been coupled with a 10% minimum-hold requirement (operators below 10% paid a $25,000 fine or the tax shortfall) — a structure the SWC itself described as mathematically equivalent to ~2% of handle. The switch simplified administration (the SWC no longer reconciles payouts) and made state revenue a pure function of volume.",
+          "**What it means for operator economics.** At a 10% hold the 1.85% levy equals 18.5% of GGR; at an 8% hold (a bad NFL month) it is 23.1%; at 12% it is 15.4%. Add the federal excise (2.5% of GGR at 10% hold) and the all-in burden is roughly 17–26% of GGR depending on margin. Crucially, bonus bets are taxed when wagered, so a $100 free bet costs the operator its P&L cost plus $1.85 of tax plus $0.25 excise — Tennessee is structurally hostile to promotion-led acquisition and rewards operators with high parlay mix and disciplined bonusing. On a GGR-equivalent basis Tennessee sits between low-tax states (Nevada/Iowa 6.75%) and the high-tax tier (New York 51%, Illinois' graduated 20–40% plus per-bet surcharge), but with none of the downside cushioning a GGR tax gives in low-hold months.",
+          "**Fiscal take and distribution.** Privilege tax was $87.6m in FY2024, $103.4m in FY2025 and ~$111.0m in FY2026, with the SWC projecting $114.9m (FY2027) and $120.6m (FY2028) on a 5% growth assumption. Calendar 2025 yielded $107.6m, and January–October 2026 $92.8m; cumulative collections reached ~$493.9m. The statutory split is 80% to the Lottery for Education Account, 15% to local governments and 5% to the Department of Mental Health for problem-gambling programmes. The Comptroller's State Funding Board minutes (Nov 2025) record that 2025 legislation changed the onward direction of the 80% education share (the SWC indicated the privilege tax would fill a gap in the lottery scholarship programme); the precise mechanism is [unverified] in this brief.",
+          "**Fantasy and player taxes.** Fantasy contests are taxed at 6% of adjusted revenues (Dept of Revenue, quarterly). Tennessee has no state income tax on wagering winnings (the Hall tax on interest/dividends was repealed from 2021), so players face only federal withholding — a modest demand-side advantage over neighbours such as Kentucky, Arkansas and Virginia.",
+          "**Direction of travel.** There is no active proposal to change the 1.85% rate; the Council's public messaging emphasises that handle taxation gives the state a predictable stream regardless of bettor outcomes, and the record October tax underlines the point for legislators. The risk for operators is asymmetric: a future legislature can raise the rate on a base that is simple to audit, and any national move toward GGR-based 'fairness' arguments has no constituency in Nashville. Conversely, the Council's willingness to tier licence fees in 2023 shows some sensitivity to smaller operators.",
+          "**Commercial implication.** Model Tennessee on a stake-tax basis: for every $100m of handle, budget $1.85m state tax + $0.25m federal excise + ~$0.75m licence fee ≈ 2.85% of handle in fixed and volume levies before data, platform, payments and marketing. At a 9% hold that is ~32% of GGR; at 12% it is ~24%. Only operators with structurally high hold (parlay-heavy, low-promo) clear a reasonable contribution margin at sub-5% share."
+        ],
+        "table": {
+          "note": "US $m — privilege tax and effective burden",
+          "columns": [
+            "FY2024",
+            "FY2025",
+            "FY2026",
+            "FY2027E (SWC)",
+            "FY2028E (SWC)"
+          ],
+          "rows": [
+            {
+              "label": "Gross handle (Jul–Jun)",
+              "kind": "line",
+              "cells": [
+                "4,733.5",
+                "5,590.6",
+                "~6,000",
+                "n/a",
+                "n/a"
+              ],
+              "footnote": "FY2026 from tallies of SWC monthly reports (secondary); FY2024–25 per SWC/Comptroller"
+            },
+            {
+              "label": "Privilege tax (1.85% of handle)",
+              "kind": "emphasis",
+              "cells": [
+                "87.6",
+                "103.4",
+                "~111.0",
+                "114.9",
+                "120.6"
+              ],
+              "footnote": "SWC estimated $109.4m for FY2026; outturn ~1.5% ahead"
+            },
+            {
+              "label": "YoY tax growth",
+              "kind": "line",
+              "cells": [
+                "+18%",
+                "+18.1%",
+                "+7.3%",
+                "+3.5% (est.)",
+                "+5.0% (est.)"
+              ]
+            },
+            {
+              "label": "Distribution — education (80%)",
+              "kind": "line",
+              "indent": true,
+              "cells": [
+                "70.1",
+                "82.7",
+                "~88.8",
+                "~91.9",
+                "~96.5"
+              ],
+              "footnote": "Lottery for Education Account; 2025 legislation altered onward use [unverified]"
+            },
+            {
+              "label": "Distribution — local governments (15%)",
+              "kind": "line",
+              "indent": true,
+              "cells": [
+                "13.1",
+                "15.5",
+                "~16.7",
+                "~17.2",
+                "~18.1"
+              ]
+            },
+            {
+              "label": "Distribution — mental health (5%)",
+              "kind": "line",
+              "indent": true,
+              "cells": [
+                "4.4",
+                "5.2",
+                "~5.6",
+                "~5.7",
+                "~6.0"
+              ]
+            },
+            {
+              "label": "Effective state tax as % of GGR at 8% / 10% / 12% hold",
+              "kind": "line",
+              "cells": [
+                "23.1% / 18.5% / 15.4%",
+                "same",
+                "same",
+                "same",
+                "same"
+              ],
+              "footnote": "Analyst calculation; federal excise adds ~2.1–3.1% of GGR"
+            },
+            {
+              "label": "Fantasy sports tax",
+              "kind": "line",
+              "cells": [
+                "6% of adjusted revenues",
+                "quarterly to Dept of Revenue",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "label": "Player tax on winnings",
+              "kind": "line",
+              "cells": [
+                "None at state level",
+                "federal only",
+                "",
+                "",
+                ""
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Base and rate",
+            "takeaway": "The only US handle tax: 1.85% of gross handle monthly, with no deduction for payouts or promotional wagers.",
+            "points": [
+              "T.C.A. §4-49-104; licensees may deduct federal excise (0.25% of wagers) and cancelled/voided wagers only.",
+              "Effective 1 July 2023 under Public Chapter 450, replacing a 20% AGI tax coupled with a 10% minimum-hold requirement ($25,000 fine or tax shortfall).",
+              "SWC described the old structure as mathematically equivalent to ~2% of handle; the switch made state revenue a pure function of volume."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Operator economics",
+            "takeaway": "All-in burden is roughly 17–26% of GGR depending on margin, and bonus bets are taxed when wagered.",
+            "points": [
+              "At 10% hold the 1.85% levy equals 18.5% of GGR; at 8% hold 23.1%; at 12% 15.4%; federal excise adds 2.5% of GGR at 10% hold.",
+              "A $100 free bet costs P&L cost plus $1.85 tax plus $0.25 excise — structurally hostile to promotion-led acquisition.",
+              "GGR-equivalent sits between Nevada/Iowa 6.75% and New York 51% or Illinois' graduated 20–40% plus per-bet surcharge, with no low-hold cushion."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Fiscal take",
+            "takeaway": "Privilege tax reached ~$111.0m in FY2026, with cumulative collections ~$493.9m, split 80/15/5 to education, local government and mental health.",
+            "points": [
+              "$87.6m FY2024, $103.4m FY2025; SWC projects $114.9m FY2027 and $120.6m FY2028 on 5% growth.",
+              "Calendar 2025 $107.6m; January–October 2026 $92.8m.",
+              "State Funding Board minutes (Nov 2025) record 2025 legislation changed onward direction of the 80% education share; mechanism [unverified]."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Fantasy and player taxes",
+            "takeaway": "Fantasy taxed at 6% of adjusted revenues; no state income tax on winnings gives a modest demand-side advantage.",
+            "points": [
+              "Hall tax on interest/dividends repealed from 2021; players face only federal withholding.",
+              "Advantage over neighbours such as Kentucky, Arkansas and Virginia."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Direction of travel",
+            "takeaway": "No active proposal to change 1.85%, but operator risk is asymmetric: a legislature can raise the rate on an easily audited base.",
+            "points": [
+              "Council messaging emphasises predictable revenue regardless of bettor outcomes; record October tax underlines this for legislators.",
+              "GGR-based 'fairness' arguments have no constituency in Nashville.",
+              "The 2023 licence-fee tiering shows some sensitivity to smaller operators."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Commercial implication",
+            "takeaway": "Per $100m handle budget ≈ 2.85% in levies and licence fee before data, platform, payments and marketing.",
+            "points": [
+              "$1.85m state tax + $0.25m federal excise + ~$0.75m licence fee per $100m handle.",
+              "At 9% hold that is ~32% of GGR; at 12% ~24%.",
+              "Only structurally high-hold (parlay-heavy, low-promo) operators clear a reasonable contribution margin at sub-5% share."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Enforcement, prediction markets and the unlicensed market",
+        "headline": "The Sixth Circuit handed Tennessee the legal high ground over sports-event contracts on 25 Sept 2026; the SWC is now pressing Kalshi, Underdog and 30 offshore books, and the sweepstakes ban is law.",
+        "narrative": [
+          "**Prediction markets — the timeline.** On 9 January 2026 the SWC issued cease-and-desist letters to Kalshi, Polymarket and Crypto.com demanding they stop offering sports-event contracts to Tennesseans, void open positions and refund deposits by 31 January, copying Attorney General Jonathan Skrmetti. Kalshi sued in the Middle District of Tennessee and obtained a TRO on 12 January and a preliminary injunction in February (Judge Trauger), on the theory that its contracts are CEA 'swaps' under exclusive CFTC jurisdiction. Tennessee officials (Orgel, Thomas, Skrmetti — notably not the Council itself) appealed. On 25 September 2026 a unanimous Sixth Circuit panel (Judge Gibbons; KalshiEX LLC v. Schuler/Orgel, Nos. 26-3196 and 26-5235) affirmed Ohio's denial of an injunction and vacated Tennessee's, holding Kalshi had not shown its sports-event contracts are swaps — the triggering event must be inherently associated with a financial consequence — and that, even if they were, the CEA neither expressly nor impliedly preempts state gambling law. Kalshi petitioned for rehearing on 9 October 2026; the Third Circuit has ruled the other way in New Jersey and a Supreme Court petition in that case is pending, so the question is unresolved nationally even though Tennessee's enforcement footing is restored.",
+          "**Underdog.** Underdog began offering sports-event contracts in Tennessee in August 2026 through brokerage/exchange affiliates while a separate affiliate holds a Tennessee fantasy licence. The SWC's 9 October C&D threatened penalties and that licence; Underdog sued the AG and SWC officials in Nashville federal court in mid-October. This is the first case where the Council has used a licence as leverage against a hybrid product, and it will define whether licensed operators can run exchange-style sports products in-state.",
+          "**Offshore and unlicensed sportsbooks.** The SWC has become one of the most active state regulators against offshore books: by 9 September 2026 it had served 30 illegal entities with C&D demands and assessed $1.25m in fines, including $100,000 each to ThunderPick.io and HeritageSports.eu; nine operators (Bovada, Sportszino, BetWhale, Kickr, VoltageBet among them) had ceased Tennessee operations. Further C&Ds went to Sportbet and FullStarSportsbook on 30 September. Collection of fines from offshore entities is, in practice, limited, but the programme raises the reputational and payment-rail cost of serving Tennessee and is cited by the Council as protecting the licensed tax base.",
+          "**Sweepstakes casinos.** After AG C&Ds in late 2025 prompted most platforms to leave, SB 2136/HB 1885 (Public Chapter 1117) was signed on 22 May 2026, prohibiting dual- or multi-currency sweepstakes games that replicate casino gambling (slots, video poker, bingo, lottery-style and table games), enforced under the Consumer Protection Act with felony exposure for operating or promoting such platforms. Tennessee became the seventh state with an express ban; the practical effect was to codify an exit that had already occurred.",
+          "**Licensee compliance.** The Council's 6 October 2026 meeting approved settled fines on Caesars of $1,314.45 (118 wagers on prohibited NCAA prop markets) and $3,000 (a self-excluded customer permitted to open an account after a manual KYC override). Chair Orgel and member Torbett criticised the recurring 'human error' explanation and the small sums relative to investigative effort, with Torbett proposing escalating flat fines for repeat human-error violations; Executive Director Thomas defended settlements as resource-efficient. Expect a formal penalty matrix in 2027. The statutory cap remains $25,000 per violation.",
+          "**Political direction.** Tennessee's political economy is conservative on gambling expansion (no casinos, no iGaming, sweepstakes banned) but protective of the sports-betting tax stream. The SWC lobbied the CFTC in 2025 to bar sports-event contracts nationally, the AG joined a 38-state amicus effort, and the General Assembly has shown no appetite for iGaming. For a licensed operator this is a favourable enforcement environment; for anyone contemplating a grey-market or exchange product, Tennessee is now one of the riskiest states in the country."
+        ],
+        "table": {
+          "note": "Enforcement and litigation scorecard (as at early Nov 2026)",
+          "columns": [
+            "Metric / event",
+            "Value or status",
+            "Date / source"
+          ],
+          "rows": [
+            {
+              "label": "C&D demands served on illegal sportsbooks",
+              "kind": "emphasis",
+              "cells": [
+                "30 entities",
+                "SWC newsroom, 9 Sep 2026"
+              ]
+            },
+            {
+              "label": "Fines assessed on illegal sportsbooks (cumulative)",
+              "kind": "line",
+              "cells": [
+                "$1,250,000",
+                "SWC newsroom, 9 Sep 2026"
+              ]
+            },
+            {
+              "label": "Illegal operators exited Tennessee",
+              "kind": "line",
+              "cells": [
+                "9 (Bovada, Sportszino, BetWhale, Kickr, VoltageBet…)",
+                "SWC newsroom"
+              ]
+            },
+            {
+              "label": "Latest C&Ds",
+              "kind": "line",
+              "cells": [
+                "Sportbet, FullStarSportsbook",
+                "SWC, 30 Sep 2026"
+              ]
+            },
+            {
+              "label": "Licensee fines approved",
+              "kind": "line",
+              "cells": [
+                "Caesars $4,314.45 (two violations)",
+                "SWC meeting, 6 Oct 2026"
+              ]
+            },
+            {
+              "label": "Prediction-market C&Ds",
+              "kind": "line",
+              "cells": [
+                "Kalshi, Polymarket, Crypto.com (9 Jan 2026); Underdog (9 Oct 2026)",
+                "SWC letters"
+              ]
+            },
+            {
+              "label": "Kalshi v. Tennessee — district court",
+              "kind": "line",
+              "cells": [
+                "TRO 12 Jan 2026; preliminary injunction Feb 2026",
+                "M.D. Tenn. (Trauger J.)"
+              ]
+            },
+            {
+              "label": "Kalshi — Sixth Circuit",
+              "kind": "emphasis",
+              "cells": [
+                "Injunction vacated; contracts not shown to be swaps; no CEA preemption",
+                "25 Sep 2026, Nos. 26-3196/26-5235"
+              ]
+            },
+            {
+              "label": "Kalshi — rehearing petition",
+              "kind": "line",
+              "cells": [
+                "Filed; pending",
+                "9 Oct 2026"
+              ]
+            },
+            {
+              "label": "Underdog v. Skrmetti et al.",
+              "kind": "line",
+              "cells": [
+                "Filed M.D. Tenn.; fantasy licence at risk",
+                "mid-Oct 2026"
+              ]
+            },
+            {
+              "label": "Sweepstakes casino ban",
+              "kind": "line",
+              "cells": [
+                "Public Chapter 1117 (SB 2136/HB 1885) in force",
+                "Signed 22 May 2026"
+              ]
+            },
+            {
+              "label": "Statutory fine cap per violation",
+              "kind": "line",
+              "cells": [
+                "$25,000",
+                "T.C.A. §4-49-127"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Prediction markets",
+            "takeaway": "On 25 September 2026 the Sixth Circuit vacated Kalshi's injunction, restoring Tennessee's enforcement footing, though the question remains nationally unresolved.",
+            "points": [
+              "9 January 2026 C&Ds to Kalshi, Polymarket and Crypto.com demanding exit, voided positions and refunds by 31 January, copying AG Jonathan Skrmetti.",
+              "Kalshi obtained a TRO on 12 January and preliminary injunction in February (Judge Trauger) arguing contracts are CEA 'swaps' under exclusive CFTC jurisdiction.",
+              "Unanimous panel (Judge Gibbons; Nos. 26-3196 and 26-5235) held contracts not shown to be swaps and CEA does not preempt state gambling law.",
+              "Kalshi petitioned for rehearing 9 October 2026; Third Circuit ruled oppositely in New Jersey with a Supreme Court petition pending."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Underdog",
+            "takeaway": "The SWC's 9 October C&D is the first use of a fantasy licence as leverage against a hybrid exchange product.",
+            "points": [
+              "Underdog began sports-event contracts in Tennessee in August 2026 via brokerage/exchange affiliates while a separate affiliate holds a fantasy licence.",
+              "Underdog sued the AG and SWC officials in Nashville federal court in mid-October.",
+              "Case will define whether licensed operators can run exchange-style sports products in-state."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Offshore sportsbooks",
+            "takeaway": "By 9 September 2026 the SWC had served 30 illegal entities with C&Ds and assessed $1.25m in fines.",
+            "points": [
+              "$100,000 each to ThunderPick.io and HeritageSports.eu; nine operators (Bovada, Sportszino, BetWhale, Kickr, VoltageBet among them) ceased Tennessee operations.",
+              "Further C&Ds to Sportbet and FullStarSportsbook on 30 September.",
+              "Fine collection from offshore entities is limited in practice, but the programme raises reputational and payment-rail costs."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Sweepstakes ban",
+            "takeaway": "Public Chapter 1117, signed 22 May 2026, made Tennessee the seventh state with an express sweepstakes ban, codifying an exit already underway.",
+            "points": [
+              "SB 2136/HB 1885 prohibits dual- or multi-currency sweepstakes replicating slots, video poker, bingo, lottery-style and table games.",
+              "Enforced under the Consumer Protection Act with felony exposure for operating or promoting such platforms.",
+              "AG C&Ds in late 2025 had already prompted most platforms to leave."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Licensee compliance",
+            "takeaway": "Small settled Caesars fines ($1,314.45 and $3,000) drew Council criticism; expect a formal penalty matrix in 2027.",
+            "points": [
+              "Fines covered 118 wagers on prohibited NCAA prop markets and a self-excluded customer admitted after a manual KYC override.",
+              "Chair Orgel and member Torbett criticised recurring 'human error' explanations; Torbett proposed escalating flat fines for repeat violations.",
+              "Executive Director Thomas defended settlements as resource-efficient; statutory cap remains $25,000 per violation."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Political direction",
+            "takeaway": "Tennessee is favourable for licensed operators but now one of the riskiest states for grey-market or exchange products.",
+            "points": [
+              "Conservative on expansion: no casinos, no iGaming, sweepstakes banned; protective of the sports-betting tax stream.",
+              "SWC lobbied the CFTC in 2025 to bar sports-event contracts nationally; AG joined a 38-state amicus effort; no appetite for iGaming."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Payments, responsible gambling, advertising and product rules",
+        "headline": "Conventional US consumer-protection stack with two hard edges: no credit-card funding or credit of any kind, and a regulator-run statewide self-exclusion list with real enforcement.",
+        "narrative": [
+          "**Payments.** Accounts may be funded only by cash-initiated methods — electronic bank transfer/ACH, debit cards and the usual e-wallets that draw on them; the Sports Gaming Act prohibits licensees from offering, accepting or extending credit, and credit cards are barred outright (SWC Executive Director testimony to the US Senate). Rules require segregation of any credit-card-originated funds in global wallets, prevention of negative balances, account lock after three failed log-ins and suspension after five failed deposit attempts within a 24-hour window (amended from the earlier ACH-only formulation in the 2024–25 rule revisions). Mobile money and crypto are not relevant to this market; payment friction is low and debit acceptance is the main variable.",
+          "**Responsible gambling.** Minimum age 21; geolocation to Tennessee for every wager. The SWC manages a statewide voluntary self-exclusion list shared with all licensees, under which the individual becomes a 'prohibited participant', the account must be suspended and no marketing may be sent; licensees must also offer licensee-specific exclusion and player-set limits on deposits, wagers, losses and session time, and must notify customers before imposing operator-side limits. 5% of privilege tax (~$5.6m in FY2026) funds the Department of Mental Health's problem-gambling programmes; the Tennessee REDLINE (1-800-889-9789) is the mandated helpline. The Caesars self-exclusion breach fined in October illustrates that the SWC audits these controls at account level.",
+          "**Product restrictions.** Wagering is limited to sporting events on the SWC's approved list; no entertainment, award-show or political markets. College player props and in-game college team props are prohibited; in-play wagers must be settled on official league data. Fantasy contests are separately regulated with their own self-exclusion form. These restrictions trim the SGP/prop mix relative to Nevada or New Jersey and should be factored into hold assumptions.",
+          "**Advertising.** Tennessee has no statutory advertising time bans or affiliate licensing regime; SWC rules (Chapter 1350-03) prohibit marketing to under-21s and self-excluded persons and require responsible-gaming messaging. Compared with Ohio or Massachusetts the advertising rulebook is light; the real constraint on promotion is fiscal — the handle tax applies to bonus stakes.",
+          "**Commercial implication.** Nothing in the payments or RG stack is unusual for an operator already live in other US states; the integration burden is the SWC's statewide exclusion feed (weekly transmission of licensee lists, monthly self-exclusion report) and the Kaseware compliance portal. The compliance risk is in manual overrides and market-catalogue errors — exactly the 'human error' categories the Council is now targeting with escalating penalties."
+        ],
+        "table": {
+          "note": "Consumer-protection and product rules — Tennessee Sports Gaming Act and SWC Rules Ch. 1350",
+          "columns": [
+            "Rule",
+            "Requirement",
+            "Source"
+          ],
+          "rows": [
+            {
+              "label": "Minimum age / location",
+              "kind": "line",
+              "cells": [
+                "21+; physically in Tennessee (geolocation)",
+                "Act; Rule 1350-01"
+              ]
+            },
+            {
+              "label": "Credit cards / credit",
+              "kind": "emphasis",
+              "cells": [
+                "Prohibited; no credit may be offered or extended",
+                "Act; SWC testimony"
+              ]
+            },
+            {
+              "label": "Accepted funding",
+              "kind": "line",
+              "cells": [
+                "Cash-initiated: ACH/bank transfer, debit card, linked e-wallets",
+                "SWC testimony"
+              ]
+            },
+            {
+              "label": "Failed deposit attempts",
+              "kind": "line",
+              "cells": [
+                "Account suspended after 5 failures in 24 hours",
+                "Rule 1350-01-.08 (2024/25 amendment)"
+              ]
+            },
+            {
+              "label": "Self-exclusion",
+              "kind": "line",
+              "cells": [
+                "Statewide list run by SWC + licensee-specific lists; no marketing to excluded",
+                "Act; Rule 1350-01-.07(12)"
+              ]
+            },
+            {
+              "label": "Player limits",
+              "kind": "line",
+              "cells": [
+                "Deposit, wager, loss, session-time limits; notice before operator-imposed limits",
+                "Rule 1350-01; 2025 RG rule changes"
+              ]
+            },
+            {
+              "label": "Problem-gambling funding",
+              "kind": "line",
+              "cells": [
+                "5% of privilege tax to Dept of Mental Health (~$5.6m FY2026)",
+                "T.C.A. §4-49-104(e)"
+              ]
+            },
+            {
+              "label": "College wagering",
+              "kind": "line",
+              "cells": [
+                "No college player props; no in-game college team props",
+                "SWC rules; Caesars fine Oct-26"
+              ]
+            },
+            {
+              "label": "Non-sport markets",
+              "kind": "line",
+              "cells": [
+                "Prohibited (entertainment, politics)",
+                "Act"
+              ]
+            },
+            {
+              "label": "In-play data",
+              "kind": "line",
+              "cells": [
+                "Official league data required for in-play wagers",
+                "Act"
+              ]
+            },
+            {
+              "label": "Advertising",
+              "kind": "line",
+              "cells": [
+                "No time bans; no targeting of under-21s or self-excluded; RG messaging required",
+                "Rule 1350-03"
+              ]
+            },
+            {
+              "label": "Helpline",
+              "kind": "line",
+              "cells": [
+                "Tennessee REDLINE 1-800-889-9789",
+                "SWC"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Payments",
+            "takeaway": "Cash-initiated funding only — no credit cards and no credit of any kind; payment friction is low.",
+            "points": [
+              "Permitted: electronic bank transfer/ACH, debit cards and e-wallets drawing on them; credit cards barred (SWC Executive Director testimony to US Senate).",
+              "Rules require segregation of credit-card-originated funds in global wallets, no negative balances, lock after three failed log-ins, suspension after five failed deposits in 24 hours.",
+              "Mobile money and crypto not relevant; debit acceptance is the main variable."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Responsible gambling",
+            "takeaway": "Regulator-run statewide self-exclusion list with real enforcement; 5% of privilege tax (~$5.6m in FY2026) funds problem-gambling programmes.",
+            "points": [
+              "Minimum age 21; geolocation to Tennessee for every wager.",
+              "Self-excluded individuals become 'prohibited participants': account suspended, no marketing; licensees must offer own exclusion and player-set limits on deposits, wagers, losses, session time.",
+              "Tennessee REDLINE (1-800-889-9789) is the mandated helpline; the Caesars breach shows the SWC audits controls at account level."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Product restrictions",
+            "takeaway": "Sporting events only, no college player props, official league data for in-play — trimming SGP/prop mix versus Nevada or New Jersey.",
+            "points": [
+              "No entertainment, award-show or political markets; in-game college team props prohibited.",
+              "Fantasy contests separately regulated with their own self-exclusion form.",
+              "Restrictions should be factored into hold assumptions."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Advertising",
+            "takeaway": "No statutory time bans or affiliate licensing; the real constraint on promotion is the handle tax on bonus stakes.",
+            "points": [
+              "Chapter 1350-03 prohibits marketing to under-21s and self-excluded persons and requires responsible-gaming messaging.",
+              "Rulebook is light compared with Ohio or Massachusetts."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Commercial implication",
+            "takeaway": "Nothing unusual for a multi-state US operator; compliance risk lies in manual overrides and market-catalogue errors.",
+            "points": [
+              "Integration burden: SWC statewide exclusion feed (weekly licensee lists, monthly self-exclusion report) and Kaseware compliance portal.",
+              "These are exactly the 'human error' categories the Council is targeting with escalating penalties."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Adjacent verticals — retail, casino, iGaming and lottery",
+        "headline": "There is nothing adjacent to sell into: no casinos, no retail books, no iGaming, sweepstakes banned — sports betting is the whole regulated online market.",
+        "narrative": [
+          "**Retail and land-based.** Tennessee has no commercial or tribal casinos, no racetracks with wagering and no retail sportsbooks or kiosks; the Sports Gaming Act authorises interactive wagering only, and the SWC states that physical sportsbooks, kiosks and bookmakers are illegal. Retail GGR is therefore zero and the online share of regulated sports betting is 100% — the cleanest 'pure digital' benchmark among US states, which is why trade analysts use it as an online-adoption proxy.",
+          "**iGaming.** No online casino or poker is authorised and there is no live bill; the 2026 session's only online-gambling action was prohibitive (the sweepstakes ban). The political coalition that passed sports betting in 2019 (without the Governor's signature) has not extended to casino-style products, and the 2026 sweepstakes ban under the Consumer Protection Act with felony exposure signals the direction. Treat iGaming as a non-prospect through 2028.",
+          "**Lottery.** The Tennessee Education Lottery Corporation runs draw and instant games funding the HOPE scholarship programme; it no longer has any sports-betting role after the 2022 transfer to the SWC. Lottery sales and transfers are outside this brief and not sourced here (n/a); the relevance is fiscal — sports-betting privilege tax flows into the same Lottery for Education Account, and 2025 legislation adjusted how that 80% share is applied [unverified].",
+          "**Fantasy sports.** The one adjacent regulated vertical is paid fantasy (16 licensed operators at Oct-26), taxed at 6% of adjusted revenue. The SWC's use of Underdog's fantasy licence as leverage against its exchange product shows the two regimes are policed together.",
+          "**Commercial implication.** B2Tech cannot cross-sell casino into a Tennessee sportsbook base, so lifetime value is sports-only and the economics must stand on sports margin after a 2.1% stake levy. That makes Tennessee a lower-LTV state than Michigan, New Jersey or Pennsylvania, and a market where the regulator's crackdown on grey casino/sweepstakes products does not create a licensed alternative for the displaced demand."
+        ],
+        "table": {
+          "note": "Regulated gambling perimeter — Tennessee",
+          "columns": [
+            "Vertical",
+            "Status",
+            "Regulator / tax"
+          ],
+          "rows": [
+            {
+              "label": "Online sports betting",
+              "kind": "emphasis",
+              "cells": [
+                "Legal since 1 Nov 2020; 9 licensees",
+                "SWC; 1.85% of gross handle"
+              ]
+            },
+            {
+              "label": "Retail sportsbooks / kiosks",
+              "kind": "line",
+              "cells": [
+                "Not authorised",
+                "—"
+              ]
+            },
+            {
+              "label": "Commercial / tribal casinos",
+              "kind": "line",
+              "cells": [
+                "None",
+                "—"
+              ]
+            },
+            {
+              "label": "Online casino / poker",
+              "kind": "line",
+              "cells": [
+                "Not authorised; no live bill",
+                "—"
+              ]
+            },
+            {
+              "label": "Sweepstakes casinos",
+              "kind": "line",
+              "cells": [
+                "Banned (PC 1117, 22 May 2026)",
+                "Consumer Protection Act; felony"
+              ]
+            },
+            {
+              "label": "Paid fantasy sports",
+              "kind": "line",
+              "cells": [
+                "Licensed; 16 operators (Oct-26)",
+                "SWC; 6% of adjusted revenue (Dept of Revenue)"
+              ]
+            },
+            {
+              "label": "Sports-event contracts (prediction markets)",
+              "kind": "line",
+              "cells": [
+                "Treated as unlicensed sports wagering; litigation ongoing",
+                "SWC / AG; Sixth Circuit 25 Sep 2026"
+              ]
+            },
+            {
+              "label": "State lottery",
+              "kind": "line",
+              "cells": [
+                "Tennessee Education Lottery Corp.",
+                "Sales n/a in this brief"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Retail and land-based",
+            "takeaway": "No casinos, racetracks, retail books or kiosks: online share of regulated sports betting is 100%.",
+            "points": [
+              "Sports Gaming Act authorises interactive wagering only; SWC states physical sportsbooks, kiosks and bookmakers are illegal.",
+              "Retail GGR is zero, making Tennessee the cleanest 'pure digital' benchmark used by trade analysts as an online-adoption proxy."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "iGaming",
+            "takeaway": "No online casino or poker authorised, no live bill; treat iGaming as a non-prospect through 2028.",
+            "points": [
+              "2026 session's only online-gambling action was the prohibitive sweepstakes ban under the Consumer Protection Act with felony exposure.",
+              "The 2019 sports-betting coalition (passed without the Governor's signature) has not extended to casino-style products."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Lottery",
+            "takeaway": "The Tennessee Education Lottery Corporation has no sports-betting role since the 2022 SWC transfer; relevance is fiscal only.",
+            "points": [
+              "Runs draw and instant games funding the HOPE scholarship programme; sales and transfers not sourced here (n/a).",
+              "Sports-betting privilege tax flows into the same Lottery for Education Account; 2025 legislation adjusted application of the 80% share [unverified]."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Fantasy sports",
+            "takeaway": "Paid fantasy (16 licensed operators at Oct-26, taxed at 6% of adjusted revenue) is the only adjacent regulated vertical.",
+            "points": [
+              "SWC's use of Underdog's fantasy licence as leverage against its exchange product shows the two regimes are policed together."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Commercial implication",
+            "takeaway": "No casino cross-sell means sports-only lifetime value after a 2.1% stake levy — a lower-LTV state than Michigan, New Jersey or Pennsylvania.",
+            "points": [
+              "B2Tech cannot cross-sell casino into a Tennessee sportsbook base.",
+              "The crackdown on grey casino/sweepstakes products creates no licensed alternative for displaced demand."
+            ],
+            "quote": null
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "text": "Open, uncapped licensing with no casino tether, no local-ownership rule and a transparent fee schedule ($50k application, $750k/$375k annual) — one of the lowest-friction entry paths in the US for a qualified operator.",
+        "tag": "structural"
+      },
+      {
+        "text": "Scale and seasonality are proven: ~$6bn annual handle, $669m in the October peak, +8% YTD growth and a record $12.4m monthly tax that keeps legislators supportive of the licensed market.",
+        "tag": "structural"
+      },
+      {
+        "text": "The Sixth Circuit's 25 Sept 2026 ruling restores the state's ability to enforce its gambling law against sports-event contracts, and the SWC is already using it (Underdog C&D, Kalshi remand) — channeling protection for licensees if it holds.",
+        "tag": "early"
+      },
+      {
+        "text": "Aggressive offshore enforcement (30 C&Ds, $1.25m fines, nine exits) and the May 2026 sweepstakes ban shrink the grey market competing for the same wallets.",
+        "tag": "structural"
+      },
+      {
+        "text": "Handle taxation is predictable and simple to administer — no hold-threshold disputes, no promo-deduction audits — and favours operators with high structural margin (parlay-heavy, low-bonus books).",
+        "tag": "mixed"
+      },
+      {
+        "text": "Players pay no state tax on winnings and face light advertising restrictions; the 21+ debit/ACH payments stack is standard for any multi-state US operator.",
+        "tag": "structural"
+      },
+      {
+        "text": "Tiered licence fee ($375k under $100m wagers) and settled, low-cost compliance resolutions reduce the fixed burden on a sub-scale entrant during ramp-up.",
+        "tag": "one-off"
+      }
+    ],
+    "lowlights": [
+      {
+        "text": "Growth has decelerated sharply: October handle +2.4% YoY versus +19% a year earlier and +23% two years earlier; the incremental pool a challenger can win is now small and football-season-concentrated.",
+        "tag": "structural"
+      },
+      {
+        "text": "The 1.85% handle tax (plus 0.25% federal excise) is an 18.5% GGR-equivalent at 10% hold and 23%+ in low-hold months, with promotional stakes fully taxed — bonus-led share-taking is structurally uneconomic.",
+        "tag": "structural"
+      },
+      {
+        "text": "No GGR, hold, promo or operator-level data is published; market share, margin and competitive dynamics must be modelled blind, and any P&L case rests on unverifiable hold assumptions.",
+        "tag": "governance"
+      },
+      {
+        "text": "Nine entrenched national brands (FanDuel, DraftKings, BetMGM, Caesars, Fanatics, bet365, Hard Rock, theScore, Bally) with no skins or exclusivity to acquire; the licence count has shrunk from 12 as smaller books exited.",
+        "tag": "structural"
+      },
+      {
+        "text": "Prediction-market leakage is unresolved: Kalshi's rehearing petition, a Third Circuit split and a pending Supreme Court petition mean sports-event contracts could return to Tennessee under federal cover, and operator-side exchange products face licence jeopardy (Underdog).",
+        "tag": "watch"
+      },
+      {
+        "text": "No adjacent verticals: iGaming, casino, retail and sweepstakes are all closed, so customer LTV is sports-only and the displaced sweepstakes demand has no licensed home.",
+        "tag": "structural"
+      },
+      {
+        "text": "Compliance posture is hardening — the Council has signalled escalating flat fines for 'human error' violations and audits self-exclusion at account level; college-prop catalogue errors are being penalised.",
+        "tag": "watch"
+      }
+    ],
+    "forecast": {
+      "intro": "The October 2026 report re-bases expectations for the market in two directions. On volume, FY2026 closed at ~$6.00bn of handle and ~$111.0m of privilege tax, about 1.5% ahead of the SWC's own $109.4m estimate, and Jan–Oct 2026 handle is +8% at $5.01bn — but the autumn run-rate (+4.9% in September, +2.4% in October) implies calendar 2026 handle of ~$6.3bn (+7%) and tax of ~$116m (our estimates), with FY2027 tracking the SWC's $114.9m only if football-season growth stays positive. On rules, the bridge is from a defensive posture (Kalshi injunction in force Feb–Sept 2026, sweepstakes operating until the AG's 2025 letters) to an offensive one: Sixth Circuit win, sweepstakes ban enacted, Underdog C&D, 30 offshore C&Ds and a Council openly discussing a tougher penalty matrix. The product driving the change is online sports betting itself — the only regulated vertical — and the moving parts are prediction-market litigation, the maturing growth curve, and the licence count.",
+      "bridge": [
+        {
+          "title": "FY2026 privilege tax: SWC estimate → outturn",
+          "value": "$109.4m → ~$111.0m",
+          "change": "+1.5%"
+        },
+        {
+          "title": "October handle growth: Oct-25 → Oct-26",
+          "value": "+19.3% → +2.4%",
+          "change": "−16.9pp"
+        },
+        {
+          "title": "CY2026 handle (Jan–Oct actual → full-year est.)",
+          "value": "$5.01bn → ~$6.3bn",
+          "change": "+7% YoY (estimate)"
+        },
+        {
+          "title": "Licensed sportsbooks: Nov-25 count → Oct-26 register",
+          "value": "12 → 9",
+          "change": "−3"
+        }
+      ],
+      "view": "Our independent view is that Tennessee is now a **low-single-digit growth market** on handle (CY2027E ~$6.5–6.7bn, +3–5%, estimate) with **tax of ~$120–124m** (estimate), in line with the SWC's 5% assumption but exposed to downside if Kalshi-type products regain federal cover. **Hold and GGR will remain unpublished**, so the state's fiscal picture will keep looking stronger than operators' P&L. We expect **no change to the 1.85% rate before the 2028 session** — the record October tax removes any fiscal pressure to act — but we assign a meaningful probability to a **codified fine schedule with escalating 'human error' penalties in 2027**, and to a **statutory clarification treating sports-event contracts as sports wagering** if the Sixth Circuit position survives rehearing. iGaming and retail remain closed through the horizon. **Leverage direction for operators: fixed costs flat, variable tax burden unchanged, enforcement risk rising for anyone outside the licensed perimeter.** For B2Tech, the market only makes sense as a bolt-on for an operator already live multi-state with a high-hold, low-promo product; a greenfield entry to win share from the nine incumbents under a stake tax is not supported by these numbers.",
+      "watch": [
+        "Kalshi's Sixth Circuit rehearing petition (filed 9 Oct 2026) and the remand in M.D. Tenn.; a Supreme Court grant in the Third Circuit (New Jersey) case would reset the whole question.",
+        "Underdog v. Skrmetti/SWC: whether a fantasy licence can be revoked over an affiliate's exchange product — the precedent for any licensee's hybrid ambitions.",
+        "November–December 2026 SWC reports: whether YoY growth turns negative once Kalshi's injunction-period volume is in the base, and the crossing of $500m cumulative tax.",
+        "2027 General Assembly (convenes January): any bill on sports-event contracts, an SWC penalty matrix, licence-fee or rate changes, and the follow-through on the 2025 change to the 80% education share of privilege tax.",
+        "Licence register changes at the November 2020-cohort renewal dates (FanDuel, DraftKings, BetMGM) and whether any of theScore Bet, Bally Bet or Hard Rock Bet fall under the $100m-wagers fee tier or exit.",
+        "SWC enforcement cadence against offshore books (C&D count, fines collected vs assessed) and any first collection action in a Tennessee court.",
+        "CFTC rulemaking or guidance on sports-event contracts, which could pre-empt the circuit split in either direction."
+      ]
+    },
+    "confidence": "MEDIUM",
+    "confidenceNote": "Market reports in USD; no FX conversion required. Headline October 2026 figures (gross wagers $673.7m; adjustments $4.5m; gross handle $669,278,842; privilege tax $12,381,659; +2.4% YoY; Jan–Oct $5.01bn / $92.8m; cumulative ~$493.9m) are consistent across three independent write-ups of the SWC report (RG.org, legalsportsbetting.com, bettingseeker.com) and reconcile arithmetically to the 1.85% statutory rate; the SWC PDF itself could not be opened in this session, so these are treated as corroborated rather than directly read. Tax base, fees, fine cap, distribution split, C&D/fine totals, the Sixth Circuit holding and the sweepstakes ban are from primary sources (statute, SWC rules, fiscal memoranda, SWC newsroom, Comptroller minutes, court opinion). Unverified/estimated: GGR, hold and all 'implied GGR' figures (regulator does not publish); FY2026 totals ($6.00bn/$111.0m) are secondary tallies of SWC monthly reports; CY2026 and CY2027 projections are analyst estimates; the exact mechanism of the 2025 change to the 80% education share; VIP Play's exit and launch dates for Caesars, Fanatics, theScore Bet and Bally Bet; operator market shares (n/a).",
+    "sources": [
+      {
+        "label": "Tennessee Sports Wagering Council — Monthly Sports Gaming Reports index (incl. October 2026 PDF/CSV)",
+        "kind": "primary",
+        "url": "https://www.tn.gov/swac/reports.html"
+      },
+      {
+        "label": "SWC — October 2026 Monthly Sports Gaming Report (PDF; figures corroborated via secondary coverage)",
+        "kind": "primary",
+        "url": "https://www.tn.gov/content/dam/tn/swac/documents/report/2026/Monthly_Report_for_SWC-October2026(UA).pdf"
+      },
+      {
+        "label": "SWC — June 2026 Monthly Sports Gaming Report (gross wagers $460.5m; adjustments $4.39m; tax $8.44m)",
+        "kind": "primary",
+        "url": "https://www.tn.gov/content/dam/tn/swac/documents/report/2026/Monthly_Report_for_SWC-June2026(UA).pdf"
+      },
+      {
+        "label": "SWC — October 2024 Monthly Report (gross wagers $551.2m; adjustments $3.4m)",
+        "kind": "primary",
+        "url": "https://www.tn.gov/content/dam/tn/swac/documents/report/2024/Monthly%20Report%20for%20SWC%20-%20October%202024%20(PDF).pdf"
+      },
+      {
+        "label": "SWC — October 2023 Monthly Report (gross handle $443.8m; tax $8.19m)",
+        "kind": "primary",
+        "url": "https://www.tn.gov/content/dam/tn/swac/documents/report/2023/October.pdf"
+      },
+      {
+        "label": "SWC — FAQs: why payouts and AGI are no longer reported",
+        "kind": "primary",
+        "url": "https://www.tn.gov/swac/about/faqs.html"
+      },
+      {
+        "label": "Tenn. Code Ann. § 4-49-104 — Privilege tax of 1.85% on gross handle; deductions; distribution",
+        "kind": "primary",
+        "url": "https://law.justia.com/codes/tennessee/title-4/chapter-49/part-1/section-4-49-104/"
+      },
+      {
+        "label": "Rules of the Tennessee Sports Wagering Council, Chapter 1350-01 (June 2025 revision) — licence standards and fees",
+        "kind": "primary",
+        "url": "https://publications.tnsosfiles.com/rules/1350/1350-01.20250630.pdf"
+      },
+      {
+        "label": "SWC rule filing (Nov 2024) — responsible gaming amendments incl. five failed deposit attempts in 24 hours",
+        "kind": "primary",
+        "url": "https://publications.tnsosfiles.com/rules_filings/11-14-24.pdf"
+      },
+      {
+        "label": "Tennessee General Assembly Fiscal Review Committee — Fiscal Memorandum FM1360 (PC 450: handle tax, tiered licence fees, vendor fees)",
+        "kind": "primary",
+        "url": "https://capitol.tn.gov/Bills/113/Fiscal/FM1360.pdf"
+      },
+      {
+        "label": "Fiscal Memorandum HB 1/SB 16 (2019) — original Sports Gaming Act fees",
+        "kind": "primary",
+        "url": "https://www.capitol.tn.gov//Bills/111/Fiscal/FM1261.pdf"
+      },
+      {
+        "label": "SWC — Post-Licensing Report Submission Requirements (monthly tax report, daily/weekly/monthly calculation)",
+        "kind": "primary",
+        "url": "https://www.tn.gov/swac/forms/comply/swc-post-license-report-submission-requirements.html"
+      },
+      {
+        "label": "SWC newsroom, 9 Sep 2026 — VoltageBet exit; $100,000 fines to ThunderPick.io and HeritageSports.eu; 30 C&Ds, $1.25m fines, nine exits",
+        "kind": "primary",
+        "url": "https://www.tn.gov/swac/about/tennessee-sports-wagering-council-newroom/2026/9/9/swc-s-cease-and-desist-action-shuts-down-another-illegal-sportsbook-in-tn.html"
+      },
+      {
+        "label": "SWC newsroom, 7 Oct 2026 — C&D demands to Sportbet and FullStarSportsbook",
+        "kind": "primary",
+        "url": "https://www.tn.gov/swac/about/tennessee-sports-wagering-council-newroom/2026/10/9/swc-demands-illegal-sportsbooks-sportbet-and-fullstarsportbook-to-cease-operations-in-tennessee.html"
+      },
+      {
+        "label": "Tennessee Comptroller — State Funding Board minutes, 3 Nov 2025 (SWC presentation: 12 platforms, 19 fantasy, 59 vendors, FY tax, estimates)",
+        "kind": "primary",
+        "url": "https://comptroller.tn.gov/content/dam/cot/tsfb/documents/minutes/2025/SFBMinutes110325.pdf"
+      },
+      {
+        "label": "Tennessee Comptroller — State Funding Board packet, 23 Feb 2026 (SWC estimates FY2026–FY2028)",
+        "kind": "primary",
+        "url": "https://comptroller.tn.gov/content/dam/cot/tsfb/documents/meeting-packets/2026/SFBPacket2026.02.23FINAL.pdf"
+      },
+      {
+        "label": "KalshiEX LLC v. Schuler / Orgel, Nos. 26-3196 & 26-5235 (6th Cir., 25 Sep 2026) — opinion",
+        "kind": "primary",
+        "url": "https://law.justia.com/cases/federal/appellate-courts/ca6/26-3196/26-3196-2026-09-25.html"
+      },
+      {
+        "label": "Tennessee Department of Revenue — Fantasy Sports Tax (6% of adjusted revenues)",
+        "kind": "primary",
+        "url": "https://www.tn.gov/content/tn/revenue/taxes/fantasy-sports-tax.html"
+      },
+      {
+        "label": "Written testimony of SWC Executive Director Mary Beth Thomas, US Senate Commerce Committee (credit-card prohibition, self-exclusion)",
+        "kind": "primary",
+        "url": "https://www.commerce.senate.gov/wp-content/uploads/meetings/bddea854-94c8-5ba9-aca1-3920c8e1742b/Submitted-Testimony-Mary-Beth-THomas_37ab0dfe-3a90-4536-80b9-247e6dffedc5.pdf"
+      },
+      {
+        "label": "SWC Performance Audit Report, May 2024 (fine authority up to $25,000 per violation)",
+        "kind": "primary",
+        "url": "https://www.tn.gov/content/dam/tn/swac/documents/posts/SWAC%20Performance%20Audit%20Report.pdf"
+      },
+      {
+        "label": "SWC on X — Dec 2025 post (Oct–Nov 2025 taxable handle $1.3bn; FY-to-date tax +11.3%)",
+        "kind": "primary",
+        "url": "https://x.com/tnswac"
+      },
+      {
+        "label": "RG.org — Tennessee October 2026 handle $669.3m (gross wagers $673.7m; adjustments $4.5m; YTD $5.01bn)",
+        "kind": "secondary",
+        "url": "https://rg.org/news/gambling-industry/tennessee-october-2026-sports-betting-handle-669-million"
+      },
+      {
+        "label": "LegalSportsBetting.com — Tennessee nearing $500m in privilege taxes (13 Nov 2026)",
+        "kind": "secondary",
+        "url": "https://www.legalsportsbetting.com/news/tennessee-nearing-500-million-from-sports-betting-taxes-11-13-2026/"
+      },
+      {
+        "label": "BettingSeeker — Tennessee licensees and October 2026 figures ($669,278,842; $12,381,659)",
+        "kind": "secondary",
+        "url": "https://www.bettingseeker.com/us/betting-sites/tennessee/"
+      },
+      {
+        "label": "Gaming Intelligence — Tennessee sports handle grows to $591.9m in September (27 Oct 2026)",
+        "kind": "secondary",
+        "url": "https://www.gamingintelligence.com/finance/237623-tennessee-sports-handle-grows-to-591-9-million-in-september/"
+      },
+      {
+        "label": "Gaming Intelligence — Tennessee sports betting hits new high in October (lead article; not accessible at time of research)",
+        "kind": "secondary",
+        "url": "https://www.gamingintelligence.com/finance/239236-tennessee-sports-betting-hits-new-high-in-october/"
+      },
+      {
+        "label": "BettingNews — Tennessee September 2026: $588.6m gross handle, $10.88m tax",
+        "kind": "secondary",
+        "url": "https://www.bettingnews.com/articles/industry/tennessee-sports-betting-handle-hits-588-6m-in-september/"
+      },
+      {
+        "label": "American Gaming Association — State of the States 2026, Tennessee overview (2025 handle $5.87bn; estimated GGR $700.2m)",
+        "kind": "secondary",
+        "url": "https://www.americangaming.org/wp-content/uploads/2025/02/Tennessee_Overview.pdf"
+      },
+      {
+        "label": "Johnson City Press — FY2025 gross handle $5.59bn and tax $103.4m (SWC release)",
+        "kind": "secondary",
+        "url": "https://www.johnsoncitypress.com/sports/billion-dollar-bet-tennessee-sports-wagering-hits-record-setting-year-with-financial-windfall/article_ad3436b9-60bc-431c-aba5-13b0d2234fe7.html"
+      },
+      {
+        "label": "iGaming Times — Tennessee regulation page (FY2026 tally $6.00bn / $111.0m; reporting rules)",
+        "kind": "secondary",
+        "url": "https://igaming-times.com/countries/tennessee-usa"
+      },
+      {
+        "label": "GamblingMaps — SWC register count (nine sportsbooks, 16 fantasy operators) as at 6 Oct 2026",
+        "kind": "secondary",
+        "url": "https://gamblingmaps.org/map/regulations/united-states/tennessee"
+      },
+      {
+        "label": "Legal Sports Report — TN regulators tired of 'human error' excuse (6 Oct 2026 Caesars fines)",
+        "kind": "secondary",
+        "url": "https://www.legalsportsreport.com/280710/tn-regulators-tired-of-human-error-excuse-on-sports-betting-violations/"
+      },
+      {
+        "label": "Deadspin — Caesars fined $4,314.45 in Tennessee (NCAA props; self-exclusion breach)",
+        "kind": "secondary",
+        "url": "https://deadspin.com/legal-betting/caesars-hit-with-tennessee-fines-as-regulators-demand-better-safeguards/"
+      },
+      {
+        "label": "SBC Americas — Tennessee sweepstakes ban signed (SB 2136, 22 May 2026)",
+        "kind": "secondary",
+        "url": "https://sbcamericas.com/2026/05/22/tennessee-sweepstakes-ban-signed-lee/"
+      },
+      {
+        "label": "SEQ Legal — Tennessee gambling laws 2026 (Public Chapter 1117)",
+        "kind": "secondary",
+        "url": "https://seqlegal.com/gambling-laws/us/tennessee/"
+      },
+      {
+        "label": "Gaming Intelligence — Kalshi TRO against Tennessee SWC (13 Jan 2026)",
+        "kind": "secondary",
+        "url": "https://www.gamingintelligence.com/legal/224816-kalshi-to-continue-offering-sports-event-contracts-in-tennessee/"
+      },
+      {
+        "label": "National Law Review — Sixth Circuit deepens circuit split on Kalshi sports-event contracts",
+        "kind": "secondary",
+        "url": "https://natlawreview.com/article/sixth-circuit-deepens-circuit-split-kalshi-sports-event-contracts-are-not-swaps-and"
+      },
+      {
+        "label": "NextPredict — Underdog sues Tennessee over sports prediction-market crackdown (Oct 2026)",
+        "kind": "secondary",
+        "url": "https://nextpredict.io/market-news/legal/underdog-sues-tennessee-block-sports-prediction-market/"
+      },
+      {
+        "label": "Yahoo Sports / Sports Handle — Tennessee sports betting after five years (hold cap removal; 2025 RG rule changes)",
+        "kind": "secondary",
+        "url": "https://sports.yahoo.com/article/tennessee-sports-betting-looks-lot-164530797.html"
+      },
+      {
+        "label": "Track360 — Tennessee handle-tax bonus math (colour on promo taxation)",
+        "kind": "secondary",
+        "url": "https://track360.io/blog/tennessee-sportsbook-handle-tax-bonus-affiliate-math-2026"
+      }
+    ],
+    "sharePriceReaction": "",
+    "docType": "regulator"
+  }
+}
