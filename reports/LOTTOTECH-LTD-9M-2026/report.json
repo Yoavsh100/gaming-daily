@@ -1,0 +1,1201 @@
+{
+  "company": {
+    "name": "Lottotech Ltd",
+    "ticker": "",
+    "exchange": ""
+  },
+  "period": "9M 2026",
+  "model": "claude-fable-5-1",
+  "usage": {
+    "input": 2108996,
+    "output": 56866,
+    "searches": 15,
+    "fetches": 10,
+    "uncached": 74,
+    "cacheRead": 1995612,
+    "cacheWrite": 113310,
+    "turns": 1
+  },
+  "prepared": "4 Dec 2026",
+  "report": {
+    "releaseDate": "6 Nov 2026 (abridged unaudited consolidated financial statements, quarter & nine months ended 30 Sep 2026; posted to SEM ~10 Nov 2026)",
+    "currency": "MUR (Mauritian rupee); tables in MUR millions, USD equivalents at USD/MUR 47.0 shown as \"~$\"",
+    "verdict": "A clean, price-led record nine months: revenue MUR 1,517.3m (~$32.3m), +23.5%, and PAT MUR 159.4m (~$3.4m), +55.8%, already above all of FY25, with ~270bps of operating-margin expansion over a fixed ~47% fiscal take. But Q3 (+19.6% revenue, +52% PAT) confirms deceleration across every game as the 18 Dec 2025 price rise approaches its anniversary, and the quarter marked the start of a debt-funded US$9m (~MUR 423m) technology migration while the company paid out 111% of nine-month earnings — the earnings story is strong, the balance-sheet cushion is thinning into 2027.",
+    "kpis": [
+      {
+        "label": "9M-26 revenue",
+        "value": "MUR 1,517.3m (~$32.3m)",
+        "delta": "+23.5% YoY",
+        "dir": "up"
+      },
+      {
+        "label": "Q3-26 revenue",
+        "value": "MUR 522.1m (~$11.1m)",
+        "delta": "+19.6% YoY / +6.2% QoQ",
+        "dir": "up"
+      },
+      {
+        "label": "9M-26 operating profit (IFRS)",
+        "value": "MUR 202.9m (~$4.3m)",
+        "delta": "+54.9% YoY; margin 13.4% (+271bps)",
+        "dir": "up"
+      },
+      {
+        "label": "9M-26 PAT / EPS",
+        "value": "MUR 159.4m (~$3.4m) / MUR 0.47 (~$0.010)",
+        "delta": "+55.8% / vs MUR 0.30",
+        "dir": "up"
+      },
+      {
+        "label": "Consolidated Fund contribution (9M)",
+        "value": "MUR 715m (~$15.2m)",
+        "delta": "+23.7% YoY; 47.1% of revenue",
+        "dir": "up"
+      },
+      {
+        "label": "Cash at 30 Sep 2026",
+        "value": "MUR 404.0m (~$8.6m)",
+        "delta": "+29.0% YoY; -6.5% QoQ after MUR 155.6m capex + MUR 102m dividend",
+        "dir": "up"
+      }
+    ],
+    "summary": [
+      "**Record nine months; no consensus to beat.** 9M-26 revenue MUR 1,517.3m (~$32.3m), +23.5% YoY; operating profit MUR 202.9m (~$4.3m), +54.9%; PAT MUR 159.4m (~$3.4m), +55.8% — already above FY25 PAT of MUR 143.4m (~$3.1m). No sell-side consensus exists for this SEM Official Market small-cap, so the only benchmark is run-rate: Q3 landed modestly above Q2 (+6.2% QoQ revenue, +9.2% QoQ PAT).",
+      "**Q3 standalone solid but the growth curve is bending.** Q3-26 revenue MUR 522.1m (~$11.1m), +19.6% YoY; operating profit MUR 68.5m (~$1.5m), +36.6%; PBT MUR 70.4m (~$1.5m), +35.9%; PAT MUR 53.7m (~$1.1m), +52.0%; EPS MUR 0.16 (~$0.003) vs 0.10. Quarterly revenue growth path: +36.2% Q1 → +16.6% Q2 → +19.6% Q3.",
+      "**Single division, so there is no divisional 'driver' — it is price plus jackpots.** Lottotech reports one operating segment (operator of the Mauritius National Lottery). Loto + Loto Plus ticket sales +26% in 9M (H1: +28%) on the 18 Dec 2025 ticket-price revision, 'sustained participation' and 'favourable jackpot activity'; Hotpicks +64% (H1: +72%); Loto Vert +8% (H1: +12%). All three product lines decelerated in Q3 on our implied arithmetic.",
+      "**No numerical guidance exists, old or new.** Management's outlook is qualitative only: terminal replacement and infrastructure modernisation to complete by mid-2027, continued product diversification. The guidance bridge in this note is therefore our own estimate, not a company change.",
+      "**Operating leverage is genuine, not luck.** 9M operating margin 13.4% (+271bps YoY); Q3 13.1% (+164bps YoY, +41bps QoQ). Costs other than the Consolidated Fund levy (prizes/commissions/opex, derived) fell to 39.5% of revenue in 9M from 42.3%, and to 39.8% in Q3 from 41.3% — they grew +15.4% against +23.5% revenue.",
+      "**The state's take is formula-fixed at ~47% of revenue.** Consolidated Fund contribution MUR 715m (~$15.2m), +23.7%, = 47.1% of revenue in every quarter of 2025 and 2026 (Q3-26: MUR 246m / ~$5.2m, +19.4% YoY). It is booked within operating profit as a cost; the Government already sits within 9% of its FY25 record MUR 789m (~$16.8m) and takes ~4.5x what shareholders earn after tax.",
+      "**Tax rate normalised — part of the Q3 PAT jump is comp.** Q3-26 effective tax rate 23.7% vs 31.8% in Q3-25, which absorbed the catch-up of the 2% 'fair share contribution' levy flagged in last year's release. At Q3-25's rate, Q3-26 PAT would have been ~MUR 48.0m (~$1.0m): ~MUR 5.7m (~$0.12m) of the +52% is tax-base effect. 9M ETR 23.8% vs 24.1%.",
+      "**Cash generation strong, with a working-capital kicker we cannot see through.** 9M CFO MUR 345.2m (~$7.3m), +61.6%, 1.7x operating profit; Q3 CFO (derived) MUR 209.8m (~$4.5m) vs MUR 104.7m (~$2.2m). Current liabilities rose MUR 124m QoQ to MUR 614.6m (~$13.1m), +33.8% YTD; the abridged statement does not break this out (prize/jackpot accruals, Consolidated Fund payable, capex creditors or facility drawings are all candidates — [unverified]).",
+      "**The capex cycle has started: Q3 investing outflow MUR 155.6m (~$3.3m).** 9M investing MUR 158.8m (~$3.4m) vs MUR 14.2m (~$0.3m), ≈37% of the board-approved (6 Mar 2026) US$9m (~MUR 423m) programme covering the central lottery system, retailer terminals and digital platforms; ~18-month implementation, go-live 2027, funded via a banking facility. Non-current assets +59.8% QoQ to MUR 374.4m (~$8.0m).",
+      "**This is a technology-transformation programme, not a cost programme.** Vendor is Brightstar Lottery (ex-IGT), which signed a multi-year contract extension on 12 May 2026: new central system, replacement of all terminals with RetailerPro S2 hardware on the OpenRetail platform. No cost-savings target or amount has been quantified by the company; the stated payoffs are reliability, security, efficiency and 'digital capabilities'.",
+      "**Dividends exceed earnings.** Interim DPS doubled to MUR 0.30 (~$0.006) — MUR 102.0m (~$2.2m), declared 7 Aug, record 26 Aug, paid 30 Sep — after the MUR 0.22 final for FY25 (MUR 74.8m / ~$1.6m, paid 27 Apr). 9M dividends MUR 176.8m (~$3.8m) = 111% of 9M PAT; total equity down 21.2% QoQ and 8.8% YTD to MUR 180.1m (~$3.8m).",
+      "**Cash MUR 404.0m (~$8.6m); debt undisclosed; leverage n/a.** Cash +29.0% vs Sep-25 but -6.5% vs Jun-26. Gross borrowings are not shown in the abridged statements. Q3 financing outflow of MUR 82.2m (~$1.7m) against a MUR 102.0m dividend implies ~MUR 20m (~$0.4m) net new financing (facility drawdown net of lease payments) — derived, [unverified]. Finance costs 9M MUR 2.0m (~$0.04m) vs MUR 0.7m.",
+      "**Buy-back approved but not evidenced.** Board approved (8 May 2026) repurchase of 1% of issued capital (3.4m shares) to be held as treasury shares, subject to FSC, SEM and shareholder approvals. Shares in issue still 340.0m at 30 Sep 2026; the 9M release carries no execution update.",
+      "**Licence and regulatory frame.** Exclusive National Lottery operator since 2009; the mandate is reported (secondary source) as extended through 2039 — the term is not stated in the abridged filings. Fiscal levers (Consolidated Fund rate, fair-share contribution, Finance Act measures) sit with the Government; this, not competition, is the principal risk to the equity.",
+      "**Online/remote channel is a latent option with no update.** The Q3-25 release flagged readiness work for 'remote communication' offerings under the Finance Act 2025/26; the 9M-26 release is silent beyond 'digital platforms' within the capex programme. Any launch date, product scope or economics remain undisclosed.",
+      "**Macro caveat withdrawn.** Q1 and H1 releases warned on Middle East geopolitical tensions (inflation, operating costs, consumer spending) while reporting no material impact; the 9M release drops the caveat entirely.",
+      "**Market: shares +3.2% to MUR 5.10 (~$0.11) on 10 Nov.** Market cap ~MUR 1.73bn (~$37m); TTM EPS MUR 0.59 (~$0.013) → ~8.6x; trailing declared DPS MUR 0.52 (~$0.011) → ~10% yield. Twelve-month traded value only ~MUR 45m (~$1.0m), ~MUR 3.75m (~$0.08m)/month — effectively illiquid for institutional sizing.",
+      "**Thesis read-through.** A licensed-monopoly lottery with pricing power (Dec-25 price rise), product extension (Hotpicks) and fixed fiscal economics is delivering textbook operating leverage. Against that: growth laps the price rise on 18 Dec 2026, Q3 shows deceleration in every game, jackpot luck is unmodellable, and a debt-funded migration plus >100% payout erodes the equity base into 2027.",
+      "**What management emphasises vs. buries.** Emphasised: Consolidated Fund +24%, PAT +56%, EPS +57%. Not discussed: the Q3 deceleration from Q1, the MUR 155.6m (~$3.3m) Q3 capex, borrowings drawn, buy-back status, game-level absolute sales, prize-payout ratio, retailer count, player metrics, or any digital KPI."
+    ],
+    "groupTable": {
+      "note": "MUR m (~$ at 47.0)",
+      "columns": [
+        "Q3-26",
+        "QoQ",
+        "YoY",
+        "9M-26",
+        "9M YoY"
+      ],
+      "rows": [
+        {
+          "label": "Revenue by segment",
+          "kind": "group"
+        },
+        {
+          "label": "Mauritius National Lottery (single reportable segment = group)",
+          "indent": true,
+          "cells": [
+            "522.1 (~$11.1m)",
+            "+6.2%",
+            "+19.6%",
+            "1,517.3 (~$32.3m)",
+            "+23.5%"
+          ]
+        },
+        {
+          "label": "Revenue by product (ticket-sales growth; absolutes not disclosed)",
+          "kind": "group"
+        },
+        {
+          "label": "Loto + Loto Plus",
+          "indent": true,
+          "cells": [
+            "n/a",
+            "n/a",
+            "~+22% implied [est.]",
+            "n/a",
+            "+26% (H1: +28%)"
+          ]
+        },
+        {
+          "label": "Loto Vert",
+          "indent": true,
+          "cells": [
+            "n/a",
+            "n/a",
+            "~flat implied [est.]",
+            "n/a",
+            "+8% (H1: +12%)"
+          ]
+        },
+        {
+          "label": "Hotpicks",
+          "indent": true,
+          "cells": [
+            "n/a",
+            "n/a",
+            "~+50% implied [est.]",
+            "n/a",
+            "+64% (H1: +72%)"
+          ]
+        },
+        {
+          "label": "Sports pools (Pool Joseph Merven Ltd) / other",
+          "indent": true,
+          "cells": [
+            "n/a",
+            "n/a",
+            "n/a",
+            "n/a",
+            "n/a"
+          ]
+        },
+        {
+          "label": "Profitability (IFRS; no adj. EBITDA or adj. EPS reported)",
+          "kind": "group"
+        },
+        {
+          "label": "Consolidated Fund contribution (within op. costs)",
+          "indent": true,
+          "cells": [
+            "246 (~$5.2m)",
+            "+6.0%",
+            "+19.4%",
+            "715 (~$15.2m)",
+            "+23.7%"
+          ]
+        },
+        {
+          "label": "  as % of revenue",
+          "indent": true,
+          "cells": [
+            "47.1%",
+            "-10bps",
+            "-10bps",
+            "47.1%",
+            "flat"
+          ]
+        },
+        {
+          "label": "Other operating costs (derived: revenue – CF – op. profit)",
+          "indent": true,
+          "cells": [
+            "207.6 (~$4.4m)",
+            "+5.4%",
+            "+15.0%",
+            "599.3 (~$12.8m)",
+            "+15.4%"
+          ]
+        },
+        {
+          "label": "Operating profit",
+          "kind": "emphasis",
+          "cells": [
+            "68.5 (~$1.5m)",
+            "+9.7%",
+            "+36.6%",
+            "202.9 (~$4.3m)",
+            "+54.9%"
+          ]
+        },
+        {
+          "label": "  Operating margin",
+          "indent": true,
+          "cells": [
+            "13.1%",
+            "+41bps",
+            "+164bps",
+            "13.4%",
+            "+271bps"
+          ]
+        },
+        {
+          "label": "EBITDA",
+          "indent": true,
+          "cells": [
+            "n/a (D&A not disclosed)",
+            "n/a",
+            "n/a",
+            "n/a",
+            "n/a"
+          ]
+        },
+        {
+          "label": "Net finance income",
+          "indent": true,
+          "cells": [
+            "1.9 (~$0.04m)",
+            "-7.2%",
+            "+12.8%",
+            "6.1 (~$0.13m)",
+            "+57.8%"
+          ]
+        },
+        {
+          "label": "Profit before tax",
+          "indent": true,
+          "cells": [
+            "70.4 (~$1.5m)",
+            "+9.2%",
+            "+35.9%",
+            "209.1 (~$4.4m)",
+            "+55.0%"
+          ]
+        },
+        {
+          "label": "Income tax / effective rate",
+          "indent": true,
+          "cells": [
+            "(16.7) / 23.7%",
+            "vs 23.8%",
+            "vs 31.8%",
+            "(49.7) / 23.8%",
+            "vs 24.1%"
+          ]
+        },
+        {
+          "label": "Profit after tax (net income)",
+          "kind": "emphasis",
+          "cells": [
+            "53.7 (~$1.1m)",
+            "+9.2%",
+            "+52.0%",
+            "159.4 (~$3.4m)",
+            "+55.8%"
+          ]
+        },
+        {
+          "label": "  PAT margin",
+          "indent": true,
+          "cells": [
+            "10.3%",
+            "+28bps",
+            "+219bps",
+            "10.5%",
+            "+217bps"
+          ]
+        },
+        {
+          "label": "EPS – IFRS basic (MUR); no adjusted EPS",
+          "indent": true,
+          "cells": [
+            "0.16 (~$0.0034)",
+            "vs 0.14",
+            "vs 0.10",
+            "0.47 (~$0.010)",
+            "vs 0.30"
+          ]
+        },
+        {
+          "label": "Shares in issue (m)",
+          "indent": true,
+          "cells": [
+            "340.0",
+            "flat",
+            "flat",
+            "340.0",
+            "flat"
+          ]
+        },
+        {
+          "label": "Group KPIs",
+          "kind": "group"
+        },
+        {
+          "label": "Avg monthly players / ARPU",
+          "indent": true,
+          "cells": [
+            "n/a (not disclosed)",
+            "n/a",
+            "n/a",
+            "n/a",
+            "n/a"
+          ]
+        },
+        {
+          "label": "Retail network",
+          "indent": true,
+          "cells": [
+            "~680 retailers [secondary source]",
+            "n/a",
+            "n/a",
+            "~680",
+            "n/a"
+          ]
+        },
+        {
+          "label": "Cash flow & balance sheet",
+          "kind": "group"
+        },
+        {
+          "label": "Net cash from operating activities",
+          "indent": true,
+          "cells": [
+            "209.8 (~$4.5m) [derived]",
+            "+399% (vs 42.1)",
+            "+100.4% (vs 104.7)",
+            "345.2 (~$7.3m)",
+            "+61.6%"
+          ]
+        },
+        {
+          "label": "Net cash used in investing",
+          "indent": true,
+          "cells": [
+            "(155.6) (~$3.3m) [derived]",
+            "vs (3.2)",
+            "vs (3.6)",
+            "(158.8) (~$3.4m)",
+            "vs (14.2)"
+          ]
+        },
+        {
+          "label": "Free cash flow (CFO + investing)",
+          "indent": true,
+          "cells": [
+            "54.1 (~$1.2m)",
+            "+39% (vs 38.9)",
+            "-46% (vs 101.1)",
+            "186.4 (~$4.0m)",
+            "-6.6% (vs 199.5)"
+          ]
+        },
+        {
+          "label": "Net cash used in financing",
+          "indent": true,
+          "cells": [
+            "(82.2) (~$1.7m) [derived]",
+            "vs (78.2)",
+            "vs (53.8)",
+            "(162.7) (~$3.5m)",
+            "vs (102.3)"
+          ]
+        },
+        {
+          "label": "Dividends paid",
+          "indent": true,
+          "cells": [
+            "102.0 (~$2.2m)",
+            "vs 74.8",
+            "+100% (vs 51.0)",
+            "176.8 (~$3.8m)",
+            "+85.7% (vs 95.2)"
+          ]
+        },
+        {
+          "label": "Cash & equivalents (period end)",
+          "kind": "emphasis",
+          "cells": [
+            "404.0 (~$8.6m)",
+            "-6.5%",
+            "+29.0%",
+            "404.0 (~$8.6m)",
+            "+6.2% vs Dec-25"
+          ]
+        },
+        {
+          "label": "Gross borrowings / net debt / leverage",
+          "indent": true,
+          "cells": [
+            "n/a – not disclosed in abridged FS",
+            "n/a",
+            "n/a",
+            "n/a",
+            "n/a"
+          ]
+        },
+        {
+          "label": "Total equity",
+          "indent": true,
+          "cells": [
+            "180.1 (~$3.8m)",
+            "-21.2%",
+            "+18.1%",
+            "180.1",
+            "-8.8% vs Dec-25"
+          ]
+        },
+        {
+          "label": "Current liabilities",
+          "indent": true,
+          "cells": [
+            "614.6 (~$13.1m)",
+            "+25.3%",
+            "+35.4%",
+            "614.6",
+            "+33.8% vs Dec-25"
+          ]
+        }
+      ]
+    },
+    "segments": [
+      {
+        "name": "Mauritius National Lottery (single reportable segment)",
+        "headline": "Price-led growth with real operating leverage over a fixed 47% fiscal take — but every game line slowed in Q3 and the price-rise anniversary is 18 December.",
+        "narrative": [
+          "Lottotech is the exclusive, licensed operator of the Mauritius National Lottery on behalf of the Government, a mandate held since 2009 and reported by secondary sources as extended through 2039; the abridged filings do not restate the term. There is no segment note — the group is one operating segment, with the sports-pools subsidiary Pool Joseph Merven Ltd immaterial and undisclosed — so the segment is the group. Distribution runs through roughly 680 retail terminals across Mauritius and Rodrigues (secondary source), and the portfolio is draw-based: the flagship Loto (6/40) and Loto Plus, Loto Vert (with a second weekly draw added in 2024) and Hotpicks (launched 2024). Market share is, by construction, 100% of the legal lottery market; the relevant competition is informal gaming and the licensed casino, horse-racing and bookmaker channels regulated by the Gambling Regulatory Authority, on which the company gives no data.",
+          "Revenue for the quarter was MUR 522.1m (~$11.1m), +19.6% year-on-year and +6.2% on Q2, taking nine-month revenue to MUR 1,517.3m (~$32.3m), +23.5%. They attribute the growth 'mainly' to Loto and Loto Plus, whose combined ticket sales rose 26% over nine months, driven by the ticket-price revision implemented on 18 December 2025, 'sustained player participation' and 'favourable jackpot activity'. The FY25 audited release quantified the price revision at MUR 28m (~$0.6m) of incremental revenue in the final two weeks of 2025 alone, which frames how much of 2026's growth is price rather than volume; the company does not split the two, nor does it disclose absolute sales by game, the prize-payout ratio, actives or ARPU. The lottery analogues of handle, net margin and promo intensity are therefore unavailable, and what can be measured is the levy ratio and the cost ratio.",
+          "The product trends decelerated uniformly in Q3. Loto + Loto Plus moved from +28% in H1 to +26% for nine months, which on a simple one-third weighting implies a Q3 rate in the low twenties; Hotpicks slowed from +72% to +64% (implied Q3 around +50%, with a caveat that its 2024 launch distorts the prior-year base); and Loto Vert went from +12% to +8%, which implies a roughly flat third quarter — the first sign that the second-draw novelty has fully annualised. Jackpot timing is the swing factor they cite but never quantify: Q1 (+36.2% revenue, MUR 237m / ~$5.0m to the Consolidated Fund, +37%) was plainly the big-rollover quarter, Q2 settled to +16.6%, and Q3's +19.6% sits between. Q4 faces a comparator of MUR 449.8m (~$9.6m) that already contained two weeks of the higher ticket price.",
+          "The fiscal economics are mechanical and are the first thing to understand about the margin. The Consolidated Fund contribution was MUR 246m (~$5.2m) in Q3 (+19.4%) and MUR 715m (~$15.2m) for nine months (+23.7%), and it has run at 46.8–47.2% of reported revenue in every quarter since the start of 2025 — a formula-linked levy, booked within operating profit. Everything else (prizes if revenue is gross, retailer commissions, staff, D&A, marketing and the Brightstar system fees) is the residual, which we derive at MUR 207.6m (~$4.4m) in Q3, 39.8% of revenue versus 41.3% a year ago, and MUR 599.3m (~$12.8m) for nine months, 39.5% versus 42.3%. Operating profit was MUR 68.5m (~$1.5m) in Q3 (+36.6%, margin 13.1%, +164bps YoY and +41bps QoQ) and MUR 202.9m (~$4.3m) for nine months (+54.9%, margin 13.4%, +271bps). The abridged statement does not say whether revenue is gross ticket sales or net of prizes [unverified]; either way, a 2.8-point fall in the residual cost ratio on 23.5% revenue growth is the operating-leverage signature of a price increase on a largely fixed cost base.",
+          "Below operating profit, net finance income rose to MUR 6.1m (~$0.13m) for nine months from MUR 3.9m on higher average cash, while finance costs nearly tripled to MUR 2.0m (~$0.04m) as lease interest and, we infer, the first facility drawings came through. The effective tax rate was 23.7% in Q3 against 31.8% in Q3-25, when the newly introduced 2% fair-share contribution was caught up; nine-month ETR was 23.8% versus 24.1%. Profit after tax was MUR 53.7m (~$1.1m), +52.0%, and MUR 159.4m (~$3.4m), +55.8%, for nine months; EPS MUR 0.16 (~$0.003) and MUR 0.47 (~$0.010) against 0.10 and 0.30. Roughly MUR 5.7m (~$0.12m) of the Q3 PAT increase is the tax comparator rather than operations.",
+          "On the retail and technology side, they have 'commenced' the lottery terminal replacement and infrastructure modernisation programme and expect the new-generation terminals to be rolled out by mid-2027, with the broader US$9m (~MUR 423m) upgrade — central lottery system, retailer equipment and digital platforms — going live in 2027 on an 18-month implementation. Brightstar Lottery's 12 May 2026 contract extension names the components: a new central system, RetailerPro S2 terminals and the OpenRetail application platform. A full terminal swap across ~680 outlets is the one operational event in the next twelve months with the capacity to disturb sales, and the company offers no phasing, no retailer-training plan and no downtime assumptions. The 'digital platforms' line is the only visible link to the remote-communication (online) readiness work flagged in the Q3-25 release; the 9M-26 release is silent on it.",
+          "There is no segment guidance in numbers. Management's stated priorities are completing the modernisation programme and 'expanding and diversifying its product portfolio'. Our reading: the growth algorithm for the next three quarters is price-lap plus jackpot luck plus Hotpicks maturation, which argues for revenue growth stepping down from ~20% toward low-to-mid teens in Q4 and single digits by Q2-27 absent a new game or an online launch; the cost ratio should hold near 39–40% of revenue until Brightstar system fees and terminal depreciation begin to land in 2027, at which point the margin tailwind reverses modestly."
+        ],
+        "table": {
+          "note": "MUR m (~$ at 47.0)",
+          "columns": [
+            "Q3-26",
+            "QoQ",
+            "YoY",
+            "9M-26",
+            "9M YoY"
+          ],
+          "rows": [
+            {
+              "label": "Revenue",
+              "kind": "emphasis",
+              "cells": [
+                "522.1 (~$11.1m)",
+                "+6.2%",
+                "+19.6%",
+                "1,517.3 (~$32.3m)",
+                "+23.5%"
+              ]
+            },
+            {
+              "label": "Quarterly revenue growth path (YoY)",
+              "indent": true,
+              "cells": [
+                "+19.6%",
+                "Q2: +16.6%",
+                "Q1: +36.2%",
+                "Q4-25 base: 449.8 (~$9.6m)",
+                "incl. ~MUR 28m price effect"
+              ]
+            },
+            {
+              "label": "Ticket-sales growth by game",
+              "kind": "group"
+            },
+            {
+              "label": "Loto + Loto Plus (price rise 18 Dec 2025)",
+              "indent": true,
+              "cells": [
+                "n/a",
+                "n/a",
+                "~+22% implied [est.]",
+                "n/a",
+                "+26% (H1: +28%)"
+              ]
+            },
+            {
+              "label": "Loto Vert",
+              "indent": true,
+              "cells": [
+                "n/a",
+                "n/a",
+                "~flat implied [est.]",
+                "n/a",
+                "+8% (H1: +12%)"
+              ]
+            },
+            {
+              "label": "Hotpicks",
+              "indent": true,
+              "cells": [
+                "n/a",
+                "n/a",
+                "~+50% implied [est.]",
+                "n/a",
+                "+64% (H1: +72%)"
+              ]
+            },
+            {
+              "label": "Fiscal & cost structure",
+              "kind": "group"
+            },
+            {
+              "label": "Consolidated Fund contribution",
+              "indent": true,
+              "cells": [
+                "246 (~$5.2m)",
+                "+6.0%",
+                "+19.4%",
+                "715 (~$15.2m)",
+                "+23.7%"
+              ]
+            },
+            {
+              "label": "  % of revenue",
+              "indent": true,
+              "cells": [
+                "47.1%",
+                "-10bps",
+                "-10bps",
+                "47.1%",
+                "flat (FY25: 47.0%)"
+              ]
+            },
+            {
+              "label": "Other operating costs (derived)",
+              "indent": true,
+              "cells": [
+                "207.6 (~$4.4m)",
+                "+5.4%",
+                "+15.0%",
+                "599.3 (~$12.8m)",
+                "+15.4%"
+              ]
+            },
+            {
+              "label": "  % of revenue",
+              "indent": true,
+              "cells": [
+                "39.8%",
+                "-30bps",
+                "-150bps",
+                "39.5%",
+                "-280bps"
+              ]
+            },
+            {
+              "label": "Operating profit",
+              "kind": "emphasis",
+              "cells": [
+                "68.5 (~$1.5m)",
+                "+9.7%",
+                "+36.6%",
+                "202.9 (~$4.3m)",
+                "+54.9%"
+              ]
+            },
+            {
+              "label": "  Operating margin",
+              "indent": true,
+              "cells": [
+                "13.1%",
+                "+41bps",
+                "+164bps",
+                "13.4%",
+                "+271bps"
+              ]
+            },
+            {
+              "label": "Effective tax rate",
+              "indent": true,
+              "cells": [
+                "23.7%",
+                "-10bps",
+                "-810bps (fair-share catch-up in Q3-25)",
+                "23.8%",
+                "-30bps"
+              ]
+            },
+            {
+              "label": "Profit after tax",
+              "kind": "emphasis",
+              "cells": [
+                "53.7 (~$1.1m)",
+                "+9.2%",
+                "+52.0%",
+                "159.4 (~$3.4m)",
+                "+55.8%"
+              ]
+            },
+            {
+              "label": "  PAT margin",
+              "indent": true,
+              "cells": [
+                "10.3%",
+                "+28bps",
+                "+219bps",
+                "10.5%",
+                "+217bps"
+              ]
+            },
+            {
+              "label": "Market position / KPIs",
+              "kind": "group"
+            },
+            {
+              "label": "Market position",
+              "indent": true,
+              "cells": [
+                "Exclusive licensed operator (#1 by construction)",
+                "–",
+                "–",
+                "Licence reported to 2039 [secondary]",
+                "–"
+              ]
+            },
+            {
+              "label": "Retail terminals",
+              "indent": true,
+              "cells": [
+                "~680 [secondary]",
+                "n/a",
+                "n/a",
+                "Full swap to RetailerPro S2 by mid-2027",
+                "–"
+              ]
+            },
+            {
+              "label": "Actives / ARPU / prize-payout ratio / marketing % rev",
+              "indent": true,
+              "cells": [
+                "n/a (not disclosed)",
+                "n/a",
+                "n/a",
+                "n/a",
+                "n/a"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Business structure",
+            "takeaway": "Lottotech is the exclusive licensed operator of the Mauritius National Lottery since 2009, reportedly extended through 2039, and the segment is the group.",
+            "points": [
+              "No segment note; sports-pools subsidiary Pool Joseph Merven Ltd is immaterial and undisclosed, so the segment is the group.",
+              "Distribution runs through roughly 680 retail terminals across Mauritius and Rodrigues (secondary source); the abridged filings do not restate the licence term.",
+              "Draw-based portfolio: flagship Loto (6/40) and Loto Plus, Loto Vert (second weekly draw added in 2024) and Hotpicks (launched 2024).",
+              "Market share is by construction 100% of the legal lottery market; competition is informal gaming and GRA-licensed casino, horse-racing and bookmaker channels, with no company data."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Revenue and price revision",
+            "takeaway": "Q3 revenue was MUR 522.1m (~$11.1m), +19.6% year-on-year and +6.2% on Q2, with nine-month revenue MUR 1,517.3m (~$32.3m), +23.5%.",
+            "points": [
+              "Growth attributed 'mainly' to Loto and Loto Plus, whose combined ticket sales rose 26% over nine months.",
+              "Drivers cited: ticket-price revision implemented 18 December 2025, 'sustained player participation' and 'favourable jackpot activity'.",
+              "FY25 audited release quantified the price revision at MUR 28m (~$0.6m) of incremental revenue in the final two weeks of 2025 alone, framing how much 2026 growth is price rather than volume.",
+              "Company does not split price and volume, nor disclose absolute sales by game, prize-payout ratio, actives or ARPU; only the levy ratio and cost ratio can be measured."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Product deceleration",
+            "takeaway": "Every game line slowed in Q3, with Loto Vert implying a roughly flat quarter as the second-draw novelty fully annualised.",
+            "points": [
+              "Loto + Loto Plus moved from +28% in H1 to +26% for nine months, implying a Q3 rate in the low twenties on one-third weighting.",
+              "Hotpicks slowed from +72% to +64% (implied Q3 around +50%), with the 2024 launch distorting the prior-year base.",
+              "Loto Vert went from +12% to +8%, implying a roughly flat third quarter — the first sign the second-draw novelty has fully annualised.",
+              "Jackpot timing is cited but never quantified: Q1 (+36.2% revenue, MUR 237m / ~$5.0m to the Consolidated Fund, +37%) was the big-rollover quarter, Q2 +16.6%, Q3 +19.6%.",
+              "Q4 faces a comparator of MUR 449.8m (~$9.6m) that already contained two weeks of the higher ticket price."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Fiscal take and margin",
+            "takeaway": "The Consolidated Fund levy runs at a fixed 46.8–47.2% of revenue, so operating margin rose to 13.1% in Q3 (+164bps) on a falling residual cost ratio.",
+            "points": [
+              "Consolidated Fund contribution MUR 246m (~$5.2m) in Q3 (+19.4%) and MUR 715m (~$15.2m) for nine months (+23.7%), a formula-linked levy booked within operating profit.",
+              "Residual costs derived at MUR 207.6m (~$4.4m) in Q3, 39.8% of revenue versus 41.3% a year ago; MUR 599.3m (~$12.8m) for nine months, 39.5% versus 42.3%.",
+              "Operating profit MUR 68.5m (~$1.5m) in Q3 (+36.6%, margin 13.1%, +164bps YoY, +41bps QoQ) and MUR 202.9m (~$4.3m) for nine months (+54.9%, margin 13.4%, +271bps).",
+              "Abridged statement does not say whether revenue is gross ticket sales or net of prizes [unverified].",
+              "A 2.8-point fall in the residual cost ratio on 23.5% revenue growth is the operating-leverage signature of a price increase on a largely fixed cost base."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Below operating profit",
+            "takeaway": "Profit after tax rose 52.0% to MUR 53.7m (~$1.1m) in Q3, but roughly MUR 5.7m (~$0.12m) of the increase is the tax comparator.",
+            "points": [
+              "Net finance income rose to MUR 6.1m (~$0.13m) for nine months from MUR 3.9m on higher average cash; finance costs nearly tripled to MUR 2.0m (~$0.04m) on lease interest and, we infer, first facility drawings.",
+              "Effective tax rate 23.7% in Q3 against 31.8% in Q3-25, when the newly introduced 2% fair-share contribution was caught up; nine-month ETR 23.8% versus 24.1%.",
+              "Nine-month profit after tax MUR 159.4m (~$3.4m), +55.8%.",
+              "EPS MUR 0.16 (~$0.003) for Q3 and MUR 0.47 (~$0.010) for nine months against 0.10 and 0.30."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Terminal modernisation programme",
+            "takeaway": "The US$9m (~MUR 423m) upgrade goes live in 2027, and a full terminal swap across ~680 outlets is the one event that could disturb sales.",
+            "points": [
+              "Terminal replacement and infrastructure modernisation programme has 'commenced'; new-generation terminals expected rolled out by mid-2027.",
+              "Broader upgrade — central lottery system, retailer equipment and digital platforms — going live in 2027 on an 18-month implementation.",
+              "Brightstar Lottery's 12 May 2026 contract extension names a new central system, RetailerPro S2 terminals and the OpenRetail application platform.",
+              "Company offers no phasing, no retailer-training plan and no downtime assumptions.",
+              "The 'digital platforms' line is the only visible link to the online readiness work flagged in the Q3-25 release; the 9M-26 release is silent on it."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Outlook",
+            "takeaway": "No numeric guidance; we see revenue growth stepping down from ~20% toward low-to-mid teens in Q4 and single digits by Q2-27.",
+            "points": [
+              "Management's stated priorities are completing the modernisation programme and 'expanding and diversifying its product portfolio'.",
+              "Growth algorithm for the next three quarters is price-lap plus jackpot luck plus Hotpicks maturation, absent a new game or an online launch.",
+              "Cost ratio should hold near 39–40% of revenue until Brightstar system fees and terminal depreciation land in 2027, when the margin tailwind reverses modestly."
+            ],
+            "quote": {
+              "text": "expanding and diversifying its product portfolio",
+              "speaker": "Management"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Cash flow, capital allocation & balance sheet",
+        "headline": "Cash conversion is excellent, but Q3 combined a MUR 155.6m capex step-up, a doubled interim dividend and a 25% QoQ jump in current liabilities — the equity base is shrinking as the debt-funded migration begins.",
+        "narrative": [
+          "Nine-month net cash from operating activities was MUR 345.2m (~$7.3m), +61.6% on MUR 213.7m (~$4.5m), equivalent to 1.7x operating profit; the third quarter alone generated MUR 209.8m (~$4.5m) on our derivation (9M less H1), double Q3-25's MUR 104.7m (~$2.2m) and almost five times Q2-26's MUR 42.1m (~$0.9m). Lottery cash flow is lumpy by nature — jackpot accruals, unclaimed prizes and the timing of Consolidated Fund remittances swing working capital — and the balance sheet corroborates a sizeable inflow: current liabilities rose from MUR 490.4m (~$10.4m) at June to MUR 614.6m (~$13.1m) at September, +25.3% QoQ and +33.8% since December, while current assets fell 9.2% QoQ to MUR 485.7m (~$10.3m). The abridged format does not say what sits in the MUR 124m increase; the obvious candidates are prize liabilities on a large rolling jackpot, the Q3 Consolidated Fund payable, creditors on the terminal order, or short-term facility drawings [unverified], and the distinction matters because the first two reverse.",
+          "Investing outflows were MUR 158.8m (~$3.4m) for nine months against MUR 14.2m (~$0.3m), with MUR 155.6m (~$3.3m) landing in Q3 after a negligible first half. That is ~37% of the US$9m (~MUR 423m) technology budget the board approved on 6 March 2026, consistent with upfront hardware payments on the Brightstar terminal order; non-current assets jumped 59.8% QoQ to MUR 374.4m (~$8.0m). Free cash flow (CFO less investing) was therefore MUR 54.1m (~$1.2m) in the quarter and MUR 186.4m (~$4.0m) for nine months, down 6.6% year-on-year despite the 56% profit growth. Expect a further ~MUR 265m (~$5.6m) of programme spend across Q4-26 and 2027 on the company's own budget, before any overrun.",
+          "Financing outflows were MUR 162.7m (~$3.5m) for nine months (MUR 82.2m / ~$1.7m in Q3). Dividends paid were MUR 176.8m (~$3.8m): the FY25 final of MUR 0.22 per share (MUR 74.8m / ~$1.6m, declared 6 March, paid 27 April) and an interim of MUR 0.30 (MUR 102.0m / ~$2.2m, declared 7 August, record date 26 August, paid 30 September) — double the MUR 0.15 interim of 2025. Set against the MUR 102.0m dividend, the Q3 financing line implies roughly MUR 20m (~$0.4m) of net new financing in the quarter, which we read as the first drawdown of the banking facility net of lease payments; the company has not disclosed the facility size, tenor or amount drawn, and finance costs of MUR 2.0m (~$0.04m) for nine months (vs MUR 0.7m) are the only trace.",
+          "Cash closed at MUR 404.0m (~$8.6m), +29.0% versus September 2025 and +6.2% since December, but -6.5% versus June. Gross and net debt are not reported in the abridged statements, so leverage is formally n/a; on the disclosed structure — cash ~MUR 404m, a US$9m facility being drawn, lease liabilities inside MUR 65.5m (~$1.4m) of non-current liabilities — the company is at or near net cash today and, on our arithmetic, drifts toward a modest net debt position of perhaps MUR 50–150m (~$1–3m) by mid-2027 if the full facility is drawn and dividends continue at the current cadence. Against an EBITDA we estimate above MUR 280m (~$6.0m) for FY26 (operating profit plus undisclosed D&A), that is well under 0.5x and not a solvency question; the question is the dividend.",
+          "Total equity fell 21.2% in the quarter to MUR 180.1m (~$3.8m) and is 8.8% below the December level despite MUR 159.4m of retained profit, because nine-month dividends of MUR 176.8m (~$3.8m) represented 111% of profit after tax. Retained earnings are MUR 80.1m (~$1.7m) on MUR 100.0m (~$2.1m) of stated capital. The board also approved on 8 May 2026 a buy-back of 1% of issued capital (3.4m shares, ~MUR 17m / ~$0.4m at the current price) to be held in treasury, subject to FSC, SEM and shareholder approvals; shares in issue were unchanged at 340.0m at 30 September and no update was given, so we treat it as unexecuted. In a year of record earnings a >100% payout plus a buy-back plus a debt-funded capex programme is a legitimate choice for a cash-generative monopoly, but it means equity cover for any regulatory or execution shock is thin, and it is reasonable to ask the board to publish the facility terms with the FY26 results.",
+          "Valuation context, for completeness rather than recommendation: at MUR 5.10 (~$0.11) the market capitalisation is ~MUR 1.73bn (~$37m); trailing twelve-month PAT of MUR 200.5m (~$4.3m) gives ~8.6x earnings, and the last two declared dividends (MUR 0.52 / ~$0.011) a ~10% trailing yield. Twelve-month traded value was ~MUR 45m (~$1.0m), so the register is dominated by the Gamma Civic group (controlling shareholder; stake not verified here) and the stock is not investable at institutional size."
+        ],
+        "table": {
+          "note": "MUR m (~$ at 47.0)",
+          "columns": [
+            "Q3-26 (derived)",
+            "QoQ",
+            "YoY",
+            "9M-26",
+            "9M YoY"
+          ],
+          "rows": [
+            {
+              "label": "Net cash from operating activities",
+              "kind": "emphasis",
+              "cells": [
+                "209.8 (~$4.5m)",
+                "+399% (vs 42.1)",
+                "+100.4% (vs 104.7)",
+                "345.2 (~$7.3m)",
+                "+61.6% (vs 213.7)"
+              ]
+            },
+            {
+              "label": "  CFO / operating profit",
+              "indent": true,
+              "cells": [
+                "3.1x",
+                "vs 0.7x",
+                "vs 2.1x",
+                "1.7x",
+                "vs 1.6x"
+              ]
+            },
+            {
+              "label": "Net cash used in investing",
+              "indent": true,
+              "cells": [
+                "(155.6) (~$3.3m)",
+                "vs (3.2)",
+                "vs (3.6)",
+                "(158.8) (~$3.4m)",
+                "vs (14.2)"
+              ]
+            },
+            {
+              "label": "  % of US$9m (~MUR 423m) programme spent",
+              "indent": true,
+              "cells": [
+                "~37%",
+                "n/a",
+                "n/a",
+                "~38%",
+                "n/a"
+              ]
+            },
+            {
+              "label": "Free cash flow (CFO + investing)",
+              "indent": true,
+              "cells": [
+                "54.1 (~$1.2m)",
+                "+39% (vs 38.9)",
+                "-46% (vs 101.1)",
+                "186.4 (~$4.0m)",
+                "-6.6% (vs 199.5)"
+              ]
+            },
+            {
+              "label": "Net cash used in financing",
+              "indent": true,
+              "cells": [
+                "(82.2) (~$1.7m)",
+                "vs (78.2)",
+                "vs (53.8)",
+                "(162.7) (~$3.5m)",
+                "vs (102.3)"
+              ]
+            },
+            {
+              "label": "  of which dividends paid",
+              "indent": true,
+              "cells": [
+                "(102.0) (~$2.2m)",
+                "vs (74.8)",
+                "vs (51.0)",
+                "(176.8) (~$3.8m)",
+                "vs (95.2)"
+              ]
+            },
+            {
+              "label": "  implied other financing (borrowings net of leases) [derived, unverified]",
+              "indent": true,
+              "cells": [
+                "~+19.8 (~$0.4m)",
+                "vs ~(3.4)",
+                "vs ~(2.8)",
+                "~+14.1 (~$0.3m)",
+                "vs ~(7.1)"
+              ]
+            },
+            {
+              "label": "Net change in cash",
+              "indent": true,
+              "cells": [
+                "(28.0) (~$0.6m)",
+                "vs (38.9)",
+                "vs +47.3",
+                "+23.8 (~$0.5m)",
+                "vs +97.2"
+              ]
+            },
+            {
+              "label": "Cash & equivalents, period end",
+              "kind": "emphasis",
+              "cells": [
+                "404.0 (~$8.6m)",
+                "-6.5% (vs 432.1)",
+                "+29.0% (vs 313.2)",
+                "404.0",
+                "+6.2% vs Dec-25 (380.3)"
+              ]
+            },
+            {
+              "label": "Gross borrowings / net debt / ND:EBITDA",
+              "indent": true,
+              "cells": [
+                "n/a – not disclosed",
+                "n/a",
+                "n/a",
+                "n/a",
+                "n/a"
+              ]
+            },
+            {
+              "label": "Balance sheet (period end)",
+              "kind": "group"
+            },
+            {
+              "label": "Non-current assets",
+              "indent": true,
+              "cells": [
+                "374.4 (~$8.0m)",
+                "+59.8%",
+                "+42.1%",
+                "374.4",
+                "+43.7% vs Dec-25"
+              ]
+            },
+            {
+              "label": "Current assets",
+              "indent": true,
+              "cells": [
+                "485.7 (~$10.3m)",
+                "-9.2%",
+                "+19.2%",
+                "485.7",
+                "+5.7% vs Dec-25"
+              ]
+            },
+            {
+              "label": "Current liabilities",
+              "indent": true,
+              "cells": [
+                "614.6 (~$13.1m)",
+                "+25.3%",
+                "+35.4%",
+                "614.6",
+                "+33.8% vs Dec-25"
+              ]
+            },
+            {
+              "label": "Non-current liabilities",
+              "indent": true,
+              "cells": [
+                "65.5 (~$1.4m)",
+                "+30.1%",
+                "+1.0%",
+                "65.5",
+                "+3.7% vs Dec-25"
+              ]
+            },
+            {
+              "label": "Total equity",
+              "kind": "emphasis",
+              "cells": [
+                "180.1 (~$3.8m)",
+                "-21.2%",
+                "+18.1%",
+                "180.1",
+                "-8.8% vs Dec-25"
+              ]
+            },
+            {
+              "label": "Capital returns",
+              "kind": "group"
+            },
+            {
+              "label": "Dividend per share declared (MUR)",
+              "indent": true,
+              "cells": [
+                "0.30 interim (~$0.006)",
+                "vs 0.22 final FY25",
+                "+100% (vs 0.15)",
+                "0.52 paid in 9M (~$0.011)",
+                "vs 0.28"
+              ]
+            },
+            {
+              "label": "Dividends paid / PAT (payout)",
+              "indent": true,
+              "cells": [
+                "190%",
+                "vs 152%",
+                "vs 144%",
+                "111%",
+                "vs 93%"
+              ]
+            },
+            {
+              "label": "Buy-back (1% = 3.4m shares, treasury)",
+              "indent": true,
+              "cells": [
+                "Approved 8 May 2026; not evidenced",
+                "–",
+                "–",
+                "Shares in issue 340.0m (unchanged)",
+                "–"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Operating cash flow",
+            "takeaway": "Nine-month operating cash flow was MUR 345.2m (~$7.3m), +61.6%, or 1.7x operating profit, with Q3 alone generating MUR 209.8m (~$4.5m).",
+            "points": [
+              "Q3 derived cash flow (9M less H1) was double Q3-25's MUR 104.7m (~$2.2m) and almost five times Q2-26's MUR 42.1m (~$0.9m); prior nine-month figure MUR 213.7m (~$4.5m).",
+              "Lottery cash flow is lumpy: jackpot accruals, unclaimed prizes and Consolidated Fund remittance timing swing working capital.",
+              "Current liabilities rose from MUR 490.4m (~$10.4m) at June to MUR 614.6m (~$13.1m) at September, +25.3% QoQ and +33.8% since December; current assets fell 9.2% QoQ to MUR 485.7m (~$10.3m).",
+              "The MUR 124m increase is unexplained; candidates are prize liabilities, the Q3 Consolidated Fund payable, terminal creditors or short-term facility drawings [unverified], and the first two reverse."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Capex and free cash flow",
+            "takeaway": "Investing outflows of MUR 158.8m (~$3.4m) for nine months, MUR 155.6m (~$3.3m) in Q3, cut free cash flow 6.6% year-on-year despite 56% profit growth.",
+            "points": [
+              "Prior-year nine-month investing outflow was MUR 14.2m (~$0.3m); Q3 spend is ~37% of the US$9m (~MUR 423m) technology budget approved 6 March 2026, consistent with upfront Brightstar hardware payments.",
+              "Non-current assets jumped 59.8% QoQ to MUR 374.4m (~$8.0m).",
+              "Free cash flow (CFO less investing) was MUR 54.1m (~$1.2m) in the quarter and MUR 186.4m (~$4.0m) for nine months.",
+              "Expect a further ~MUR 265m (~$5.6m) of programme spend across Q4-26 and 2027 on the company's own budget, before any overrun."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Dividends and financing",
+            "takeaway": "Dividends paid were MUR 176.8m (~$3.8m), including a doubled interim of MUR 0.30, with roughly MUR 20m (~$0.4m) of net new financing implied in Q3.",
+            "points": [
+              "Financing outflows MUR 162.7m (~$3.5m) for nine months, MUR 82.2m (~$1.7m) in Q3.",
+              "FY25 final of MUR 0.22 per share (MUR 74.8m / ~$1.6m, declared 6 March, paid 27 April); interim MUR 0.30 (MUR 102.0m / ~$2.2m, declared 7 August, record date 26 August, paid 30 September), double the 2025 interim of MUR 0.15.",
+              "We read the implied net new financing as the first banking facility drawdown net of lease payments; facility size, tenor and amount drawn are undisclosed.",
+              "Finance costs of MUR 2.0m (~$0.04m) for nine months (vs MUR 0.7m) are the only trace."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Cash and leverage",
+            "takeaway": "Cash closed at MUR 404.0m (~$8.6m), +29.0% year-on-year but -6.5% versus June; the company is at or near net cash today.",
+            "points": [
+              "Cash is +6.2% since December; gross and net debt are not reported, so leverage is formally n/a.",
+              "Structure: cash ~MUR 404m, a US$9m facility being drawn, lease liabilities inside MUR 65.5m (~$1.4m) of non-current liabilities.",
+              "On our arithmetic the company drifts to modest net debt of perhaps MUR 50–150m (~$1–3m) by mid-2027 if the full facility is drawn and dividends continue.",
+              "Against estimated FY26 EBITDA above MUR 280m (~$6.0m), that is well under 0.5x and not a solvency question; the question is the dividend."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Equity and buy-back",
+            "takeaway": "Total equity fell 21.2% in the quarter to MUR 180.1m (~$3.8m) as nine-month dividends represented 111% of profit after tax.",
+            "points": [
+              "Equity is 8.8% below December despite MUR 159.4m of retained profit; retained earnings MUR 80.1m (~$1.7m) on MUR 100.0m (~$2.1m) stated capital.",
+              "Board approved on 8 May 2026 a buy-back of 1% of issued capital (3.4m shares, ~MUR 17m / ~$0.4m) for treasury, subject to FSC, SEM and shareholder approvals.",
+              "Shares in issue unchanged at 340.0m at 30 September with no update, so we treat the buy-back as unexecuted.",
+              "A >100% payout plus buy-back plus debt-funded capex is a legitimate choice for a cash-generative monopoly, but equity cover for any regulatory or execution shock is thin.",
+              "It is reasonable to ask the board to publish the facility terms with the FY26 results."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Valuation context",
+            "takeaway": "At MUR 5.10 (~$0.11) the stock trades on ~8.6x trailing earnings with a ~10% trailing yield, but is not investable at institutional size.",
+            "points": [
+              "Market capitalisation ~MUR 1.73bn (~$37m); trailing twelve-month PAT MUR 200.5m (~$4.3m).",
+              "Last two declared dividends total MUR 0.52 (~$0.011).",
+              "Twelve-month traded value ~MUR 45m (~$1.0m); register dominated by the Gamma Civic group (controlling shareholder; stake not verified here).",
+              "Provided for completeness rather than recommendation."
+            ],
+            "quote": null
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "text": "Pricing power is proven: the 18 Dec 2025 Loto/Loto Plus price revision lifted combined ticket sales +26% in 9M (MUR 28m / ~$0.6m in its first two weeks alone per the FY25 release) with no disclosed volume attrition — the core structural lever of a monopoly lottery.",
+        "tag": "structural"
+      },
+      {
+        "text": "Operating leverage over a fixed fiscal take: non-levy costs fell to 39.5% of revenue (9M) from 42.3%, driving operating margin +271bps to 13.4% and PAT +55.8% to MUR 159.4m (~$3.4m); 9M PAT already exceeds FY25's MUR 143.4m (~$3.1m).",
+        "tag": "structural"
+      },
+      {
+        "text": "Portfolio extension is working: Hotpicks +64% and Loto Vert +8% in 9M on top of the flagship games; the 2024 launches (Loto Vert 2nd draw, Hotpicks) added MUR 93m (~$2.0m) of revenue in FY25 and continue to compound.",
+        "tag": "structural"
+      },
+      {
+        "text": "Cash conversion: 9M CFO MUR 345.2m (~$7.3m), 1.7x operating profit, +61.6% YoY; Q3 CFO MUR 209.8m (~$4.5m) funded a MUR 155.6m (~$3.3m) capex step-up and a MUR 102m (~$2.2m) dividend with cash still MUR 404.0m (~$8.6m).",
+        "tag": "mixed"
+      },
+      {
+        "text": "Shareholder returns stepped up: interim DPS doubled to MUR 0.30 (~$0.006); trailing declared DPS MUR 0.52 (~$0.011) implies ~10% yield at MUR 5.10; 1% buy-back approved in principle.",
+        "tag": "structural"
+      },
+      {
+        "text": "Technology refresh is contracted and funded: Brightstar Lottery (ex-IGT) multi-year extension (12 May 2026) for a new central system and full RetailerPro S2 terminal estate; US$9m (~MUR 423m) budget, go-live 2027, bank-financed — removes obsolescence risk on a 2039-dated licence.",
+        "tag": "early"
+      },
+      {
+        "text": "Effective tax rate normalised at 23.7% in Q3 vs 31.8% a year ago (fair-share contribution catch-up), flattering Q3 PAT growth by ~MUR 5.7m (~$0.12m).",
+        "tag": "one-off"
+      }
+    ],
+    "lowlights": [
+      {
+        "text": "Growth is decelerating into the price-rise anniversary: revenue +36.2% Q1 → +16.6% Q2 → +19.6% Q3; implied Q3 game growth slowed across the board (Loto/Loto Plus ~+22%, Hotpicks ~+50%, Loto Vert ~flat, our estimates). From 18 Dec 2026 the comparator includes the higher price.",
+        "tag": "structural"
+      },
+      {
+        "text": "Jackpot dependence is acknowledged but unquantified: management cites 'favourable jackpot activity' as a growth driver; Q1's +36% was plainly a rollover quarter. No jackpot, prize-payout or actives data is given, so the 'luck' component of 2026 cannot be stripped out.",
+        "tag": "mixed"
+      },
+      {
+        "text": "Payout >100% and a shrinking equity base: 9M dividends MUR 176.8m (~$3.8m) = 111% of PAT; total equity -21.2% QoQ to MUR 180.1m (~$3.8m), -8.8% YTD, just as a debt-funded US$9m (~MUR 423m) capex programme begins. Facility size and drawings are undisclosed.",
+        "tag": "governance"
+      },
+      {
+        "text": "Working-capital opacity: current liabilities +MUR 124m QoQ (+25.3%) to MUR 614.6m (~$13.1m) with no breakdown — if this is prize/jackpot accrual or levy timing, the Q3 CFO of MUR 209.8m (~$4.5m) will partly reverse in Q4.",
+        "tag": "watch"
+      },
+      {
+        "text": "Execution risk on a full terminal swap across ~680 retailers by mid-2027 with no phasing or downtime disclosure; 9M FCF already -6.6% to MUR 186.4m (~$4.0m) despite +56% profit, and ~MUR 265m (~$5.6m) of programme spend remains.",
+        "tag": "watch"
+      },
+      {
+        "text": "Fiscal exposure: the Consolidated Fund takes 47.1% of every rupee of revenue (MUR 715m / ~$15.2m in 9M, ~4.5x PAT), plus corporate tax and the 2% fair-share contribution; any Finance Act adjustment to the levy formula flows straight to the bottom line and is outside management's control.",
+        "tag": "structural"
+      },
+      {
+        "text": "Disclosure is thin for a listed operator: no game-level absolute sales, no prize ratio, no D&A/EBITDA, no borrowings, no player KPIs, no buy-back execution update, no online-channel timeline — and the Q1 release dated the final dividend 30 March while later releases say 6 March.",
+        "tag": "governance"
+      }
+    ],
+    "forecast": "{\"intro\":\"There is no company guidance to bridge: Lottotech issues no numerical targets, and the 9M-26 outlook is qualitative (terminal rollout by mid-2027; portfolio diversification). The only moving parts are therefore our own: a Q4-26 that laps two weeks of the Dec-25 price rise and the MUR 28m (~$0.6m) it generated, a product set that decelerated in Q3, and a cost ratio that should hold near 39–40% of revenue until Brightstar system fees and new-terminal depreciation begin in 2027. The bridge below is our estimate from the single reportable segment (group = Mauritius National Lottery).\",\"bridge\":[{\"title\":\"FY25 revenue (audited, actual)\",\"value\":\"MUR 1,677.9m (~$35.7m)\",\"change\":\"+16.0% vs FY24\"},{\"title\":\"9M-26 revenue (actual)\",\"value\":\"MUR 1,517.3m (~$32.3m)\",\"change\":\"+23.5% YoY\"},{\"title\":\"Q4-26E revenue (our estimate)\",\"value\":\"MUR 515–535m (~$11.0–11.4m)\",\"change\":\"+15–19% YoY vs MUR 449.8m\"},{\"title\":\"FY26E revenue / PAT (our estimate)\",\"value\":\"MUR ~2.03–2.05bn (~$43.2–43.7m) / PAT MUR ~210–216m (~$4.5–4.6m)\",\"change\":\"+21–22% / +46–51%; EPS MUR ~0.62–0.63 (~$0.013)\"}]},\"view\":\"**Revenue:** We model Q4-26 at MUR 515–535m (~$11.0–11.4m), +15–19% YoY, using the Q3 run-rate and a normal jackpot cycle; that gives FY26E revenue of ~MUR 2.03–2.05bn (~$43.2–43.7m), +21–22%. For 2027 the arithmetic turns: Q1-27 laps a +36% jackpot-driven quarter and a full-price base, so we would pencil in low-to-mid single-digit growth for H1-27 absent a new game or an online launch — the latter is the only visible lever that could re-rate volumes. **Margin:** Operating margin ~12.5–13.5% in Q4 (FY26E ~13.2%, +260bps), then a modest give-back in 2027 as Brightstar system/maintenance fees and depreciation on ~MUR 423m of new assets land (we assume 50–100bps of drag); ETR ~24%. FY26E operating profit ~MUR 267–275m (~$5.7–5.9m), PAT ~MUR 210–216m (~$4.5–4.6m), EPS ~MUR 0.62–0.63 (~$0.013) — labelled estimates, no consensus exists. **Leverage:** From roughly net cash today (MUR 404.0m / ~$8.6m cash, debt undisclosed) to a modest net debt position by mid-2027 if the full US$9m (~MUR 423m) facility is drawn and the board declares a final dividend in the MUR 0.22–0.30 (~$0.005–0.006) range we think likely; still <0.5x our EBITDA estimate, so the constraint is equity cover (MUR 180.1m / ~$3.8m) and board discipline rather than lender covenants. **Swing factors:** jackpot rollover sequence in Q4 (lottery 'luck'), reversal of the Q3 working-capital inflow, any Finance Act change to the 47% levy or the fair-share contribution, and terminal-swap disruption in H1-27.\",\"watch\":[\"Q4-26 revenue growth vs the MUR 449.8m (~$9.6m) comparator and the first post-anniversary quarter (Q1-27) — the clean read on volume vs price.\",\"FY26 final dividend (March 2027) and whether total FY26 DPS exceeds MUR 0.52 (~$0.011) while equity sits at ~MUR 180m (~$3.8m); publication of facility size/drawn amount with the audited results.\",\"Terminal rollout milestones toward mid-2027 and central-system go-live in 2027 — any phasing disclosure, retailer downtime, or budget creep above US$9m (~MUR 423m).\",\"Online/remote-communication lottery launch under the Finance Act 2025/26 — scope, timing and whether it carries the same 47% levy.\",\"Composition and reversal of the MUR 124m (~$2.6m) QoQ rise in current liabilities; Q4 CFO vs Q3's MUR 209.8m (~$4.5m).\",\"Execution of the 1% (3.4m-share) treasury buy-back after FSC/SEM/shareholder approvals, and any change in Gamma Civic's holding.\",\"Government fiscal measures affecting lotteries (Consolidated Fund formula, fair-share contribution extension, GRA rule changes) in the 2027/28 Budget.\"]}",
+    "sharePriceReaction": "Shares +3.2% (+MUR 0.16) to MUR 5.10 (~$0.11) on 10 Nov 2026, the session the 6 Nov statement reached the market per AfricanFinancials/Investing.com (exact release-day session unverified; MarketScreener showed MUR 4.95 on 23 Oct); MUR 5.20 (~$0.11) by 25 Nov; 52-week range MUR 4.02–5.76. Market cap ~MUR 1.73bn (~$37m); 12-month traded value only ~MUR 45m (~$1.0m), so the move is on thin volume.",
+    "confidence": "MEDIUM",
+    "confidenceNote": "FX: USD/MUR 47.0 as of 6 Nov 2026 (1 MUR ≈ US$0.0213 per exchangerates.org.uk; Focus GN implied ~47.3). HIGH confidence on all P&L, cash-flow and balance-sheet figures: taken directly from the SEM-filed abridged unaudited statements (6 Nov 2026) and cross-checked to Focus Gaming News and AfricanFinancials, which match to the rupee. Q3 standalone cash-flow and balance-sheet movements are derived (9M less H1 filings) and labelled. MEDIUM/LOW on: game-level growth for Q3 (implied from H1 vs 9M rates, estimates only); the ~MUR 20m net financing inflow (inferred); 'other operating costs' (derived residual); whether reported revenue is gross or net of prizes [unverified]; licence term to 2039 and ~680 retailers (secondary sources only); Gamma Civic stake (not verified); share-price session attribution (secondary). Not disclosed by the company and shown as n/a: EBITDA/D&A, borrowings, net debt, actives/ARPU, prize-payout ratio, marketing spend, buy-back execution. Q1-26 release dated the FY25 final dividend declaration 30 March 2026 vs 6 March in the SEM announcement and later releases — we use 6 March. Web-fetch quota was exhausted before the FY25 full annual report and AGM notice could be read; nothing in this note relies on them.",
+    "sources": [
+      {
+        "label": "Lottotech Ltd – Abridged Unaudited Consolidated Financial Statements, quarter & nine months ended 30 Sep 2026 (dated 6 Nov 2026), SEM filing [PRIMARY]",
+        "kind": "primary",
+        "url": "https://www.stockexchangeofmauritius.com/media/12970/lottotech-ltd-abridged-ufs-30092026.pdf"
+      },
+      {
+        "label": "Lottotech Ltd – Abridged Unaudited Consolidated FS, quarter & six months ended 30 Jun 2026 (dated 7 Aug 2026), SEM filing [PRIMARY]",
+        "kind": "primary",
+        "url": "https://www.stockexchangeofmauritius.com/media/12706/10092026loto.pdf"
+      },
+      {
+        "label": "Lottotech Ltd – Abridged Unaudited Consolidated FS, period ended 31 Mar 2026 (dated 8 May 2026), SEM filing [PRIMARY]",
+        "kind": "primary",
+        "url": "https://www.stockexchangeofmauritius.com/media/12402/lottotech-ltd-abridged-unaudited-financial-statements-for-the-period-ended-31-march-2026.pdf"
+      },
+      {
+        "label": "Lottotech Ltd – Abridged Audited Consolidated FS, year ended 31 Dec 2025 (dated 9 Mar 2026), SEM filing [PRIMARY]",
+        "kind": "primary",
+        "url": "https://www.stockexchangeofmauritius.com/media/12233/2026-03-09-lottotech-ltd-abridged-audited-fs_final.pdf"
+      },
+      {
+        "label": "Lottotech Ltd – Abridged Unaudited Consolidated FS, quarter & nine months ended 30 Sep 2025 (dated 7 Nov 2025), SEM filing [PRIMARY – comparative base]",
+        "kind": "primary",
+        "url": "https://www.stockexchangeofmauritius.com/media/11860/lottotech-ltd-abridged-unaudited-fs-30-septembe.pdf"
+      },
+      {
+        "label": "Lottotech Ltd – Communiqué: share buy-back of 1% of issued capital (8 May 2026), SEM filing [PRIMARY]",
+        "kind": "primary",
+        "url": "https://www.stockexchangeofmauritius.com/media/12403/2026-05-11-lottotech-ltd-communique-share-buy-back.pdf"
+      },
+      {
+        "label": "Lottotech Ltd – Interim dividend announcement MUR 0.30/share (7 Aug 2026), SEM filing [PRIMARY]",
+        "kind": "primary",
+        "url": "https://www.stockexchangeofmauritius.com/media/12704/2026-08-07-lottotech-ltd-interim-dividend-announcement-aug-2026.pdf"
+      },
+      {
+        "label": "Stock Exchange of Mauritius – Lottotech Ltd company snapshot / published accounts index [PRIMARY exchange page]",
+        "kind": "primary",
+        "url": "https://www.stockexchangeofmauritius.com/company-snapshot/official-market/lottotech-ltd?market=official"
+      },
+      {
+        "label": "Focus Gaming News Africa – 'Mauritius' Lottotech increases state contributions by 24%' (3 Dec 2026) [SECONDARY – user-supplied; corroborates headline figures]",
+        "kind": "secondary",
+        "url": "https://focusgn.com/africa/mauritius-lottotech-lottery-state-contributions"
+      },
+      {
+        "label": "AfricanFinancials – Lottotech Limited (LOTTO.mu) Q3 2026 Interim Report page incl. share price 10 Nov 2026 and liquidity data [SECONDARY]",
+        "kind": "secondary",
+        "url": "https://africanfinancials.com/document/mu-lotto-2026-ir-q3/"
+      },
+      {
+        "label": "AfricanFinancials – Lottotech company profile (licence to 2039; ~680 retailers) [SECONDARY]",
+        "kind": "secondary",
+        "url": "https://africanfinancials.com/company/mu-lotto/"
+      },
+      {
+        "label": "Brightstar Lottery PLC press release via PR Newswire – multi-year contract extension with Lottotech, central system and RetailerPro S2 terminals (12 May 2026) [SECONDARY – vendor primary]",
+        "kind": "secondary",
+        "url": "https://www.prnewswire.com/news-releases/brightstar-lottery-delivers-enhanced-retail-central-system-to-lottotech-in-mauritius-302769839.html"
+      },
+      {
+        "label": "Gamma Civic Ltd – Business segments page (Lottotech, Pool Joseph Merven, CEO) [SECONDARY – parent]",
+        "kind": "secondary",
+        "url": "https://gamma.mu/business-segments/"
+      },
+      {
+        "label": "Investing.com – Lottotech Ltd (LOTO) quote: earnings date 10 Nov 2026, price 25 Nov 2026, 52-week range [SECONDARY]",
+        "kind": "secondary",
+        "url": "https://www.investing.com/equities/lottotech-ltd"
+      },
+      {
+        "label": "MarketScreener – Lottotech Ltd quote history (Oct 2026 closes) [SECONDARY]",
+        "kind": "secondary",
+        "url": "https://www.marketscreener.com/quote/stock/LOTTOTECH-LTD-20707998/"
+      },
+      {
+        "label": "exchangerates.org.uk – MUR/USD exchange-rate history, Nov 2026 [SECONDARY – FX]",
+        "kind": "secondary",
+        "url": "https://www.exchangerates.org.uk/MUR-USD-exchange-rate-history.html"
+      }
+    ]
+  }
+}

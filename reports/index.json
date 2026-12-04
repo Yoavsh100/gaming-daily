@@ -7956,5 +7956,267 @@
     "releaseDate": "17 Nov 2026 (LSP Gaming Audit sports-wagering and casino activity reports for October 2026)",
     "model": "claude-fable-5-1",
     "costUsd": 5.97
+  },
+  {
+    "key": "lottotech|9M 2026",
+    "attempts": 1,
+    "lastAttempt": "2026-12-04T21:16:21.829Z",
+    "status": "failed",
+    "error": "r.forecast.bridge is not iterable",
+    "type": "company",
+    "company": {
+      "name": "Lottotech Ltd",
+      "ticker": ""
+    },
+    "period": "9M 2026"
+  },
+  {
+    "key": "juris|angola|2025",
+    "attempts": 1,
+    "lastAttempt": "2026-12-04T21:29:24.407Z",
+    "status": "done",
+    "error": null,
+    "type": "jurisdiction",
+    "slug": "ANGOLA-2025",
+    "published": "2026-12-04",
+    "company": {
+      "name": "Angola",
+      "ticker": "",
+      "exchange": ""
+    },
+    "period": "2025",
+    "verdict": "Angola's 2025 gaming data are a fiscal success and a market failure in the same report: the State's take rose 60% to Kz 28.19bn (~$30.8m), but the licensed online channel collapsed (Q4 remote-gaming tax receipts -91% YoY; implied online GGR down ~98%), the tax base flipped from operator GGR to player prize withholding, and the market is closed to new entrants until Law 17/24 tenders that still have no date or implementing regulation. With the ISJ rating the sector's AML risk HIGH and Angola on the FATF grey list, this is a watch-and-prepare market for B2Tech, not an enter-now market.",
+    "kpis": [
+      {
+        "label": "State gaming take 2025 (tax + fees)",
+        "value": "Kz 28.19bn (~$30.8m)",
+        "delta": "+60% vs Kz 17.59bn (2024)",
+        "dir": "up"
+      },
+      {
+        "label": "Online (remote) IEJ receipts Q4-25",
+        "value": "Kz 290m (~$0.32m)",
+        "delta": "-91.3% YoY (ISJ)",
+        "dir": "down"
+      },
+      {
+        "label": "Land-based social IEJ receipts Q4-25",
+        "value": "Kz 6.34bn (~$6.9m)",
+        "delta": "+393.8% YoY",
+        "dir": "up"
+      },
+      {
+        "label": "Online share of modality receipts Q4-25",
+        "value": "3.7%",
+        "delta": "vs 61.6% in Q4-24",
+        "dir": "down"
+      },
+      {
+        "label": "Licensed operators Q4-25",
+        "value": "24 (10 casino / 10 online / 3 retail betting / 1 lottery)",
+        "delta": "vs 23 in 2023",
+        "dir": "flat"
+      },
+      {
+        "label": "AML sector risk (ISJ 2025)",
+        "value": "HIGH — 3 critical / 9 high / 5 medium",
+        "delta": "85% filing compliance; 246 STRs Apr-25–Mar-26",
+        "dir": "flat"
+      }
+    ],
+    "confidence": "MEDIUM",
+    "releaseDate": "30 Jan 2026 (ISJ Informativo Q4-2025); AML Sectoral Risk Assessment 2025 published 16 Sep 2026 and presented 1 Dec 2026",
+    "model": "claude-fable-5-1",
+    "costUsd": 7.76
+  },
+  {
+    "key": "juris|chile|9M 2026",
+    "attempts": 1,
+    "lastAttempt": "2026-12-04T21:56:31.167Z",
+    "status": "done",
+    "error": null,
+    "type": "jurisdiction",
+    "slug": "CHILE-9M-2026",
+    "published": "2026-12-04",
+    "company": {
+      "name": "Chile",
+      "ticker": "",
+      "exchange": ""
+    },
+    "period": "9M 2026",
+    "verdict": "Chile's regulated gambling market is a 25-venue land-based casino business in real decline — 9M-26 GGR CLP 402.8bn (~$444.5m), −7.9% real for the 22 Law 19,995 venues, visits −11.25%, taxes accrued −8.5% real — carrying a ~38% direct tax take plus a further ~15% of GGR in tender (\"oferta económica\") payments. The only growth pool, online, has no licence regime, was declared illegal by the Supreme Court (Sep 2025) and, as of 4 Dec 2026, is one postponed Senate committee vote (now 14 Dec) away from a statutory prohibition with criminal penalties rather than the Kast government's 22%-of-GGR licensing model. For B2Tech this is a binary, wait-and-see jurisdiction: no legal B2C route today, and the best-case licensing regime bans all advertising and bonuses.",
+    "kpis": [
+      {
+        "label": "9M-26 casino GGR (25 venues)",
+        "value": "CLP 402.8bn (~$444.5m)",
+        "delta": "−7.9% real (22 Law 19,995 venues); −4% nominal (trade press)",
+        "dir": "down"
+      },
+      {
+        "label": "Visits, 22 venues (9M-26)",
+        "value": "4.07m",
+        "delta": "−11.25% YoY",
+        "dir": "down"
+      },
+      {
+        "label": "Spend per visit (9M-26)",
+        "value": "CLP 91,639 (~$101)",
+        "delta": "+3.8% real",
+        "dir": "up"
+      },
+      {
+        "label": "Taxes accrued, 22 venues (9M-26)",
+        "value": "CLP 141.3bn (~$156.0m)",
+        "delta": "−8.46% real",
+        "dir": "down"
+      },
+      {
+        "label": "Direct tax take / GGR (22 venues)",
+        "value": "37.9%",
+        "delta": "+14.6% of GGR in oferta económica on top",
+        "dir": "flat"
+      },
+      {
+        "label": "Online licences in force",
+        "value": "0",
+        "delta": "Senate committee ban text; vote moved to 14 Dec 2026",
+        "dir": "down"
+      }
+    ],
+    "confidence": "MEDIUM",
+    "releaseDate": "3 Nov 2026 (SCJ Q3-26 tax & GGR release); 9M-26 Boletín Estadístico; legislative status as of 4 Dec 2026",
+    "model": "claude-fable-5-1",
+    "costUsd": 4.24
+  },
+  {
+    "key": "juris|west virginia|OCTOBER 2026",
+    "attempts": 1,
+    "lastAttempt": "2026-12-04T22:20:42.164Z",
+    "status": "done",
+    "error": null,
+    "type": "jurisdiction",
+    "slug": "WEST-VIRGINIA-OCTOBER-2026",
+    "published": "2026-12-04",
+    "company": {
+      "name": "West Virginia",
+      "ticker": "",
+      "exchange": ""
+    },
+    "period": "OCTOBER 2026",
+    "verdict": "West Virginia is a 1.8m-population state punching far above its weight online: combined sports + iGaming wagering topped $1.02bn in October 2026 (+15% YoY) and online-casino AGR hit a record $44.6m, on top of a fiscal-2026 run in which iGaming receipts rose 43% while sports betting (+7%) and retail VLT/table games (≈flat) stalled. The commercial attraction is the lowest iGaming tax in the US (15% of AGR) and a light-touch regulator; the structural constraints are casino-tethered market access (five master licensees, max three skins each) and a growing political temptation to re-rate that 15%.",
+    "kpis": [
+      {
+        "label": "Sports + iGaming wagering, Oct-26",
+        "value": "$1.02bn",
+        "delta": "+15% YoY (Gaming Intelligence; week-basis unverified)",
+        "dir": "up"
+      },
+      {
+        "label": "iGaming AGR, Oct-26",
+        "value": "$44.6m",
+        "delta": "All-time monthly record (prior record $42.0m, Mar-26)",
+        "dir": "up"
+      },
+      {
+        "label": "iGaming AGR, FY26 YTD (Jul-25–May-26)",
+        "value": "$400.4m",
+        "delta": "+42.8% YoY (WV Lottery, primary)",
+        "dir": "up"
+      },
+      {
+        "label": "Sports wagering AGR, FY26 YTD",
+        "value": "$56.6m",
+        "delta": "+7.4% YoY; May-26 month -10.8%",
+        "dir": "up"
+      },
+      {
+        "label": "Online privilege tax, FY26 YTD",
+        "value": "$65.7m",
+        "delta": "iGaming $60.1m (+42.8%) + sports $5.7m (+7.4%)",
+        "dir": "up"
+      },
+      {
+        "label": "Lottery distributions to State, FY26 YTD",
+        "value": "$540.7m",
+        "delta": "+3.5% YoY; total Lottery revenue $1,226m (+4.5%)",
+        "dir": "up"
+      }
+    ],
+    "confidence": "MEDIUM",
+    "releaseDate": "3 Dec 2026 (trade coverage of WV Lottery weekly sports-wagering & iGaming data through w/e 31 Oct 2026); primary monthly statements to 31 May 2026 (issued 16 Jun 2026)",
+    "model": "claude-fable-5-1",
+    "costUsd": 3.13
+  },
+  {
+    "key": "juris|ghana|2026",
+    "attempts": 1,
+    "lastAttempt": "2026-12-04T22:35:37.466Z",
+    "status": "done",
+    "error": null,
+    "type": "jurisdiction",
+    "slug": "GHANA-2026",
+    "published": "2026-12-04",
+    "company": {
+      "name": "Ghana",
+      "ticker": "",
+      "exchange": ""
+    },
+    "period": "2026",
+    "verdict": "Ghana is a lightly-documented but structurally attractive West African betting market: a single 20% GGR tax (no VAT, no CIT, and since April 2025 no player winnings tax), a regulator that in 2026 licensed 88 operators and cut the online sports-betting licence fee from US$500k to US$300k (US$100k if wholly Ghanaian-owned), and a macro backdrop of ~6% growth and 5.5% inflation. The offsets are real: the 2006 Gaming Act is silent on online, the regulator publishes no GGR or channel data, its own fee income is running 15% below plan, and a new Income Tax Act due in early 2027 plus a 2027 \"digital regulation/AML-CFT\" agenda mean the tax base and online rules are both in play.",
+    "kpis": [
+      {
+        "label": "Licensed gaming operators (2026)",
+        "value": "88 (+14 promotional permits)",
+        "delta": "vs ~90 reported mid-2025; ~73 per legal counsel Nov-25 (count basis differs)",
+        "dir": "flat"
+      },
+      {
+        "label": "Gaming Commission non-tax revenue, FY26E",
+        "value": "GH¢120.7m (~$10.3m)",
+        "delta": "−15.4% vs GH¢142.7m (~$12.1m) original 2026 projection; Jan–Sep actual GH¢96.7m (~$8.2m)",
+        "dir": "down"
+      },
+      {
+        "label": "Operator tax: GGR tax rate",
+        "value": "20% of GGR (in lieu of CIT & VAT)",
+        "delta": "Unchanged since Act 1094 (2023); new Income Tax Act due early 2027",
+        "dir": "flat"
+      },
+      {
+        "label": "Player winnings withholding tax",
+        "value": "0%",
+        "delta": "10% WHT repealed 2 Apr 2025 (Act 1129)",
+        "dir": "down"
+      },
+      {
+        "label": "Online sports-betting licence fee",
+        "value": "US$300k JV / US$100k wholly Ghanaian",
+        "delta": "from US$500k under LI 2481; annual op fee US$60k → US$50k (LI 2512)",
+        "dir": "down"
+      },
+      {
+        "label": "Enforcement 2026",
+        "value": "58 illegal operations shut; 6 illegal casinos; 1,350 slot machines seized",
+        "delta": "25 sanctions, 272 inspections, 144 surveillance ops; 4,607 self-exclusions processed",
+        "dir": "up"
+      }
+    ],
+    "confidence": "MEDIUM",
+    "releaseDate": "12 Nov 2026 (2027 Budget Statement & Economic Policy, MoFEP; Gaming Commission section paras 1529–1531 and Appendix 7); trade coverage 23 Nov 2026",
+    "model": "claude-fable-5-1",
+    "costUsd": 4.76
+  },
+  {
+    "key": "juris|argentina|OCTOBER 2026",
+    "attempts": 1,
+    "lastAttempt": "2026-12-04T22:50:22.419Z",
+    "status": "failed",
+    "error": "r.forecast.bridge is not iterable",
+    "type": "jurisdiction",
+    "company": {
+      "name": "Argentina",
+      "ticker": ""
+    },
+    "period": "OCTOBER 2026"
   }
 ]

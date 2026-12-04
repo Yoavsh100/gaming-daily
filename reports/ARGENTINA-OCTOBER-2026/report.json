@@ -1,0 +1,1697 @@
+{
+  "company": {
+    "name": "Argentina",
+    "ticker": "",
+    "exchange": ""
+  },
+  "period": "OCTOBER 2026",
+  "model": "claude-fable-5-1",
+  "usage": {
+    "input": 5072004,
+    "output": 79925,
+    "searches": 30,
+    "fetches": 10,
+    "uncached": 152,
+    "cacheRead": 4929244,
+    "cacheWrite": 142608,
+    "turns": 2
+  },
+  "prepared": "4 Dec 2026",
+  "report": {
+    "releaseDate": "19 Nov 2026 (ARCA October 2026 collection data; Econviews/Analytica compilation) — report as of 4 Dec 2026",
+    "currency": "ARS (Argentine peso), tables in ARS millions unless stated; ~USD alongside at USD/ARS 1,535 (BCRA Com. \"A\" 3500 wholesale, 30 Oct 2026)",
+    "verdict": "Argentina's regulated online market is compounding fast in real terms — the national online-betting tax hit ARS 17,067m (~$11.1m) in October, +86% YoY nominal and +40% real, with Jan–Oct already 1.5x all of 2025 — but it remains a 24-jurisdiction patchwork with no national GGR statistic, an estimated ~75% of play offshore, a fiscal stack that is being piled higher (PBA's new 2% prize levy), and a blanket advertising/sponsorship and credit-card ban sanctioned by Congress on 26 Nov 2026 that now awaits Milei's signature or partial veto. For a new entrant, the two core markets (CABA, PBA) are closed to greenfield licences; the rules now favour incumbents with brand and databases, and the next 60 days (promulgation, reglamentación, the \"Ludopatía II\" enforcement bill) will decide whether channelisation improves or deteriorates.",
+    "kpis": [
+      {
+        "label": "National online betting tax (Oct-26, ARCA)",
+        "value": "ARS 17,067m (~$11.1m)",
+        "delta": "+86% YoY nominal vs ARS 9,171m; +39.8% real (Analytica); –8% vs Jul-26 World Cup peak",
+        "dir": "up"
+      },
+      {
+        "label": "Jan–Oct 2026 online betting tax",
+        "value": "ARS 140,922m (~$91.8m)",
+        "delta": "+88.4% YoY nominal; +41.3% real; already 1.5x FY2025 (ARS 93,658m)",
+        "dir": "up"
+      },
+      {
+        "label": "PBA regulated online GGR (Oct-26, Lotería PBA)",
+        "value": "ARS 98,833m (~$64.4m)",
+        "delta": "7 licensees; 10% canon = ARS 9,883m (~$6.4m); no prior-period disclosure",
+        "dir": "flat"
+      },
+      {
+        "label": "Illegal share of bets (industry est.)",
+        "value": "~75%",
+        "delta": "~ARS 6,000m (~$3.9m)/month national tax leakage; 788 sites blocked in Apr+Jul 2026",
+        "dir": "flat"
+      },
+      {
+        "label": "Licensed online operators",
+        "value": "CABA 11 | PBA 7 | Mendoza 7 (6 live) | Córdoba 4 | Santa Fe 5 live (sports only)",
+        "delta": "20 of 24 jurisdictions regulate online; CABA and PBA closed to new entrants",
+        "dir": "flat"
+      },
+      {
+        "label": "Ludopatía law (Congress)",
+        "value": "Sanctioned 26 Nov 2026, 72–0",
+        "delta": "Total ad/sponsorship ban, bonus ban, credit-card ban; awaiting promulgation/veto (~10 working days)",
+        "dir": "down"
+      }
+    ],
+    "summary": [
+      "**Regulated online activity is at record levels and still growing ~40% in real terms.** ARCA's \"Apuestas on line\" collection line (the Ley 27.346 indirect tax on online betting deposits) reached ARS 17,067m (~$11.1m) in October 2026, +86.1% nominal versus ARS 9,171m in October 2025 per ARCA's comparative table, and +39.8% YoY in real terms per Analytica (inflation 33.4% YoY). October sat ~8% below the July 2026 World Cup record of ~ARS 18,600m (~$12.1m).",
+      "**Year-to-date collections are already 1.5x the whole of 2025.** Jan–Oct 2026 totalled ARS 140,922m (~$91.8m) versus ARS 74,797m in Jan–Oct 2025 (+88.4% nominal; +41.3% real per Analytica). FY2025 was ARS 93,658m (~$61.0m); Jan–Sep 2026 alone (ARS 123,856m, ~$80.7m) had already surpassed it. H1 2026 was ARS 71,828m (~$46.8m), with June (ARS 13,656m) and July (~ARS 18,600m) the World Cup peaks.",
+      "**Headline growth rates in the press are inconsistent with the regulator's table — we use ARCA's.** The Econviews/Yogonet headline of \"+47%\" is computed from a stated October 2025 base of ~ARS 11.5bn; ARCA's own comparative table shows ARS 9,171m, implying +86%. Analytica's +39.8% real figure reconciles with ARCA's series, not with the 11.5bn base. Treat the +47% as unverified.",
+      "**There is no national GGR statistic; the best regulator-reported anchor is Buenos Aires Province.** Lotería de la Provincia de Buenos Aires reports October 2026 online \"utilidad bruta\" (stakes minus prizes, i.e. GGR) of ARS 98,833m (~$64.4m) across its 7 licensees, on which it collected a 10% canon of ARS 9,883m (~$6.4m). Sector consensus puts PBA at up to ~50% of the national business, implying regulated online GGR of ~ARS 200bn/month (~$130m) and ~ARS 2.4tn (~$1.55bn) annualised [estimate] — consistent with sector estimates of ~US$1.5bn gross for 2025. Implied gross deposits at the 5% general rate were ~ARS 358bn (~$233m) in October [estimate].",
+      "**Online has overtaken land-based in the national gambling-tax mix.** ARCA's three gambling lines (prizes tax, the EGM-specific \"apuestas en efectivo\" tax and online) summed ~ARS 30,000m (~$19.5m) in October; online was 56.9% of that versus 52.9% a year earlier. The EGM (slot-machine) tax raised ARS 56,962m (~$37.1m) in Jan–Sep 2026. Gambling is still only ~0.1% of total ARCA revenue (ARS 21.6tn in October) versus 0.5–0.7% in Spain, the UK and Brazil (Econviews); it was 0.02% in 2024.",
+      "**Penetration is high and digital-first.** ALEA's \"Informe nacional sobre juego en Argentina 2025\" (Taquion Group) found 3 in 10 adults bet in the past year, 86% of them frequently, and 71% of bettors used online platforms; 34% of bettors perceive dependence as a risk. A youth survey cited in the Senate debate found 37% of adolescent bettors access betting/casino apps very frequently or daily.",
+      "**The illegal market is estimated at ~75% of bets.** Licensed operators and Econviews put the unlicensed share at three-quarters of wagers, costing ~ARS 6,000m (~$3.9m) a month in national tax alone. Licensed sites run up to 18 compliance steps (sworn declarations, facial recognition); offshore sites run none and pay no tax.",
+      "**Licensing is strictly provincial — there is no national licence.** 20 of 24 jurisdictions regulate online gambling (ALEA, May 2025); legal sites must use .bet.ar domains and verify residency per jurisdiction. CABA (LOTBA S.E., Res. 15/2020) runs an uncapped registry with no local-partner requirement but closed it to new entrants in 2024 and says it has no plan to reopen (11 licensees). PBA (IPLyC, Ley 15.079) awarded 7 licences and the call is closed. Córdoba (Ley 10.793) has 4 licensees on 15-year terms; Mendoza (IPJyC, Ley 9.267) has 7 ten-year licences; Santa Fe awarded sports-betting-only licences in June 2026 (Decreto 1004/2026).",
+      "**The fiscal stack is layered: a federal deposit tax plus provincial GGR taxes, canons and fees.** Federal: Ley 27.346 (as amended by Ley 27.591, regulated by Decreto 293/2022) taxes deposits into gaming accounts at 2.5% (resident operators with genuine investment, registered), 5% (general/resident), 10% (foreign, registered) and 15% (foreign unregistered or in non-cooperative/low-tax jurisdictions); 95% is co-participable, 5% goes to ARSAT. Provincial: turnover tax (IIBB) on GGR of 6% in CABA, 12% in Mendoza and 15% in PBA; canons of 10% of GGR in PBA, 6–10% in Mendoza, 15% in Santa Fe (Betsson award), and a reported 7% in CABA [unverified] plus a US$100,000 annual fee per CABA operator; plus VAT and 35% corporate income tax.",
+      "**PBA has just added a 2% levy on slot prizes — potentially the single largest fiscal line in the country.** From September 2026 the IPLyC applies a 2% retention on prizes from \"immediate-resolution\" games (virtual slots) under Ley 15.079 art. 137 (range 1–3%), deducted from player winnings with weekly sworn declarations, earmarked to the FOPIS fund. The Province expects ARS 35–40bn (~$23–26m) a month (>ARS 400bn/yr) — equivalent to 35–40% of PBA's October GGR. Economically it is a ~2-point RTP cut for players, widening the price gap with offshore sites.",
+      "**Congress sanctioned a sweeping Ludopatía law on 26 Nov 2026 (72–0, unchanged from the Nov-2024 Deputies' text, 54 articles/13 chapters, CD-26/24).** It bans all advertising, promotion and sponsorship of online gambling on TV, radio, social media, outdoor, podcasts/internet audio, cultural events and sports kit (only in-venue advertising with warnings survives); bans welcome bonuses, influencer/celebrity promotion and sponsorship of teams, athletes and stadiums (AFA and the Liga are covered); mandates biometric/facial-recognition KYC (extended to wallets, art. 11); creates a national self-exclusion registry (ReNA, art. 25) with session limits and time warnings; lets courts block unauthorised sites and suspend non-compliant licensees in summary proceedings; and amends the Penal Code. It enters into force the day after Boletín Oficial publication; the Executive has ~10 working days to promulgate or veto (a partial veto is openly discussed).",
+      "**Payment rules tighten on two fronts.** The law restricts funding to debit cards and pre-funded virtual wallets, bans credit cards and wallet credit lines and ANSES benefit accounts, and caps daily deposits at the ATM withdrawal limit. Separately, BCRA Com. \"A\" 8473 (Sep 2026) created a mandatory anti-fraud regime for banks, PSPs and instant-transfer administrators and began sharing public data so they can profile accounts that funnel funds to illegal gambling. Wallets are already the dominant rail: ALEA found 57% of adult bettors use a virtual wallet as their main method (37% in 2024).",
+      "**A second, government-sponsored enforcement bill (\"Ludopatía II\", S-2044/2026) passed the Senate 71–0 and goes to Deputies.** It provides for blocking/closure of unauthorised sites within 24 hours, blocking of related financial operations, sanctions for facilitators and a ban on disseminating unauthorised platforms. Milei's own May-2026 bill had targeted only illegal operators (no ad ban); LLA voted the opposition text to avoid its lapse on 30 Nov while promising a parallel amendment track.",
+      "**Sponsorship money is directly at risk.** Ten Liga Profesional clubs carry betting/casino sponsors worth at least US$20m a year in aggregate (Boca–Betsson alone US$7–8m/yr); AFA and the Liga are also caught. A clause barring persons linked to betting firms from club boards is flagged as a likely partial-veto target.",
+      "**Enforcement is accelerating but episodic.** ENACOM blocked 251 unlicensed sites in April 2026 and 537 in July 2026 (ordered by the San Isidro cybercrime prosecutor <48h before the World Cup final), under Penal Code art. 301 bis (unauthorised exploitation of gambling). LOTBA says it is studying a UK-style arrangement with Meta and Google to curb illegal advertising.",
+      "**The operator landscape is concentrated in a dozen brands, most tied to land-based incumbents.** bplay (Boldt) has the widest footprint (8 jurisdictions); Betsson (CABA, PBA, Córdoba, Santa Fe) reported \"strong growth\" in Argentina within Q3-26 LatAm revenue of €116.1m (+52%); others are Betano, BetWarrior (HAPSA), bet365, Stake, Jugadón (Slots Machines), Super7, Sportsbet (Argenbingo), Codere (CABA only after exiting Mendoza in Oct 2026), Casino BA Online, Betfun, PlayUZU, Playcet, City Center Online and Casino Club Online. No regulator publishes market shares — n/a.",
+      "**Macro is the silent tax.** USD/ARS was 1,535 (wholesale) on 30 Oct 2026 with inflation at 33.4% YoY; peso growth rates overstate real momentum, IAS 29 hyperinflation accounting applies, and the nominal pound-for-pound comparison with 2025 flatters the market by ~45 points.",
+      "**Read-through for B2Tech.** Greenfield entry into CABA or PBA is not available — only acquisition of a licensee or a local vehicle. Realistic entry points are Santa Fe (sports only, residency-gated), the Mendoza licence being transferred from Codere, future tenders in the four hold-out provinces, or B2B supply (LOTBA licenses technology providers). Unit economics in PBA are being squeezed by the 2% prize levy; the ad/sponsorship ban removes the acquisition playbook a challenger needs; and the next 60 days (promulgation, reglamentación, Ludopatía II) are binary for channelisation. Our stance: do not commit capex before the law's final text and implementing rules are published."
+    ],
+    "groupTable": {
+      "note": "ARS m (≈USD at 1,535)",
+      "columns": [
+        "Oct-26",
+        "YoY",
+        "Jan–Oct-26",
+        "YTD YoY",
+        "FY-25 / reference"
+      ],
+      "rows": [
+        {
+          "label": "NATIONAL TAX (ARCA)",
+          "kind": "group",
+          "cells": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "Online betting deposit tax — 'Apuestas on line' (Ley 27.346)",
+          "kind": "emphasis",
+          "cells": [
+            "17,067 (~$11.1m)",
+            "+86.1% nom. / +39.8% real",
+            "140,922 (~$91.8m)",
+            "+88.4% nom. / +41.3% real",
+            "FY25: 93,658 (~$61.0m)"
+          ],
+          "footnote": "ARCA comparative table; real growth per Analytica. ARCA only split this line from Jan-2025."
+        },
+        {
+          "label": "Oct-25 base: ARCA table vs Econviews",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "9,171 (ARCA)",
+            "11,500 (Econviews → '+47%')",
+            "74,797 (Jan–Oct-25)",
+            "—",
+            "Gap unresolved; regulator figure used"
+          ]
+        },
+        {
+          "label": "Monthly profile (World Cup)",
+          "kind": "line",
+          "indent": true,
+          "cells": [
+            "Oct = 92% of Jul peak",
+            "Jul-26 record ~18,600 (~$12.1m)",
+            "Jun-26 13,656 (~$8.9m)",
+            "H1-26 71,828 (~$46.8m), +35.5% real",
+            "Aug–Sep ~16,700/month [derived]"
+          ]
+        },
+        {
+          "label": "EGM tax — 'Apuestas en efectivo' (slot machines, Ley 27.346)",
+          "kind": "line",
+          "cells": [
+            "n/a",
+            "n/a",
+            "Jan–Sep: 56,962 (~$37.1m)",
+            "n/a",
+            "Rate not re-verified"
+          ]
+        },
+        {
+          "label": "All gambling lines (prizes + EGM + online)",
+          "kind": "line",
+          "cells": [
+            "~30,000 (~$19.5m)",
+            "n/a",
+            "n/a",
+            "n/a",
+            "Online share 56.9% (Oct-25: 52.9%)"
+          ]
+        },
+        {
+          "label": "Share of total ARCA revenue (Oct total ARS 21.6tn)",
+          "kind": "line",
+          "cells": [
+            "~0.08% online / ~0.1% all gambling",
+            "2024: 0.02%",
+            "—",
+            "—",
+            "Spain/UK/Brazil 0.5–0.7% (Econviews)"
+          ]
+        },
+        {
+          "label": "MARKET SIZE (no national GGR statistic)",
+          "kind": "group",
+          "cells": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "Implied gross deposits @5% [estimate]",
+          "kind": "line",
+          "cells": [
+            "~358,000 (~$233m)",
+            "—",
+            "~2,959,000 (~$1.93bn)",
+            "—",
+            "Formula: tax × (1+r)/r"
+          ]
+        },
+        {
+          "label": "PBA regulated online GGR — 7 licensees (Lotería PBA)",
+          "kind": "emphasis",
+          "cells": [
+            "98,833 (~$64.4m)",
+            "n/a",
+            "n/a",
+            "n/a",
+            "PBA ≈ up to 50% of national (sector consensus)"
+          ]
+        },
+        {
+          "label": "National regulated online GGR [estimate]",
+          "kind": "line",
+          "cells": [
+            "~200,000/month (~$130m)",
+            "—",
+            "—",
+            "—",
+            "~2.4tn/yr (~$1.55bn); sector est. ~US$1.5bn (2025)"
+          ]
+        },
+        {
+          "label": "Illegal share of bets (industry est.)",
+          "kind": "line",
+          "cells": [
+            "~75%",
+            "—",
+            "—",
+            "—",
+            "Leakage ~6,000/month (~$3.9m)"
+          ]
+        },
+        {
+          "label": "Online penetration (ALEA 2025 survey)",
+          "kind": "line",
+          "cells": [
+            "71% of bettors online",
+            "3 in 10 adults bet",
+            "86% frequent",
+            "—",
+            "57% pay via wallets (37% in 2024)"
+          ]
+        },
+        {
+          "label": "PROVINCIAL TAKES",
+          "kind": "group",
+          "cells": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "PBA canon (10% of GGR)",
+          "kind": "line",
+          "cells": [
+            "9,883 (~$6.4m)",
+            "n/a",
+            "n/a",
+            "n/a",
+            "To Rentas Generales + municipalities"
+          ]
+        },
+        {
+          "label": "PBA 2% slot-prize levy (govt expectation)",
+          "kind": "line",
+          "cells": [
+            "35,000–40,000/month (~$23–26m)",
+            "New from Sep-26",
+            "—",
+            "—",
+            ">400,000/yr; ≈35–40% of Oct GGR"
+          ]
+        },
+        {
+          "label": "LOTBA (CABA) online receipts",
+          "kind": "line",
+          "cells": [
+            "1,514 (~$1.0m)",
+            "n/a",
+            "13,034 (~$8.5m)",
+            "n/a",
+            "11 licensees"
+          ]
+        },
+        {
+          "label": "STRUCTURE & RULES",
+          "kind": "group",
+          "cells": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "Jurisdictions regulating online",
+          "kind": "line",
+          "cells": [
+            "20 of 24",
+            "—",
+            "—",
+            "—",
+            "ALEA, May 2025"
+          ]
+        },
+        {
+          "label": "Licensed online operators",
+          "kind": "line",
+          "cells": [
+            "CABA 11 | PBA 7 | Mendoza 7 (6 live) | Córdoba 4 | Santa Fe 6 awarded / 5 live (sports only)",
+            "—",
+            "—",
+            "—",
+            "CABA & PBA closed to new entrants"
+          ]
+        },
+        {
+          "label": "Federal tax base & rate",
+          "kind": "line",
+          "cells": [
+            "Deposits: 2.5% / 5% / 10% / 15%",
+            "—",
+            "—",
+            "—",
+            "Ley 27.346, 27.591; Dec. 293/2022"
+          ]
+        },
+        {
+          "label": "Provincial IIBB on GGR",
+          "kind": "line",
+          "cells": [
+            "CABA 6% | Mendoza 12% | PBA 15%",
+            "—",
+            "—",
+            "—",
+            "Other provinces n/a"
+          ]
+        },
+        {
+          "label": "Canon / fees",
+          "kind": "line",
+          "cells": [
+            "PBA 10% GGR | Mendoza 6–10% | Santa Fe 15% | CABA 7% [unverified] + US$100k/yr",
+            "—",
+            "—",
+            "—",
+            "PBA +2% of slot prizes"
+          ]
+        },
+        {
+          "label": "Enforcement — sites blocked",
+          "kind": "line",
+          "cells": [
+            "251 (Apr-26) + 537 (Jul-26)",
+            "—",
+            "—",
+            "—",
+            "Penal Code art. 301 bis"
+          ]
+        },
+        {
+          "label": "FX (BCRA wholesale, 30 Oct 2026)",
+          "kind": "line",
+          "cells": [
+            "USD/ARS 1,535",
+            "—",
+            "—",
+            "—",
+            "CPI +33.4% YoY"
+          ]
+        }
+      ]
+    },
+    "segments": [
+      {
+        "name": "Online sports betting & the World Cup effect",
+        "headline": "The 2026 World Cup lifted collections to a record that has largely held; sports is now the political lightning rod for the ad and sponsorship ban.",
+        "narrative": [
+          "No Argentine regulator publishes a sports/casino split of online GGR, and ARCA's deposit-tax line is product-agnostic, so the event effect has to be read from the monthly profile. June 2026 (tournament start) produced ARS 13,656m (~$8.9m), the H1 record; July (final on 19 July, Argentina v Spain) produced ~ARS 18,600m (~$12.1m), which Analytica describes as the largest monthly jump since the series began; August–September ran at roughly ARS 16,700m a month [derived from ARCA's Jan–Sep total of ARS 123,856m]; and October held ARS 17,067m (~$11.1m), 92% of the July peak with a normal sports calendar. The shape says the tournament recruited a cohort that stayed — most plausibly migrating into casino — rather than producing a one-off spike.",
+          "The sports product carried the political cost. Saturation of betting advertising during World Cup broadcasts (including in-game cooling breaks) and the visibility of shirt sponsorship were the triggers cited in the Senate debate. Ten Liga Profesional clubs carry betting or online-casino sponsors worth at least US$20m a year in aggregate, with Boca Juniors' Betsson deal alone at US$7–8m a year; the sanctioned law covers AFA and the Liga as well as clubs, athletes and stadiums, bans kit branding and welcome bonuses, and leaves only in-venue advertising with health warnings. River Plate's main shirt sponsor is an immediate test case for the wind-down timetable, which will be set in the reglamentación.",
+          "Santa Fe is the only province to have opened a sports-only online market in 2026. Ley 14.427 approved the terms of Licitación Pública Nacional e Internacional 104/25 (offers to 16–17 March 2026), Decreto 1004/2026 (Boletín Oficial 16 June 2026) awarded the licences — reported as six awardees, with terms of up to 10 years — and the Caja de Asistencia Social–Lotería de Santa Fe authorised four to operate from 8 June 2026: Casino Puerto Santa Fe (bplay), Casino de Rosario (City Center Online), the Hipódromo Argentino de Palermo–Correón alliance (BetWarrior) and Slots Machines (Jugadón). The Betsson Malta Holding–Casino de Victoria UT, which pays a 15% monthly canon, went live by late November 2026. Players must be Santa Fe residents and the licence excludes online casino, which bplay and City Center already offered under existing casino concessions.",
+          "Enforcement has been timed around sport. The San Isidro cybercrime prosecutor (UFEIC) obtained an order blocking 537 unlicensed sites less than 48 hours before the World Cup final, following an April 2026 ENACOM block of 251 sites; both actions rest on Penal Code art. 301 bis (unauthorised exploitation of gambling) and the sites' absence of age and identity checks. These are judicial, case-by-case orders; the \"Ludopatía II\" bill would convert them into an administrative 24-hour blocking regime.",
+          "Commercial implication: Argentina is a casino-weighted market by deposit mix (see PBA data below) and sportsbook margins are result-sensitive — Betsson flagged weaker sportsbook margins group-wide in Q3 2026 even as LatAm revenue rose 52% to €116.1m with \"strong growth\" in Argentina. Post-ban, sports betting becomes a retention product for operators that already own the database; it is no longer a customer-acquisition engine a challenger can buy its way into. B2Tech should benchmark against operator disclosures (Betsson, Codere Online) because no regulator will supply handle, margin or active data."
+        ],
+        "table": {
+          "note": "ARS m (≈USD at 1,535)",
+          "columns": [
+            "Jun-26",
+            "Jul-26",
+            "Oct-26",
+            "Note"
+          ],
+          "rows": [
+            {
+              "label": "ARCA online betting tax",
+              "kind": "emphasis",
+              "cells": [
+                "13,656 (~$8.9m)",
+                "~18,600 (~$12.1m)",
+                "17,067 (~$11.1m)",
+                "Oct = 92% of World Cup peak; +86% YoY"
+              ]
+            },
+            {
+              "label": "Unlicensed sites blocked",
+              "kind": "line",
+              "cells": [
+                "—",
+                "537 (17 Jul, pre-final)",
+                "—",
+                "251 in Apr-26 (ENACOM/UFEIC)"
+              ]
+            },
+            {
+              "label": "Santa Fe sports-betting licences",
+              "kind": "line",
+              "cells": [
+                "4 authorised (8 Jun)",
+                "—",
+                "5 live by late Nov",
+                "Decreto 1004/2026; ≤10 yrs; 15% canon (Betsson UT); residency-gated"
+              ]
+            },
+            {
+              "label": "Football sponsorship at risk",
+              "kind": "line",
+              "cells": [
+                "—",
+                "—",
+                "≥US$20m/yr, 10 clubs",
+                "Boca–Betsson US$7–8m/yr; AFA/Liga covered"
+              ]
+            },
+            {
+              "label": "Sports/casino GGR split",
+              "kind": "line",
+              "cells": [
+                "n/a",
+                "n/a",
+                "n/a",
+                "Not published by any regulator"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "World Cup collection profile",
+            "takeaway": "The 2026 World Cup lifted collections to a record that has largely held; October 2026 was 92% of the July peak.",
+            "points": [
+              "No Argentine regulator publishes a sports/casino split of online GGR; ARCA's deposit-tax line is product-agnostic, so the event effect is read from monthly profile.",
+              "June 2026 (tournament start) produced ARS 13,656m (~$8.9m), the H1 record.",
+              "July (final on 19 July, Argentina v Spain) produced ~ARS 18,600m (~$12.1m), the largest monthly jump since the series began per Analytica.",
+              "August–September ran at roughly ARS 16,700m a month [derived from ARCA's Jan–Sep total of ARS 123,856m]; October held ARS 17,067m (~$11.1m).",
+              "The shape says the tournament recruited a cohort that stayed, most plausibly migrating into casino, rather than a one-off spike."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Sponsorship and ad ban",
+            "takeaway": "Sports carried the political cost: World Cup ad saturation and shirt sponsorship triggered the Senate debate and the sanctioned ban.",
+            "points": [
+              "Ten Liga Profesional clubs carry betting or online-casino sponsors worth at least US$20m a year in aggregate; Boca Juniors' Betsson deal alone is US$7–8m a year.",
+              "The law covers AFA, the Liga, clubs, athletes and stadiums, bans kit branding and welcome bonuses, leaving only in-venue advertising with health warnings.",
+              "River Plate's main shirt sponsor is an immediate test case for the wind-down timetable, to be set in the reglamentación."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Santa Fe tender",
+            "takeaway": "Santa Fe is the only province to open a sports-only online market in 2026, with six awardees on terms of up to 10 years.",
+            "points": [
+              "Ley 14.427 approved Licitación Pública Nacional e Internacional 104/25 (offers to 16–17 March 2026); Decreto 1004/2026 (Boletín Oficial 16 June 2026) awarded licences.",
+              "Four authorised from 8 June 2026: Casino Puerto Santa Fe (bplay), Casino de Rosario (City Center Online), HAPSA–Correón (BetWarrior) and Slots Machines (Jugadón).",
+              "Betsson Malta Holding–Casino de Victoria UT, paying a 15% monthly canon, went live by late November 2026.",
+              "Players must be Santa Fe residents; the licence excludes online casino, which bplay and City Center already offered under existing casino concessions."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Enforcement timing",
+            "takeaway": "Enforcement has been timed around sport, with 537 unlicensed sites blocked less than 48 hours before the World Cup final.",
+            "points": [
+              "The San Isidro cybercrime prosecutor (UFEIC) order followed an April 2026 ENACOM block of 251 sites.",
+              "Both actions rest on Penal Code art. 301 bis and the sites' absence of age and identity checks.",
+              "These are judicial, case-by-case orders; the \"Ludopatía II\" bill would convert them into an administrative 24-hour blocking regime."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Commercial implication",
+            "takeaway": "Post-ban, sports betting becomes a retention product for database owners, no longer an acquisition engine a challenger can buy into.",
+            "points": [
+              "Argentina is a casino-weighted market by deposit mix; sportsbook margins are result-sensitive.",
+              "Betsson flagged weaker sportsbook margins group-wide in Q3 2026 even as LatAm revenue rose 52% to €116.1m with \"strong growth\" in Argentina.",
+              "B2Tech should benchmark against operator disclosures (Betsson, Codere Online) because no regulator will supply handle, margin or active data."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Online casino (slots) & the PBA prize levy",
+        "headline": "Casino is the bulk of regulated online GGR; Buenos Aires Province's 2% levy on slot prizes is the largest fiscal change of 2026 and a direct hit to legal RTP.",
+        "narrative": [
+          "The Province of Buenos Aires is the only jurisdiction that discloses GGR: ARS 98,833m (~$64.4m) in October 2026 across its seven licensees (bet365, Betano, Betsson, BetWarrior, bplay, Sportsbet, Stake), an average of ~ARS 14bn (~$9m) per licensee per month, on which the IPLyC collected its 10% canon of ARS 9,883m (~$6.4m), distributed to Rentas Generales and municipalities. The Province's own arithmetic on the new levy reveals the product mix: an expected ARS 35–40bn a month from 2% of prizes on immediate-resolution games implies ARS 1.75–2.0tn a month of slot prizes paid in PBA alone — i.e. slot handle of roughly 18–20x GGR and casino accounting for the large majority of PBA online GGR [derived].",
+          "The levy itself was enabled by Ley 15.079 (2018, Vidal administration), whose art. 137 provides for a 1–3% contribution on prizes from successive bets in immediate-resolution games; the Kicillof government fixed it at 2% by IPLyC resolution in September 2026, to be deducted from prizes paid to players, declared weekly by the seven concessionaires, and earmarked to the Fondo de Progreso e Inclusión Social (FOPIS) for health, education and social programmes. The Province projects ARS 35–40bn (~$23–26m) a month, more than ARS 400bn a year — against an October GGR of ARS 98.8bn, that is equivalent to 35–40% of GGR, four times the canon. Formally the incidence is on players (a 96% RTP slot becomes ~94%); economically it widens the price gap with offshore casinos that apply no haircut, and it adds weekly reporting load. We found no reported litigation to date [not verified].",
+          "Elsewhere the casino regime is lighter but closed. CABA's 11 licensees (Codere, bplay, Super7, Jugadón, Betsson, BetWarrior, bet365, Betfun, Casino BA Online, PlayUZU, Betano) pay 6% IIBB on GGR, a canon reported by trade sources at 7% of GGR [unverified against LOTBA's resolution], and a US$100,000 annual fee; LOTBA's online receipts were ARS 13,034m (~$8.5m) in Jan–Oct and ARS 1,514m (~$1.0m) in October, remitted to the City's Ministry of Finance for social programmes. LOTBA closed its registry in 2024 and its president, Jesús Acevedo, has said there is no intention to add operators. Córdoba's four licensees (Betsson, bplay, Jugadón, Playcet) hold 15-year licences under Ley 10.793; Mendoza's seven 10-year licences under Ley 9.267 carry a 6–10% canon to the IPJyC (bplay bid 9%, most others 10%, 6% minimum in the 2025 round) plus 12% IIBB — Codere Online ceased operating there in October 2026 citing platform discontinuation, leaving six live brands while the IPJyC processes a transfer of the licence.",
+          "The Ludopatía law bears most heavily on casino economics: welcome bonuses are banned outright, biometric identity checks are mandatory at registration and extend to wallets, operators must provide session limits, bet history and time-on-device warnings, the national self-exclusion registry (ReNA) will consolidate provincial lists (CABA's online registry; PBA's under Ley 15.131), and daily funding is capped at the ATM withdrawal limit — a hard ceiling on VIP casino play that offshore sites will not observe. The sector's own survey data show why regulators are moving: ALEA found that 64% of frequent players know self-exclusion exists but only 40% have ever used it.",
+          "Commercial implication: PBA remains the largest regulated casino pool in the country but its effective burden is now the heaviest in Latin America once the deposit tax, 15% IIBB, 10% canon and the 2% prize levy are stacked [estimate; see tax segment]. CABA is cheaper but entry is M&A-only. For a platform-led operator, the defensible strategy is a multi-province footprint via local-partner vehicles — the model bplay, Betsson–Casino de Victoria, BetWarrior–HAPSA and Jugadón–Slots Machines already run — rather than a single-province launch."
+        ],
+        "table": {
+          "note": "PBA online casino economics, Oct-26 (ARS m, ≈USD at 1,535)",
+          "columns": [
+            "Value",
+            "Basis",
+            "Implication"
+          ],
+          "rows": [
+            {
+              "label": "Regulated online GGR (7 licensees)",
+              "kind": "emphasis",
+              "cells": [
+                "98,833 (~$64.4m)",
+                "Stakes minus prizes; Lotería PBA",
+                "~14,000 (~$9m) per licensee/month"
+              ]
+            },
+            {
+              "label": "Canon 10% of GGR",
+              "kind": "line",
+              "cells": [
+                "9,883 (~$6.4m)",
+                "Ley 15.079",
+                "To Rentas Generales + municipalities"
+              ]
+            },
+            {
+              "label": "IIBB 15% of GGR [calc.]",
+              "kind": "line",
+              "cells": [
+                "~14,800 (~$9.7m)",
+                "Ley Impositiva 2026",
+                "Provincial treasury"
+              ]
+            },
+            {
+              "label": "2% slot-prize levy (govt expectation)",
+              "kind": "line",
+              "cells": [
+                "35,000–40,000 (~$23–26m)/month",
+                "Art. 137 Ley 15.079; IPLyC res. Sep-26",
+                "≈35–40% of GGR; borne by players via RTP"
+              ]
+            },
+            {
+              "label": "Implied slot prizes paid [derived]",
+              "kind": "line",
+              "cells": [
+                "~1.75–2.0tn (~$1.1–1.3bn)/month",
+                "Levy ÷ 2%",
+                "Handle ≈ 18–20x GGR → casino-dominant mix"
+              ]
+            },
+            {
+              "label": "Federal deposit tax (5% general) [est.]",
+              "kind": "line",
+              "cells": [
+                "≈8–9% of GGR",
+                "Deposits ≈ 1.7–1.8x GGR [assumption]",
+                "Players bear, platforms remit"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "PBA GGR disclosure",
+            "takeaway": "PBA, the only jurisdiction disclosing GGR, reported ARS 98,833m (~$64.4m) in October 2026 across seven licensees.",
+            "points": [
+              "Licensees: bet365, Betano, Betsson, BetWarrior, bplay, Sportsbet, Stake; average ~ARS 14bn (~$9m) per licensee per month.",
+              "IPLyC collected its 10% canon of ARS 9,883m (~$6.4m), distributed to Rentas Generales and municipalities.",
+              "Expected ARS 35–40bn a month from 2% of prizes implies ARS 1.75–2.0tn a month of slot prizes in PBA alone.",
+              "That implies slot handle of roughly 18–20x GGR and casino accounting for the large majority of PBA online GGR [derived]."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "2% prize levy",
+            "takeaway": "The 2% slot-prize levy, projected at ARS 35–40bn (~$23–26m) a month, equals 35–40% of GGR, four times the canon.",
+            "points": [
+              "Enabled by Ley 15.079 (2018, Vidal administration) art. 137 providing a 1–3% contribution; fixed at 2% by IPLyC resolution in September 2026.",
+              "Deducted from prizes paid to players, declared weekly by the seven concessionaires, earmarked to FOPIS for health, education and social programmes.",
+              "Province projects more than ARS 400bn a year against October GGR of ARS 98.8bn.",
+              "Formally incidence is on players (a 96% RTP slot becomes ~94%); economically it widens the price gap with offshore casinos and adds weekly reporting load.",
+              "We found no reported litigation to date [not verified]."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "CABA, Córdoba, Mendoza",
+            "takeaway": "Elsewhere the casino regime is lighter but closed; CABA's registry shut in 2024 and Codere Online exited Mendoza in October 2026.",
+            "points": [
+              "CABA's 11 licensees pay 6% IIBB on GGR, a canon reported at 7% of GGR [unverified against LOTBA's resolution], and a US$100,000 annual fee.",
+              "LOTBA's online receipts were ARS 13,034m (~$8.5m) in Jan–Oct and ARS 1,514m (~$1.0m) in October, remitted to the City's Ministry of Finance.",
+              "LOTBA president Jesús Acevedo has said there is no intention to add operators.",
+              "Córdoba's four licensees (Betsson, bplay, Jugadón, Playcet) hold 15-year licences under Ley 10.793.",
+              "Mendoza's seven 10-year licences under Ley 9.267 carry a 6–10% canon (bplay bid 9%, most others 10%, 6% minimum in 2025) plus 12% IIBB; six brands remain live."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Ludopatía law impact",
+            "takeaway": "The Ludopatía law bears most heavily on casino economics: bonuses banned, biometric KYC, and daily funding capped at the ATM withdrawal limit.",
+            "points": [
+              "Operators must provide session limits, bet history and time-on-device warnings.",
+              "The national self-exclusion registry (ReNA) will consolidate provincial lists (CABA's online registry; PBA's under Ley 15.131).",
+              "The ATM-cap is a hard ceiling on VIP casino play that offshore sites will not observe.",
+              "ALEA found that 64% of frequent players know self-exclusion exists but only 40% have ever used it."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Commercial implication",
+            "takeaway": "PBA's effective burden is now the heaviest in Latin America once deposit tax, 15% IIBB, 10% canon and 2% levy are stacked [estimate].",
+            "points": [
+              "CABA is cheaper but entry is M&A-only.",
+              "The defensible strategy is a multi-province footprint via local-partner vehicles rather than a single-province launch.",
+              "This model is already run by bplay, Betsson–Casino de Victoria, BetWarrior–HAPSA and Jugadón–Slots Machines."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Licensing map — 24 jurisdictions, no national licence",
+        "headline": "Twenty of 24 jurisdictions regulate online, but the two markets that matter (CABA, PBA) are closed; entry is via acquisition, local partnership or the next provincial tender.",
+        "narrative": [
+          "Gambling is a non-delegated provincial power in Argentina, so each of the 23 provinces and the City of Buenos Aires licenses, taxes and supervises online play independently; ALEA (the association of state lotteries) counts 20 jurisdictions with regulated, operational online gambling as of May 2025 and acts as coordinator without enforcement powers. Licensed sites must use a .bet.ar domain and register players by the domicile on their DNI, so a brand live in CABA may be illegal across the General Paz in PBA. A national player can therefore face up to 24 different KYC, product and tax regimes — and a November 2026 ALEA directory check found the same brands authorised in one province and absent in the next.",
+          "City of Buenos Aires (LOTBA S.E.; Resolución 15/2020): an uncapped registry with no local-partner requirement attracted the international brands; 11 licences are live (Codere, bplay, Super7, Jugadón, Betsson, BetWarrior, bet365, Betfun, Casino BA Online, PlayUZU and, from 2024, Betano). The registry has been closed since 2024, LOTBA has said it does not intend to expand, licences are time-limited with a renewal process, and LOTBA also licenses B2B technology suppliers (e.g. ThrillTech, November 2026). Fiscal terms: 6% IIBB, US$100,000 annual fee, canon reported at 7% of GGR [unverified].",
+          "Province of Buenos Aires (IPLyC; Ley 15.079 of 2018): seven licences awarded by tender and the call is closed; trade sources indicate a local-partner requirement [secondary]. Fiscal terms: 15% IIBB on GGR, 10% canon on GGR (IPLyC floor was 2% in the original regulation), 2% slot-prize levy from September 2026, provincial self-exclusion registry under Ley 15.131. PBA is the largest market (up to ~50% of national sessions per sector consensus).",
+          "Córdoba (Lotería de Córdoba S.E.; Ley 10.793 of late 2021): a Registry of Online Gaming Licences produced four licensees in 2023 — Betsson, bplay, Jugadón and Playcet — on 15-year terms; trade sources cite a local-capital participation requirement [secondary]. Mendoza (IPJyC; Ley 9.267 of 2020): between two and seven licences, 10-year renewable; five awarded in April 2023 (BetWarrior, Super7, bplay, Codere, Rushbet — the latter ceded to Betano) and two in February 2025 (KLP Emprendimientos/Casino Club Online; Argenbingo–Nuevo Plaza Hotel UTE/Sportsbet) against five bidders; canon 6–10% of GGR; Codere's October 2026 exit leaves one licence in transfer. Santa Fe (Lotería de Santa Fe; Ley 14.427; Decreto 1004/2026): sports betting only, up to 10 years, 15% canon for the Betsson UT, residency-gated.",
+          "Other provinces (Misiones, Entre Ríos, Tucumán, Neuquén, Salta and others) operate regulated online channels, typically through lottery-run or single-concession models; we did not verify their licensee counts or fiscal terms in this exercise — n/a. The four hold-outs include Tierra del Fuego. Structurally, almost every provincial licence outside CABA sits with, or is partnered with, a land-based incumbent (Boldt/bplay, Casino de Victoria–Betsson, HAPSA–BetWarrior, Slots Machines–Jugadón, Argenbingo–Sportsbet, Casino de Rosario–City Center, KLP–Casino Club), which is the practical entry route for a foreign operator.",
+          "Commercial implication: there is no path to a national footprint except by assembling provincial licences one at a time, and the two that generate most GGR are not for sale by the state. The actionable options are (i) acquiring or partnering with an existing CABA/PBA licensee, (ii) bidding in Santa Fe-style tenders as they arise in the hold-out provinces, (iii) taking over the Mendoza licence in transfer, or (iv) entering as a licensed B2B supplier. Any of these should be sized against the fiscal stack below and the post-ban acquisition constraints."
+        ],
+        "table": {
+          "note": "Jurisdiction matrix (fiscal items as % of GGR unless stated; USD at 1,535)",
+          "columns": [
+            "Regulator / law",
+            "Licences (live)",
+            "Term / status",
+            "IIBB",
+            "Canon & fees",
+            "Other"
+          ],
+          "rows": [
+            {
+              "label": "CABA",
+              "kind": "emphasis",
+              "cells": [
+                "LOTBA S.E. / Res. 15/2020",
+                "11 (11)",
+                "Time-limited, renewable; registry closed since 2024",
+                "6%",
+                "7% [unverified] + US$100k/yr",
+                "Oct-26 LOTBA receipts ARS 1,514m (~$1.0m); no local partner required"
+              ]
+            },
+            {
+              "label": "Buenos Aires Province",
+              "kind": "emphasis",
+              "cells": [
+                "IPLyC / Ley 15.079 (2018)",
+                "7 (7)",
+                "Tender closed; local partner [secondary]",
+                "15%",
+                "10% + 2% of slot prizes (Sep-26)",
+                "Oct-26 GGR ARS 98,833m (~$64.4m); self-exclusion Ley 15.131"
+              ]
+            },
+            {
+              "label": "Córdoba",
+              "kind": "line",
+              "cells": [
+                "Lotería de Córdoba / Ley 10.793 (2021)",
+                "4 (4)",
+                "15 years; local capital [secondary]",
+                "n/a",
+                "n/a",
+                "Betsson, bplay, Jugadón, Playcet"
+              ]
+            },
+            {
+              "label": "Mendoza",
+              "kind": "line",
+              "cells": [
+                "IPJyC / Ley 9.267 (2020)",
+                "7 (6)",
+                "10 years renewable; 1 licence in transfer",
+                "12%",
+                "6–10%",
+                "Codere Online exited Oct-26"
+              ]
+            },
+            {
+              "label": "Santa Fe",
+              "kind": "line",
+              "cells": [
+                "Lotería de Santa Fe / Ley 14.427; Dec. 1004/2026",
+                "6 awarded (5)",
+                "≤10 years; sports betting only; residency-gated",
+                "n/a",
+                "15% monthly (Betsson UT)",
+                "Casino via existing concessions only"
+              ]
+            },
+            {
+              "label": "Other 15 regulated jurisdictions",
+              "kind": "line",
+              "cells": [
+                "Provincial lotteries",
+                "n/a",
+                "Mixed models",
+                "n/a",
+                "n/a",
+                "Not verified in this exercise"
+              ]
+            },
+            {
+              "label": "Hold-outs",
+              "kind": "line",
+              "cells": [
+                "—",
+                "0",
+                "4 jurisdictions incl. Tierra del Fuego",
+                "—",
+                "—",
+                "Future tender optionality"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Provincial structure",
+            "takeaway": "Twenty of 24 jurisdictions regulate online, but gambling is a provincial power, so a national player faces up to 24 regimes.",
+            "points": [
+              "Each of the 23 provinces and the City of Buenos Aires licenses, taxes and supervises online play independently.",
+              "ALEA counts 20 jurisdictions with regulated, operational online gambling as of May 2025 and coordinates without enforcement powers.",
+              "Licensed sites must use a .bet.ar domain and register players by DNI domicile; a brand live in CABA may be illegal in PBA.",
+              "A November 2026 ALEA directory check found the same brands authorised in one province and absent in the next."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "City of Buenos Aires",
+            "takeaway": "CABA's uncapped, no-local-partner registry attracted 11 international brands but has been closed since 2024.",
+            "points": [
+              "Licensees: Codere, bplay, Super7, Jugadón, Betsson, BetWarrior, bet365, Betfun, Casino BA Online, PlayUZU and, from 2024, Betano.",
+              "LOTBA has said it does not intend to expand; licences are time-limited with a renewal process; LOTBA also licenses B2B suppliers (e.g. ThrillTech, November 2026).",
+              "Fiscal terms: 6% IIBB, US$100,000 annual fee, canon reported at 7% of GGR [unverified]."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Province of Buenos Aires",
+            "takeaway": "PBA is the largest market (up to ~50% of national sessions per sector consensus) with seven tendered licences and a closed call.",
+            "points": [
+              "Trade sources indicate a local-partner requirement [secondary].",
+              "Fiscal terms: 15% IIBB on GGR, 10% canon on GGR (IPLyC floor was 2% originally), 2% slot-prize levy from September 2026.",
+              "Provincial self-exclusion registry under Ley 15.131."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Córdoba, Mendoza, Santa Fe",
+            "takeaway": "Córdoba has four 15-year licensees, Mendoza seven 10-year licences with one in transfer, and Santa Fe is sports-only.",
+            "points": [
+              "Córdoba (Ley 10.793): Betsson, bplay, Jugadón and Playcet licensed in 2023; trade sources cite a local-capital requirement [secondary].",
+              "Mendoza (Ley 9.267): five awarded April 2023 (BetWarrior, Super7, bplay, Codere, Rushbet ceded to Betano), two in February 2025 against five bidders.",
+              "Mendoza canon 6–10% of GGR; Codere's October 2026 exit leaves one licence in transfer.",
+              "Santa Fe (Ley 14.427; Decreto 1004/2026): sports only, up to 10 years, 15% canon for the Betsson UT, residency-gated."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Other provinces",
+            "takeaway": "Other provinces run lottery or single-concession models; almost every licence outside CABA sits with a land-based incumbent.",
+            "points": [
+              "Misiones, Entre Ríos, Tucumán, Neuquén, Salta and others operate regulated channels; licensee counts and fiscal terms not verified — n/a.",
+              "The four hold-outs include Tierra del Fuego.",
+              "Incumbent partners: Boldt/bplay, Casino de Victoria–Betsson, HAPSA–BetWarrior, Slots Machines–Jugadón, Argenbingo–Sportsbet, Casino de Rosario–City Center, KLP–Casino Club."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Commercial implication",
+            "takeaway": "No path to a national footprint exists except assembling provincial licences one at a time; CABA and PBA are not for sale by the state.",
+            "points": [
+              "Option (i): acquire or partner with an existing CABA/PBA licensee.",
+              "Option (ii): bid in Santa Fe-style tenders as they arise in hold-out provinces.",
+              "Option (iii): take over the Mendoza licence in transfer; option (iv): enter as a licensed B2B supplier.",
+              "Any option should be sized against the fiscal stack and post-ban acquisition constraints."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Tax regime & the fiscal stack",
+        "headline": "A federal tax on deposits sits under provincial GGR taxes, canons and fees; in PBA the all-in burden now approaches a level that makes legal slots structurally uncompetitive with offshore.",
+        "narrative": [
+          "The federal layer is the indirect tax on online betting created by Ley 27.346 (Title III, Chapter II, December 2016), re-scaled by Ley 27.591 (December 2020) and regulated by Decreto 293/2022 (2 June 2022). The tax applies to bets and games of chance made in Argentina through any digital platform regardless of server location, and its base is the credits deposited by the user into the gaming account, grossed down by the tax itself (tax = deposit × rate ÷ (1 + rate)). Rates are 2.5% for resident operators registered in the Registro de Control Online that have demonstrated genuine investment, 5% as the general rate for residents, 10% for foreign operators registered in the Registry, and 15% for foreign operators not registered or located in non-cooperative or low/nil-tax jurisdictions. Players are the taxpayers in law (\"contribuyentes indirectos\"); platforms and payment intermediaries remit. 95% of the proceeds are co-participable to the provinces and 5% go to ARSAT. Because it is a deposit tax, its GGR-equivalent burden rises with the share of deposits withdrawn: at the 5% rate and an assumed deposit-to-GGR ratio of 1.7–1.8x [assumption], it equals roughly 8–9% of GGR; for sports-heavy operators with higher withdrawal ratios it is heavier.",
+          "The same statute created a specific tax on bets placed through electronic gaming machines and automated betting (land-based slots), recorded by ARCA as \"apuestas en efectivo\" — ARS 56,962m (~$37.1m) in Jan–Sep 2026 — and ARCA also reports a separate \"premios\" line for the tax on lottery and raffle prizes (Ley 20.630). We did not re-verify the statutory rates of those two taxes in this exercise. Operators additionally pay VAT, the 35% corporate income tax, the bank debit/credit tax and payroll charges as ordinary companies.",
+          "The provincial layer has three components. Ingresos Brutos (turnover tax) is levied on GGR at 6% in CABA, 12% in Mendoza and 15% in PBA (other provinces n/a); a canon for the licence goes to the lottery — 10% of GGR in PBA, 6–10% in Mendoza, 15% in Santa Fe, and a reported 7% in CABA [unverified]; and fixed fees — CABA charges US$100,000 per operator per year. PBA's 2% retention on slot prizes (September 2026) is a fourth component unique to that province and, on the Province's own forecast of ARS 35–40bn a month, would be larger than IIBB and canon combined.",
+          "Stacking these produces very different effective burdens [all estimates]. CABA: 6% IIBB + ~7% canon + ~8–9% deposit-tax equivalent + fee ≈ 22–24% of GGR. Mendoza: 12% + 6–10% + 8–9% ≈ 27–31%. PBA: 15% + 10% + 8–9% ≈ 33–34% before the prize levy, and ≈ 70% of GGR-equivalent if the levy delivers the ARS 35–40bn a month the Province expects — though that last component is deducted from player winnings rather than operator revenue, so its first-order effect is on RTP and volume rather than on the P&L line. Econviews' framing that Argentina's tax pressure on gambling is \"relatively low\" (0.1% of total revenue versus 0.5–0.7% in Spain, the UK and Brazil) measures the sector's share of the fisc, not the rate on operators, and should not be read as headroom.",
+          "Direction of travel is unambiguously upward. The October collection data has been reported nationally as a fiscal success story; PBA has shown the template for a prize-based levy that other provinces can copy under existing statutes; and both the sanctioned Ludopatía law and the pending enforcement bill assign new funding needs (prevention campaigns, the ReNA registry, school programmes) that provinces will look to the sector to finance. We would model provincial fiscal laws for 2027 (PBA's Ley Impositiva 2027 in particular) with a bias to higher IIBB or new earmarked levies rather than relief."
+        ],
+        "table": {
+          "note": "Tax lines (ARS m, ≈USD at 1,535)",
+          "columns": [
+            "Base",
+            "Rate",
+            "Take (period)",
+            "Beneficiary / note"
+          ],
+          "rows": [
+            {
+              "label": "Federal online betting tax (Ley 27.346 / 27.591 / Dec. 293/2022)",
+              "kind": "emphasis",
+              "cells": [
+                "Deposits to gaming account (grossed down)",
+                "2.5% / 5% / 10% / 15%",
+                "17,067 (~$11.1m) Oct-26; 140,922 (~$91.8m) Jan–Oct",
+                "95% co-participable, 5% ARSAT; player is taxpayer"
+              ]
+            },
+            {
+              "label": "Federal EGM bet tax ('apuestas en efectivo')",
+              "kind": "line",
+              "cells": [
+                "Each bet on gaming machines",
+                "[not re-verified]",
+                "56,962 (~$37.1m) Jan–Sep-26",
+                "Land-based slots"
+              ]
+            },
+            {
+              "label": "Federal prizes tax ('premios', Ley 20.630)",
+              "kind": "line",
+              "cells": [
+                "Lottery/raffle prizes",
+                "[not re-verified]",
+                "Included in ~30,000 (~$19.5m) Oct-26 gambling total",
+                "—"
+              ]
+            },
+            {
+              "label": "IIBB on GGR",
+              "kind": "line",
+              "cells": [
+                "Stakes minus prizes",
+                "CABA 6% | Mendoza 12% | PBA 15%",
+                "PBA Oct-26 ≈ 14,800 (~$9.7m) [calc.]",
+                "Provincial treasuries"
+              ]
+            },
+            {
+              "label": "Canon",
+              "kind": "line",
+              "cells": [
+                "GGR",
+                "PBA 10% | Mendoza 6–10% | Santa Fe 15% | CABA 7% [unverified]",
+                "PBA Oct-26 9,883 (~$6.4m); LOTBA Jan–Oct 13,034 (~$8.5m)",
+                "Lottery bodies"
+              ]
+            },
+            {
+              "label": "Fixed fees",
+              "kind": "line",
+              "cells": [
+                "Per operator",
+                "CABA US$100,000/yr",
+                "~ARS 1,690m (~$1.1m) across 11 [calc.]",
+                "LOTBA"
+              ]
+            },
+            {
+              "label": "PBA slot-prize levy (art. 137 Ley 15.079)",
+              "kind": "line",
+              "cells": [
+                "Prizes on immediate-resolution games",
+                "2% (range 1–3%)",
+                "Expected 35,000–40,000 (~$23–26m)/month",
+                "FOPIS; deducted from player winnings"
+              ]
+            },
+            {
+              "label": "All-in burden, % of GGR-equivalent [estimate]",
+              "kind": "emphasis",
+              "cells": [
+                "—",
+                "CABA ~22–24% | Mendoza ~27–31% | PBA ~33–34% ex-levy / ~70% incl. levy",
+                "—",
+                "Assumes deposits ≈ 1.7–1.8x GGR"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Federal deposit tax",
+            "takeaway": "The federal deposit tax (Ley 27.346, Ley 27.591, Decreto 293/2022) equals roughly 8–9% of GGR at the 5% rate.",
+            "points": [
+              "Base is credits deposited into the gaming account, grossed down by the tax itself (tax = deposit × rate ÷ (1 + rate)), regardless of server location.",
+              "Rates: 2.5% for registered residents with demonstrated investment, 5% general resident rate, 10% registered foreign operators, 15% unregistered or non-cooperative jurisdictions.",
+              "Players are taxpayers in law (\"contribuyentes indirectos\"); platforms and payment intermediaries remit; 95% co-participable to provinces, 5% to ARSAT.",
+              "GGR-equivalent assumes a deposit-to-GGR ratio of 1.7–1.8x [assumption]; sports-heavy operators with higher withdrawal ratios bear more."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Other federal taxes",
+            "takeaway": "The same statute taxes land-based slots, recorded as \"apuestas en efectivo\" at ARS 56,962m (~$37.1m) in Jan–Sep 2026.",
+            "points": [
+              "ARCA also reports a separate \"premios\" line for the tax on lottery and raffle prizes (Ley 20.630).",
+              "Statutory rates of those two taxes were not re-verified in this exercise.",
+              "Operators additionally pay VAT, the 35% corporate income tax, the bank debit/credit tax and payroll charges."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Provincial layer",
+            "takeaway": "Provinces levy IIBB on GGR, a lottery canon and fixed fees; PBA's 2% prize levy would exceed IIBB and canon combined.",
+            "points": [
+              "IIBB: 6% in CABA, 12% in Mendoza, 15% in PBA (other provinces n/a).",
+              "Canon: 10% of GGR in PBA, 6–10% in Mendoza, 15% in Santa Fe, reported 7% in CABA [unverified].",
+              "CABA charges US$100,000 per operator per year.",
+              "PBA's 2% retention on slot prizes forecast at ARS 35–40bn a month."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Effective burdens",
+            "takeaway": "Stacked burdens range from ≈22–24% of GGR in CABA to ≈70% GGR-equivalent in PBA including the prize levy [all estimates].",
+            "points": [
+              "CABA: 6% IIBB + ~7% canon + ~8–9% deposit-tax equivalent + fee ≈ 22–24% of GGR.",
+              "Mendoza: 12% + 6–10% + 8–9% ≈ 27–31%.",
+              "PBA: 15% + 10% + 8–9% ≈ 33–34% before the levy; the levy is deducted from player winnings, so first-order effect is on RTP and volume.",
+              "Econviews' \"relatively low\" framing (0.1% of total revenue versus 0.5–0.7% in Spain, the UK and Brazil) measures the sector's fiscal share, not headroom."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Direction of travel",
+            "takeaway": "Direction of travel is unambiguously upward; model 2027 provincial fiscal laws with a bias to higher IIBB or new levies.",
+            "points": [
+              "October collection data has been reported nationally as a fiscal success story.",
+              "PBA has shown a prize-levy template other provinces can copy under existing statutes.",
+              "The Ludopatía law and pending enforcement bill assign new funding needs (prevention campaigns, ReNA, school programmes) provinces will look to the sector to finance.",
+              "PBA's Ley Impositiva 2027 in particular warrants modelling for higher burden rather than relief."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Payments, responsible gambling & the Ludopatía law",
+        "headline": "Wallet-led payments meet a new national rulebook: debit/pre-funded wallets only, ATM-cap daily limits, biometric KYC, a national self-exclusion registry and a total ad ban — pending Milei's signature.",
+        "narrative": [
+          "Payments in Argentina's online market run on virtual wallets and bank transfers rather than cards. ALEA's 2025 survey found 57% of adult bettors use a virtual wallet as their main payment method, up from 37% in 2024, with Mercado Pago the dominant wallet in the broader economy; roughly 90% of the population has internet and mobile access. Licensed operators have been told to verify that cards and bank accounts used belong to the registered player, and the sector's compliance stack already runs to sworn declarations and facial recognition. Fraud and \"mule\" accounts channelling funds to unlicensed sites are the regulators' main concern: BCRA Communication \"A\" 8473 (3 September 2026) created a mandatory fraud-prevention regime for banks, payment-account PSPs and instant-transfer administrators and opened a public dataset so they can build risk profiles that flag unusual patterns, including accounts used as conduits to illegal gambling; implementation is phased.",
+          "The Ludopatía law sanctioned on 26 November 2026 (unanimous, 72 votes; text unchanged from the Chamber of Deputies' November 2024 half-sanction; file CD-26/24; 54 articles in 13 chapters consolidating six bills) hard-codes payment restrictions. Funding of betting accounts will be permitted only with debit cards and virtual wallets holding available balance; credit cards and wallets' credit functions are banned, as are accounts that receive ANSES social benefits; and daily deposits are capped at the equivalent of the ATM withdrawal limit. Identity verification must be biometric (facial recognition) and the same obligation applies to wallets used for betting (art. 11). The law does not touch loans already taken to gamble, which remain enforceable.",
+          "On responsible gambling the law creates the Registro Nacional de Autoexclusión (ReNA, art. 25) to unify provincial registries (CABA's online self-exclusion; PBA's under Ley 15.131, currently a paper form filed at a prevention centre or bingo hall) and to operate where none exists, with an assessment process under the mental-health and problematic-consumption statutes; mandates session limits, bet history, time-on-device warnings and risk notices; prohibits access by under-18s with operator liability; and funds prevention campaigns and school programmes on betting, addiction and financial education. Courts may block unauthorised sites in summary proceedings and preventively suspend licensed platforms that breach the law; the Penal Code is amended to sanction unauthorised exploitation of gambling.",
+          "On advertising the law is close to a total ban: no advertising, promotion or sponsorship of games of chance and online betting on television, radio, social networks, outdoor, podcasts and internet audio, cultural events or sports kit; no welcome bonuses; no sponsorship of teams, athletes or stadiums; no covert promotion by influencers or public figures; advertising survives only inside casinos, bingos, lottery agencies and racecourses, with warnings. A further article bars persons linked to betting companies from club boards — the clause most often cited as a partial-veto candidate. The law takes effect the day after publication in the Boletín Oficial; the Executive had ~10 working days from 26 November to promulgate or veto. As of 4 December no decision had been published. The government had argued for amendments (its own May 2026 bill contained no ad or bonus ban and only barred advertising aimed at minors or linking gambling to success, alcohol or crime), and LLA voted the opposition text while securing Senate passage of a parallel enforcement bill with its own priorities.",
+          "Commercial implication: for a licensed operator the law removes the three acquisition levers (media, sponsorship, bonuses), caps high-value deposits, and raises KYC cost; for the illegal market it removes none of them. The design therefore raises the stakes on the enforcement bill and on reglamentación — which authority will supervise a national law in a provincial system is unresolved, and PBA's security minister has publicly warned that the restrictions could feed the clandestine market while PBA debates its own provincial ludopatía statute. B2Tech should expect the final rules to differ from the sanctioned text and should not price Argentine CAC off any pre-2027 benchmark."
+        ],
+        "table": {
+          "note": "Ludopatía law (CD-26/24) — provisions and status, as of 4 Dec 2026",
+          "columns": [
+            "Provision",
+            "Scope",
+            "Status / timing"
+          ],
+          "rows": [
+            {
+              "label": "Advertising & promotion",
+              "kind": "emphasis",
+              "cells": [
+                "Total ban on TV, radio, social, OOH, podcasts, events, sports kit; in-venue only with warnings",
+                "Sanctioned 26-Nov-26; effective day after BO publication"
+              ]
+            },
+            {
+              "label": "Sponsorship",
+              "kind": "line",
+              "cells": [
+                "Clubs, athletes, stadiums, competitions; AFA & Liga covered; ≥US$20m/yr at 10 clubs",
+                "Wind-down timetable to be set in reglamentación"
+              ]
+            },
+            {
+              "label": "Bonuses & influencers",
+              "kind": "line",
+              "cells": [
+                "Welcome bonuses banned; covert promotion by influencers/public figures banned",
+                "As above"
+              ]
+            },
+            {
+              "label": "Payments",
+              "kind": "line",
+              "cells": [
+                "Debit cards & pre-funded wallets only; credit cards, wallet credit, ANSES accounts banned; daily cap = ATM limit",
+                "As above; BCRA Com. A 8473 anti-fraud regime already in force (phased)"
+              ]
+            },
+            {
+              "label": "KYC / minors",
+              "kind": "line",
+              "cells": [
+                "Biometric (facial) verification; applies to wallets (art. 11); under-18 access prohibited",
+                "As above"
+              ]
+            },
+            {
+              "label": "Self-exclusion & tools",
+              "kind": "line",
+              "cells": [
+                "ReNA national registry (art. 25); session limits, history, time warnings",
+                "Consolidates CABA/PBA registries"
+              ]
+            },
+            {
+              "label": "Blocking & penalties",
+              "kind": "line",
+              "cells": [
+                "Summary judicial blocking of unauthorised sites; suspension of non-compliant licensees; Penal Code amendments",
+                "Complemented by 'Ludopatía II' (S-2044/2026): 24-hour blocking, financial blocking — Senate 71–0, now in Deputies"
+              ]
+            },
+            {
+              "label": "Club governance",
+              "kind": "line",
+              "cells": [
+                "Persons linked to betting firms barred from club boards",
+                "Likely partial-veto target"
+              ]
+            },
+            {
+              "label": "Promulgation",
+              "kind": "emphasis",
+              "cells": [
+                "Executive may promulgate or veto (fully or partially)",
+                "~10 working days from 26-Nov; undecided as of 4-Dec"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Wallet-led payments",
+            "takeaway": "Payments run on virtual wallets and bank transfers; 57% of adult bettors use a wallet as main method, up from 37% in 2024.",
+            "points": [
+              "Mercado Pago is the dominant wallet; roughly 90% of the population has internet and mobile access.",
+              "Licensed operators must verify cards and bank accounts belong to the registered player; compliance already includes sworn declarations and facial recognition.",
+              "BCRA Communication \"A\" 8473 (3 September 2026) created a mandatory fraud-prevention regime for banks, PSPs and instant-transfer administrators, targeting mule accounts; implementation is phased."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Payment restrictions",
+            "takeaway": "The Ludopatía law, sanctioned 26 November 2026 unanimously with 72 votes, hard-codes debit-only funding and ATM-cap daily deposits.",
+            "points": [
+              "Text unchanged from the Chamber of Deputies' November 2024 half-sanction; file CD-26/24; 54 articles in 13 chapters consolidating six bills.",
+              "Funding only via debit cards and wallets with available balance; credit cards, wallet credit functions and ANSES-benefit accounts banned.",
+              "Identity verification must be biometric (facial recognition), extending to wallets used for betting (art. 11).",
+              "Loans already taken to gamble remain enforceable."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Responsible gambling",
+            "takeaway": "The law creates the Registro Nacional de Autoexclusión (ReNA, art. 25) to unify provincial registries and mandates player-protection tools.",
+            "points": [
+              "ReNA consolidates CABA's online self-exclusion and PBA's under Ley 15.131 (currently a paper form), with assessment under mental-health statutes.",
+              "Mandates session limits, bet history, time-on-device warnings and risk notices; prohibits under-18 access with operator liability.",
+              "Funds prevention campaigns and school programmes on betting, addiction and financial education.",
+              "Courts may block unauthorised sites in summary proceedings and suspend breaching licensed platforms; Penal Code amended."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Advertising ban",
+            "takeaway": "Advertising is close to totally banned, with the club-board clause the most cited partial-veto candidate; no decision published as of 4 December.",
+            "points": [
+              "No advertising, promotion or sponsorship on TV, radio, social networks, outdoor, podcasts, internet audio, cultural events or sports kit; no welcome bonuses.",
+              "No sponsorship of teams, athletes or stadiums; no covert influencer promotion; advertising survives only inside casinos, bingos, lottery agencies and racecourses, with warnings.",
+              "Law takes effect the day after Boletín Oficial publication; the Executive had ~10 working days from 26 November to promulgate or veto.",
+              "The government's May 2026 bill contained no ad or bonus ban; LLA voted the opposition text while securing Senate passage of a parallel enforcement bill."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Commercial implication",
+            "takeaway": "The law removes the three acquisition levers for licensed operators but none for the illegal market, raising stakes on enforcement and reglamentación.",
+            "points": [
+              "Media, sponsorship and bonuses removed; high-value deposits capped; KYC cost raised.",
+              "Which authority supervises a national law in a provincial system is unresolved.",
+              "PBA's security minister has warned restrictions could feed the clandestine market while PBA debates its own provincial statute.",
+              "B2Tech should expect final rules to differ from the sanctioned text and not price Argentine CAC off any pre-2027 benchmark."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Illegal market & enforcement",
+        "headline": "Three-quarters of bets are estimated to sit offshore; enforcement has moved from sporadic court orders to a data-sharing and 24-hour-blocking architecture, but the new law's restrictions apply only to the licensed side.",
+        "narrative": [
+          "The scale of the unlicensed market is an industry estimate, not a regulator statistic: licensed operators and Econviews put ~75% of bets on unauthorised platforms, which pay neither the federal deposit tax nor provincial IIBB and canons, and estimate the national tax foregone at ~ARS 6,000m (~$3.9m) a month — about a third of what the legal channel paid in October. The ALEA survey corroborates the demand side (71% of bettors online, young cohorts driving growth) and regulators' case files describe the supply side: no age or identity verification, minors' access, irregular prize payment. By comparison, an ECA-commissioned study published in November 2026 put the illegal share of the EU online market at ~70%, so Argentina's figure, while unverified, is not implausible.",
+          "Enforcement has so far rested on provincial prosecutors and the federal telecoms regulator. In June 2024 the San Isidro cybercrime unit (UFEIC) obtained the first large block order; on 25 April 2026 ENACOM blocked 251 sites on a UFEIC order prompted by a Lotería de la Provincia complaint; on 17 July 2026 the same prosecutor ordered 537 sites blocked ahead of the World Cup final, citing Penal Code art. 301 bis. LOTBA, for its part, is examining a UK-style arrangement under which Meta and Google would remove unlicensed advertising. The limitation is structural: blocks are domain-based, offshore operators re-domain within days, and no national authority owns the problem.",
+          "The September 2026 BCRA measure (Com. \"A\" 8473) is the first attempt to attack the payment rail. By sharing public data with instant-transfer administrators and requiring banks and wallets to run risk profiles, it targets the collector accounts that offshore sites use to receive wallet transfers; implementation is gradual and its effect is not yet measurable. The sanctioned Ludopatía law adds summary judicial blocking; the government's complementary bill (S-2044/2026, \"Ludopatía II\"), passed by the Senate 71–0 on 26 November and now with Deputies, would go further — administrative blocking and closure of unauthorised sites within 24 hours, blocking of related financial operations, sanctions for anyone facilitating their operation, and a ban on disseminating unauthorised platforms.",
+          "The tension for 2027 is that the sanctioned law raises the cost and lowers the appeal of the legal product (no bonuses, ATM-cap deposits, biometric onboarding, RTP haircut in PBA) before the enforcement bill is law. If promulgated as is and the enforcement bill stalls, channelisation is likely to deteriorate; if both are enacted and the BCRA regime bites, the regulated share could rise materially — on a 75% illegal share, every 10 points of channelisation is worth ~ARS 2.3bn (~$1.5m) a month in federal tax and ~ARS 27bn (~$17m) a month of GGR to licensees [estimate]."
+        ],
+        "table": {
+          "note": "Enforcement timeline",
+          "columns": [
+            "Date",
+            "Action",
+            "Authority",
+            "Note"
+          ],
+          "rows": [
+            {
+              "label": "First large block",
+              "kind": "line",
+              "cells": [
+                "Jun-2024",
+                "Block order on unlicensed sites",
+                "UFEIC San Isidro (PBA)",
+                "Art. 301 bis Penal Code"
+              ]
+            },
+            {
+              "label": "251 sites blocked",
+              "kind": "line",
+              "cells": [
+                "25 Apr 2026",
+                "ENACOM executes block",
+                "UFEIC on Lotería PBA complaint",
+                "No age/ID checks cited"
+              ]
+            },
+            {
+              "label": "537 sites blocked",
+              "kind": "emphasis",
+              "cells": [
+                "17 Jul 2026",
+                "Block order <48h before World Cup final",
+                "UFEIC San Isidro",
+                "Largest to date"
+              ]
+            },
+            {
+              "label": "BCRA Com. A 8473",
+              "kind": "line",
+              "cells": [
+                "3 Sep 2026",
+                "Mandatory anti-fraud regime; data sharing to flag illegal-gambling accounts",
+                "BCRA",
+                "Phased implementation"
+              ]
+            },
+            {
+              "label": "Ludopatía law",
+              "kind": "line",
+              "cells": [
+                "26 Nov 2026",
+                "Summary judicial blocking; licensee suspension; Penal Code amendments",
+                "Congress (72–0)",
+                "Pending promulgation"
+              ]
+            },
+            {
+              "label": "'Ludopatía II' (S-2044/2026)",
+              "kind": "line",
+              "cells": [
+                "26 Nov 2026",
+                "24-hour blocking/closure; financial blocking; sanctions on facilitators",
+                "Senate (71–0) → Deputies",
+                "Not yet law"
+              ]
+            },
+            {
+              "label": "Illegal share / leakage (industry est.)",
+              "kind": "line",
+              "cells": [
+                "Nov-2026",
+                "~75% of bets; ~ARS 6,000m (~$3.9m)/month",
+                "Operators / Econviews",
+                "Unverified"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Illegal market scale",
+            "takeaway": "Industry estimates put ~75% of bets offshore, with ~ARS 6,000m (~$3.9m) a month of national tax foregone.",
+            "points": [
+              "This is an industry estimate from licensed operators and Econviews, not a regulator statistic; foregone tax is about a third of October's legal-channel payment.",
+              "Offshore platforms pay neither the federal deposit tax nor provincial IIBB and canons.",
+              "ALEA survey corroborates demand (71% of bettors online, young cohorts driving growth); case files describe no age/identity checks and irregular prize payment.",
+              "An ECA-commissioned study (November 2026) put the EU illegal online share at ~70%, so Argentina's figure is not implausible."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Enforcement to date",
+            "takeaway": "Enforcement has rested on provincial prosecutors and ENACOM, but domain blocks are structurally limited as offshore operators re-domain within days.",
+            "points": [
+              "June 2024: UFEIC obtained the first large block order; 25 April 2026: ENACOM blocked 251 sites on a UFEIC order after a Lotería de la Provincia complaint.",
+              "17 July 2026: 537 sites blocked ahead of the World Cup final, citing Penal Code art. 301 bis.",
+              "LOTBA is examining a UK-style arrangement under which Meta and Google would remove unlicensed advertising.",
+              "No national authority owns the problem."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "New enforcement architecture",
+            "takeaway": "BCRA Com. \"A\" 8473 attacks the payment rail, and \"Ludopatía II\" (S-2044/2026) would add 24-hour administrative blocking.",
+            "points": [
+              "BCRA shares public data with instant-transfer administrators and requires banks and wallets to run risk profiles targeting offshore collector accounts; effect not yet measurable.",
+              "The sanctioned Ludopatía law adds summary judicial blocking.",
+              "Ludopatía II passed the Senate 71–0 on 26 November and is now with Deputies: 24-hour blocking and closure, blocking of financial operations, sanctions for facilitators, dissemination ban."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "2027 channelisation tension",
+            "takeaway": "The sanctioned law raises legal-product cost before the enforcement bill is law; channelisation could deteriorate or rise materially.",
+            "points": [
+              "Legal product burdens: no bonuses, ATM-cap deposits, biometric onboarding, RTP haircut in PBA.",
+              "If promulgated as is and the enforcement bill stalls, channelisation is likely to deteriorate.",
+              "If both are enacted and the BCRA regime bites, every 10 points of channelisation is worth ~ARS 2.3bn (~$1.5m) a month in federal tax.",
+              "That also equals ~ARS 27bn (~$17m) a month of GGR to licensees [estimate]."
+            ],
+            "quote": null
+          }
+        ]
+      },
+      {
+        "name": "Retail, lottery & land-based",
+        "headline": "Land-based incumbents remain the gatekeepers to provincial online licences even as online overtakes them in the national tax mix.",
+        "narrative": [
+          "Land-based gambling — provincial casinos, bingo halls (notably PBA's bingo network), slot rooms, racecourses and the traditional Quiniela numbers game sold through lottery agencies — is run or concessioned by each province's lottery and reported only at provincial level; we did not obtain venue or terminal counts in this exercise (n/a). The national signal is ARCA's EGM-specific bet tax (\"apuestas en efectivo\"), which raised ARS 56,962m (~$37.1m) in Jan–Sep 2026, and the fact that online's share of the three gambling lines rose to 56.9% in October 2026 from 52.9% a year earlier — the online channel now out-collects the physical one at federal level.",
+          "The land-based estate matters to an online entrant because it holds the keys. Boldt (bplay) is the country's most widely licensed online operator on the back of its casino and lottery-technology footprint; Casino de Victoria (Entre Ríos) is Betsson's vehicle in PBA and Santa Fe; the Hipódromo Argentino de Palermo (HAPSA) fronts BetWarrior in Santa Fe; Slots Machines carries Jugadón; Argenbingo with Nuevo Plaza Hotel carries Sportsbet in Mendoza; Casino de Rosario operates City Center Online and Casino Puerto Santa Fe operates bplay in Santa Fe; KLP Emprendimientos (Casino Club) holds a Mendoza licence; and the Casino Buenos Aires brand holds a CABA licence. Where provinces require local capital or partnership (PBA, Córdoba per trade sources), these are the counterparties.",
+          "The Ludopatía law treats venues more gently than online: advertising remains permitted inside casinos, bingos, lottery agencies and racecourses (with warnings), and the payment restrictions are written for online accounts. That asymmetry, plus the EGM tax's lower visibility, suggests the political heat will stay on the digital channel through 2027.",
+          "For B2Tech the practical read-through is that any provincial entry plan should start with a map of the land-based concessionaires and their existing online partners, because the licence, the local-partner requirement and the political relationships typically sit with them."
+        ],
+        "table": {
+          "note": "Land-based indicators (ARS m, ≈USD at 1,535)",
+          "columns": [
+            "Value",
+            "Period",
+            "Source / note"
+          ],
+          "rows": [
+            {
+              "label": "Federal EGM bet tax ('apuestas en efectivo')",
+              "kind": "emphasis",
+              "cells": [
+                "56,962 (~$37.1m)",
+                "Jan–Sep 2026",
+                "ARCA via El Cronista/Yogonet"
+              ]
+            },
+            {
+              "label": "Online share of federal gambling-tax lines",
+              "kind": "line",
+              "cells": [
+                "56.9% (Oct-25: 52.9%)",
+                "Oct 2026",
+                "ARCA comparative table via Sigma"
+              ]
+            },
+            {
+              "label": "Venue / terminal counts",
+              "kind": "line",
+              "cells": [
+                "n/a",
+                "—",
+                "Provincial only; not verified"
+              ]
+            },
+            {
+              "label": "Land-based groups fronting online licences",
+              "kind": "line",
+              "cells": [
+                "Boldt, Casino de Victoria, HAPSA, Slots Machines, Argenbingo, Casino de Rosario, Casino Puerto Santa Fe, KLP",
+                "2023–2026",
+                "Provincial award records / press"
+              ]
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "heading": "Land-based scale",
+            "takeaway": "Online's share of the three federal gambling tax lines rose to 56.9% in October 2026 from 52.9% a year earlier, overtaking physical.",
+            "points": [
+              "Land-based covers provincial casinos, bingo halls (notably PBA's network), slot rooms, racecourses and Quiniela sold through lottery agencies, reported only at provincial level.",
+              "Venue or terminal counts were not obtained in this exercise (n/a).",
+              "ARCA's EGM-specific bet tax (\"apuestas en efectivo\") raised ARS 56,962m (~$37.1m) in Jan–Sep 2026."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Incumbent gatekeepers",
+            "takeaway": "Land-based incumbents hold the keys to provincial online licences and are the counterparties where local partnership is required.",
+            "points": [
+              "Boldt (bplay) is the most widely licensed online operator on its casino and lottery-technology footprint.",
+              "Casino de Victoria fronts Betsson in PBA and Santa Fe; HAPSA fronts BetWarrior in Santa Fe; Slots Machines carries Jugadón.",
+              "Argenbingo with Nuevo Plaza Hotel carries Sportsbet in Mendoza; Casino de Rosario operates City Center Online; Casino Puerto Santa Fe operates bplay in Santa Fe.",
+              "KLP Emprendimientos (Casino Club) holds a Mendoza licence; Casino Buenos Aires holds a CABA licence; PBA and Córdoba require local capital per trade sources."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Regulatory asymmetry",
+            "takeaway": "The Ludopatía law treats venues more gently than online, so political heat will stay on the digital channel through 2027.",
+            "points": [
+              "Advertising remains permitted inside casinos, bingos, lottery agencies and racecourses (with warnings).",
+              "Payment restrictions are written for online accounts.",
+              "The EGM tax has lower visibility than online collections."
+            ],
+            "quote": null
+          },
+          {
+            "heading": "Read-through for B2Tech",
+            "takeaway": "Any provincial entry plan should start with a map of land-based concessionaires and their existing online partners.",
+            "points": [
+              "The licence, local-partner requirement and political relationships typically sit with the land-based estate."
+            ],
+            "quote": null
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "text": "Real growth is genuine, not just inflation: the federal online betting tax rose +39.8% YoY in real terms in October and +41.3% YTD (Analytica), on top of a World Cup step-up that has largely held (October at 92% of the July record). The regulated base is still small relative to the economy (≈0.1% of tax revenue vs 0.5–0.7% in Spain/UK/Brazil), leaving structural headroom.",
+        "tag": "structural"
+      },
+      {
+        "text": "Enforcement is finally being built as a system rather than a campaign: 788 sites blocked in 2026, BCRA Com. A 8473 data-sharing on the payment rail, summary judicial blocking in the sanctioned law, and a 24-hour administrative blocking bill (S-2044/2026) through the Senate 71–0. With ~75% of bets offshore, every 10 points of channelisation is worth ~ARS 27bn (~$17m) a month of GGR to licensees [estimate].",
+        "tag": "early"
+      },
+      {
+        "text": "Discrete entry windows exist outside the closed core markets: Santa Fe's 2026 sports-betting tender (Decreto 1004/2026, ≤10-year terms), the Mendoza licence being transferred after Codere Online's exit, future tenders in the four hold-out provinces, and LOTBA's B2B technology-supplier licensing.",
+        "tag": "one-off"
+      },
+      {
+        "text": "Payments are frictionless and digital: 57% of bettors already fund via virtual wallets (37% in 2024), ~90% of the population is online and the sanctioned law explicitly preserves pre-funded wallets and debit cards as permitted rails.",
+        "tag": "structural"
+      },
+      {
+        "text": "The advertising/sponsorship ban, if promulgated, freezes the competitive order in favour of operators that already own brand and databases — Betsson (Q3-26 LatAm revenue €116.1m, +52%, 'strong growth' in Argentina), bplay, Betano, bet365 — which makes a licensed incumbent a more valuable acquisition target and a partnership more attractive than a greenfield launch.",
+        "tag": "mixed"
+      },
+      {
+        "text": "Casino-dominant demand with high handle-to-GGR ratios (PBA slot handle ≈18–20x GGR [derived]) supports platform and content economics for an operator with a strong casino product, and ALEA's data show 86% of past-year bettors play frequently.",
+        "tag": "structural"
+      }
+    ],
+    "lowlights": [
+      {
+        "text": "No national licence and the two markets that matter are closed: CABA's registry has been shut since 2024 with no plan to reopen, PBA's seven licences are allocated, and provincial residency/DNI-based registration fragments the player base across up to 24 regimes. Entry is M&A or local-partner only.",
+        "tag": "structural"
+      },
+      {
+        "text": "The fiscal stack is the heaviest in the region and rising: federal deposit tax (2.5–15%) plus IIBB on GGR (6–15%) plus canons (6–15%) plus fees, and now PBA's 2% slot-prize levy expected to raise ARS 35–40bn (~$23–26m) a month — equivalent to 35–40% of PBA GGR — pushing the all-in burden in PBA toward ~70% of GGR-equivalent [estimate], borne partly by players via lower RTP.",
+        "tag": "structural"
+      },
+      {
+        "text": "The Ludopatía law (sanctioned 26 Nov 2026, 72–0) removes every acquisition lever — media, sponsorship, bonuses, influencers — and caps daily deposits at the ATM limit with biometric KYC, while leaving the illegal market untouched; the government has not yet promulgated it and a partial veto is possible, so the final rulebook is unknown.",
+        "tag": "governance"
+      },
+      {
+        "text": "Channelisation risk is acute: ~75% of bets are estimated offshore today, blocked domains re-emerge within days, and the combination of an RTP haircut in PBA, a bonus ban and deposit caps could push more volume offshore before the 24-hour blocking bill becomes law.",
+        "tag": "watch"
+      },
+      {
+        "text": "Data opacity: no regulator publishes national GGR, product split, actives or market shares; the only hard series is a deposit-tax line that ARCA has split out only since January 2025, and press growth rates (+47%) conflict with the regulator's table (+86%). Market sizing is necessarily estimate-based.",
+        "tag": "structural"
+      },
+      {
+        "text": "Macro and FX: 33.4% inflation, a peso at 1,535/USD and IAS 29 hyperinflation accounting erode USD returns and complicate pricing; provincial fiscal laws are rewritten annually and 2027 budgets will look to the sector for earmarked funding (prevention, ReNA).",
+        "tag": "mixed"
+      },
+      {
+        "text": "Politics is unanimous against the sector's visibility: 72–0 and 71–0 Senate votes, Church pressure ahead of the December papal visit, and PBA debating its own provincial statute. Codere Online's October exit from Mendoza is a reminder that sub-scale provincial positions get cut.",
+        "tag": "governance"
+      }
+    ],
+    "forecast": "{\"intro\":\"The 'guidance bridge' for this market is the regulatory calendar rather than a company target. The base is ARCA's FY2025 federal online betting tax of ARS 93,658m (~$61.0m). Jan–Oct 2026 delivered ARS 140,922m (~$91.8m, +88% nominal / +41% real), driven by the World Cup step-up and casino migration in the two Buenos Aires markets, which together generate the large majority of collections. The moving parts for the next 12–18 months are (i) whether Milei promulgates the Ludopatía law as sanctioned or vetoes the advertising/sponsorship and payment clauses, (ii) whether Deputies pass the 24-hour blocking bill, (iii) how much of PBA's ARS 35–40bn/month prize-levy forecast materialises and whether it is copied, and (iv) the post-World Cup base effect from June 2027.\",\"bridge\":[{\"title\":\"FY2025 federal online betting tax (ARCA)\",\"value\":\"ARS 93,658m (~$61.0m)\",\"change\":\"base\"},{\"title\":\"Jan–Oct 2026 actual\",\"value\":\"ARS 140,922m (~$91.8m)\",\"change\":\"+88.4% YoY nominal / +41.3% real\"},{\"title\":\"FY2026E [our estimate]\",\"value\":\"ARS ~175–178bn (~$114–116m)\",\"change\":\"Nov–Dec at ~ARS 17–18bn/month; ~+88% nominal / ~+40% real\"},{\"title\":\"FY2027E [our estimate]\",\"value\":\"ARS 215–245bn (~$140–160m at today's FX)\",\"change\":\"+20–40% nominal / +5–15% real: ad ban and deposit caps slow acquisition; enforcement and BCRA controls partly offset; PBA levy drags volume\"}]},\"view\":\"Our independent view is that **regulated revenue keeps growing in nominal terms but real growth decelerates sharply from ~40% to single digits by H2 2027**, because the sanctioned law — even with a partial veto on the club-board clause — will most likely enter force with the advertising, sponsorship, bonus and payment restrictions intact; the government's leverage is the enforcement bill, not a rewrite of the ad ban, and the 72–0 vote leaves little room for a full veto. **Margins for licensed operators compress**: PBA's prize levy and the federal deposit tax are not deductible against a smaller marketing budget, the ATM-cap deposit limit will cut VIP casino yield, and biometric KYC adds onboarding cost. **Leverage shifts to incumbents and to land-based partners**: with acquisition channels closed, the value of an existing CABA/PBA licence and a 2–3m-customer database rises, and we expect at least one licence transfer or M&A event in 2027 beyond Mendoza. **Channelisation is the swing factor**: if the 24-hour blocking bill and BCRA account-profiling work, the regulated share could gain 5–10 points and more than offset the ad ban; if they stall, the 75% offshore share grows. **Fiscal direction is up**: expect PBA-style prize levies or higher IIBB in 2027 provincial budgets, and a federal push to raise the deposit-tax yield from foreign-registered operators. For B2Tech, the base case does not support a greenfield launch in 2027; it supports a partnership or acquisition screen with a decision point after the reglamentación is published.\",\"watch\":[\"Presidential promulgation or (partial) veto of the Ludopatía law (CD-26/24) — deadline ~10 working days from 26 Nov 2026 — and the subsequent reglamentación: supervising authority, sponsorship wind-down timetable, definition of the ATM-cap deposit limit, ReNA launch date.\",\"Chamber of Deputies treatment of the 'Ludopatía II' enforcement bill (S-2044/2026: 24-hour blocking, financial blocking, facilitator sanctions) in extraordinary sessions or the 2027 ordinary period.\",\"PBA 2% slot-prize levy: actual monthly take versus the ARS 35–40bn forecast (weekly DDJJ data), any litigation by the seven concessionaires, and copy-cat levies in other provinces' 2027 fiscal laws; PBA's own provincial ludopatía bill.\",\"ARCA's monthly 'Apuestas on line' line for Nov–Dec 2026 and Jan 2027 (post-World Cup run-rate; the June–July 2027 base effect), plus any restatement that reconciles the Econviews (ARS 11.5bn) and ARCA (ARS 9,171m) October-2025 bases.\",\"Licence events: IPJyC Mendoza's transfer of the former Codere licence; Santa Fe's sixth awardee going live; any reopening of LOTBA's registry (currently ruled out) or new tenders in hold-out provinces; M&A among the 11 CABA / 7 PBA licensees.\",\"BCRA Com. A 8473 implementation phases and reported volumes of blocked transfers to illegal sites; Mercado Pago and other PSPs' compliance responses.\",\"Operator disclosures as proxies for market share and margin: Betsson Q4-26/Q1-27 (Argentina commentary), Codere Online (CABA within 'Other'), and any Betano/Stake/bet365 commentary on Argentine CAC post-ban.\"]}",
+    "confidence": "MEDIUM",
+    "confidenceNote": "FX: USD/ARS 1,535 (BCRA Com. \"A\" 3500 wholesale close, 30 Oct 2026; BNA retail 1,560) applied to all ARS figures, including prior-period comparatives for consistency. HIGH confidence: federal online betting tax series (ARCA comparative table as relayed by Sigma/Yogonet/El Cronista; Oct-26 ARS 17,067m, Jan–Oct ARS 140,922m, FY25 ARS 93,658m — cross-checked arithmetically across three sources), PBA October GGR and canon (Lotería PBA via Clarín syndication, three outlets), LOTBA licensee list (LOTBA site), Santa Fe award (Boletín Oficial Santa Fe/Decreto 1004/2026), Ludopatía law passage and content (multiple outlets, Senate communiqué quoted by Chequeado), federal tax rates (argentina.gob.ar notice; Marval summary of Decreto 293/2022), FX. MEDIUM: ALEA survey statistics (via press), Mendoza/Córdoba terms (press and regulator-derived listings), BCRA Com. A 8473 (press). LOW / UNVERIFIED: the CABA canon rate of 7% (trade/affiliate sources only; LOTBA resolution not read), the PBA local-partner and Córdoba local-capital requirements (trade sources), the ~75% illegal share and ARS 6bn/month leakage (industry estimates), the sector's US$1.5bn 2025 gross estimate, and the Econviews October-2025 base of ~ARS 11.5bn, which conflicts with ARCA's ARS 9,171m (we use ARCA's). National regulated GGR (~ARS 200bn/month), implied deposits, slot handle and all-in tax burdens are our own derived estimates and are labelled as such. The web-fetch budget was exhausted before the ARCA comparative spreadsheet and the LOTBA fee resolution could be read directly; the ARCA November 2026 PDF was read but its tax-by-line table is an image.",
+    "sources": [
+      {
+        "label": "ARCA – Recaudación y estadística tributaria (index page: monthly reports, comparative tables)",
+        "url": "https://www.afip.gob.ar/institucional/estudios/",
+        "kind": "primary"
+      },
+      {
+        "label": "ARCA – Informe mensual de recaudación, Noviembre 2026 (PDF; totals ARS 20,498,240m Nov; ARS 216.5tn Jan–Nov)",
+        "url": "https://www.afip.gob.ar/institucional/documentos/ARCA-Recaudacion-112026.pdf",
+        "kind": "primary"
+      },
+      {
+        "label": "Lotería de la Ciudad de Buenos Aires (LOTBA) – Sitios autorizados de juego en línea (11 licensees, dispositions)",
+        "url": "https://www.loteriadelaciudad.gob.ar/juegos/",
+        "kind": "primary"
+      },
+      {
+        "label": "Argentina.gob.ar – Impuesto indirecto sobre las apuestas online (Ley 27.346; rates 2.5/5/10/15%; 95% coparticipable, 5% ARSAT)",
+        "url": "https://www.argentina.gob.ar/noticias/impuesto-indirecto-sobre-las-apuestas-online",
+        "kind": "primary"
+      },
+      {
+        "label": "Decreto 293/2022 – reglamentación del impuesto indirecto sobre apuestas online (text; provisions read via Marval summary)",
+        "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-293-2022-365744/texto",
+        "kind": "primary"
+      },
+      {
+        "label": "Boletín Oficial Santa Fe, 16 Jun 2026 – Resoluciones 305/307 Caja de Asistencia Social re Decreto 1004/2026 (Licitación 104/25, apuestas deportivas en línea)",
+        "url": "https://www.santafe.gob.ar/boletinoficial/verPdf.php?seccion=2026%2F2026-06-16avisos.html",
+        "kind": "primary"
+      },
+      {
+        "label": "Codere Online – Form 6-K, Q3 2026 results (Argentina/CABA within 'Other')",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001866782/000117184326007368/exh_991.htm",
+        "kind": "primary"
+      },
+      {
+        "label": "Marval O'Farrell Mairal – El Poder Ejecutivo reglamentó el impuesto indirecto sobre apuestas online (Decreto 293/2022; formula and rates)",
+        "url": "https://www.marval.com/Publicacion/el-poder-ejecutivo-reglamento-el-impuesto-indirecto-sobre-apuestas-online-14253",
+        "kind": "secondary"
+      },
+      {
+        "label": "Yogonet (19 Nov 2026) – Argentina: iGaming tax revenue rose 47% in October, but 75% of the market remains illegal (lead article; Econviews/ARCA)",
+        "url": "https://www.yogonet.com/international/news/2026/11/19/127386-argentina-igaming-tax-revenue-rose-47-in-october-but-75-of-the-market-remains-illegal",
+        "kind": "secondary"
+      },
+      {
+        "label": "Sigma World (Nov 2026) – ARCA comparative table: 'Apuestas on line' ARS 17,067m Oct-26 vs 9,171m Oct-25; Jan–Oct 140,922m vs 74,797m; online 56.9% of gambling lines",
+        "url": "https://sigma.world/es/news/apuestas-en-linea-mas-impuestos-argentina-2026/",
+        "kind": "secondary"
+      },
+      {
+        "label": "Los Primeros TV / Clarín (17 Nov 2026) – Econviews & Analytica figures; LOTBA Jan–Oct ARS 13,034m; PBA Oct GGR ARS 98,833m and canon; IIBB 6/12/15%; CABA US$100k fee; Senate timing",
+        "url": "https://www.losprimeros.tv/economia/apuestas-online--el-estado-recaudo-50--mas-en-impuestos-durante-el-ultimo-ano_a6afc180342fa9d9e6e300715",
+        "kind": "secondary"
+      },
+      {
+        "label": "Criterio Online (Nov 2026) – El juego online ya recauda récords, pero el 75% de las apuestas opera fuera del sistema",
+        "url": "https://www.criterioonline.com/2026/11/el-juego-online-ya-recauda-records-pero-el-75-de-las-apuestas-opera-fuera-del-sistema/",
+        "kind": "secondary"
+      },
+      {
+        "label": "Focus Gaming News (16 Nov 2026) – Las apuestas online en Argentina recaudaron más de US$10m en impuestos en octubre",
+        "url": "https://focusgn.com/latinoamerica/argentina-apuestas-online-recaudacion",
+        "kind": "secondary"
+      },
+      {
+        "label": "iGaming Express (Nov 2026) – Argentina Gambling Tax Revenue Climbs (Analytica real growth +39.8% / +41.3%)",
+        "url": "https://igamingexpress.com/argentina-gambling-tax-revenue-climbs-october/",
+        "kind": "secondary"
+      },
+      {
+        "label": "Yogonet LatAm (9 Oct 2026) – ARCA Jan–Sep online tax ARS 123,856m; FY2025 ARS 93,658m; 'apuestas en efectivo' ARS 56,962m",
+        "url": "https://www.yogonet.com/latinoamerica/noticias/2026/10/09/111038-argentina-la-recaudacion-del-tributo-al-juego-online-alcanzo-los-usd-81-millones-y-ya-supero-todo-lo-cobrado-en-2025",
+        "kind": "secondary"
+      },
+      {
+        "label": "El Cronista (Aug 2026) – Crecen las apuestas online: el salto que dejó el Mundial 2026 (June ARS 13,656m; H1 ARS 71,828m; ARCA split line since Jan-2025)",
+        "url": "https://www.cronista.com/economia-politica/crecen-las-apuestas-online-en-usuarios-montos-y-recaudacion-el-salto-que-dejo-el-mundial-2026/",
+        "kind": "secondary"
+      },
+      {
+        "label": "Infobae (2 Nov 2026) – La recaudación tributaria creció por segundo mes consecutivo (ARCA Oct total ARS 21.6tn; CPI +33.4%)",
+        "url": "https://www.infobae.com/economia/2026/11/02/la-recaudacion-tributaria-crecio-por-segundo-mes-consecutivo-por-encima-de-la-inflacion-en-octubre/",
+        "kind": "secondary"
+      },
+      {
+        "label": "Infobae (7 Sep 2026) – El gobierno de Kicillof retendrá un 2% en los premios de las apuestas online",
+        "url": "https://www.infobae.com/politica/2026/09/07/el-gobierno-de-kicillof-retendra-un-2-en-los-premios-de-las-apuestas-online/",
+        "kind": "secondary"
+      },
+      {
+        "label": "El Cronista (Sep 2026) – Apuestas online: la medida que permitirá recaudar $40.000 millones por mes (art. 137 Ley 15.079, 1–3% range, FOPIS)",
+        "url": "https://www.cronista.com/economia-politica/apuestas-online-la-medida-que-permitira-recaudar-40000-millones-por-mes/",
+        "kind": "secondary"
+      },
+      {
+        "label": "Zonales / Todonea (Sep 2026) – La Provincia comienza a aplicar el impuesto del 2% al juego online (7 platforms; 15% IIBB + 10% canon)",
+        "url": "https://www.todonea.com/2026/09/09/la-provincia-comienza-a-aplicar-el-impuesto-del-2-al-juego-online-cuanto-esperan-recaudar-y-adonde-iran-los-fondos/",
+        "kind": "secondary"
+      },
+      {
+        "label": "Blog del Contador / SIAP (Sep 2026) – Retención 2% premios apuestas online PBA (deducted from prizes; weekly DDJJ)",
+        "url": "https://siap.blogdelcontador.com.ar/novedades/buenos-aires-retencion-2-premios-apuestas-online/",
+        "kind": "secondary"
+      },
+      {
+        "label": "elDiarioAR (19 Nov 2026) – El Senado debatirá la ley contra la ludopatía antes de que pierda estado parlamentario (30 Nov deadline; youth survey 37%)",
+        "url": "https://www.eldiarioar.com/politica/senado-debatira-ley-ludopatia-pierda-parlamentario_1_13678047.html",
+        "kind": "secondary"
+      },
+      {
+        "label": "Infobae (26 Nov 2026) – Tras dar media sanción a la reforma electoral, el Senado aprobó las leyes contra la ludopatía y el juego ilegal",
+        "url": "https://www.infobae.com/politica/2026/11/26/senado-en-vivo-las-ultimas-noticias-sobre-la-suspension-de-las-paso-y-la-ley-de-ludopatia/",
+        "kind": "secondary"
+      },
+      {
+        "label": "El Doce (26 Nov 2026) – El Senado aprobó por unanimidad la ley de Ludopatía: los principales puntos (72 votes; 54 articles/13 chapters; payment limits)",
+        "url": "https://eldoce.tv/politica/2026/11/26/el-senado-aprobo-por-unanimidad-la-ley-de-ludopatia-los-principales-puntos-de-la-nueva-normativa/",
+        "kind": "secondary"
+      },
+      {
+        "label": "La Nación (27 Nov 2026) – Las nuevas prohibiciones que regirán para las apuestas online tras la sanción de la ley de ludopatía (judicial blocking; Ludopatía II 71 votes)",
+        "url": "https://www.lanacion.com.ar/politica/las-nuevas-prohibiciones-que-regiran-para-las-apuestas-online-tras-la-sancion-de-la-ley-de-ludopatia-nid27112026/",
+        "kind": "secondary"
+      },
+      {
+        "label": "Chequeado (Nov 2026) – Apuestas online: qué dice la Ley de Ludopatía que aprobó por unanimidad el Senado",
+        "url": "https://chequeado.com/el-explicador/apuestas-online-que-dice-el-proyecto-de-ley-de-ludopatia-y-por-que-la-iglesia-pidio-al-congreso-no-dejarlo-caer/",
+        "kind": "secondary"
+      },
+      {
+        "label": "Bariloche Opina (27 Nov 2026) – Qué establece la nueva ley contra la ludopatía (payment restrictions; ReNA; ANSES accounts)",
+        "url": "https://www.barilocheopina.com/noticias/2026/11/27/97929-que-establece-la-nueva-ley-contra-la-ludopatia-y-como-afectara-a-las-apuestas-online",
+        "kind": "secondary"
+      },
+      {
+        "label": "Derecho en Zapatillas (Nov 2026) – Nueva ley de ludopatía: qué cambia (CD-26/24; art. 11 wallets; art. 25 ReNA; PBA Ley 15.131)",
+        "url": "https://www.derechoenzapatillas.com/2026/nueva-ley-de-ludopatia-que-cambia-con-las-apuestas-online-y-como-ayudar-a-un-familiar/",
+        "kind": "secondary"
+      },
+      {
+        "label": "ApuestasOnline.net – Ley de ludopatía en Argentina: qué cambia y qué puede hacer Milei (unchanged text; 10 working days; partial veto)",
+        "url": "https://apuestasonline.net/noticias/ley-ludopatia-argentina-apuestas-online-milei/",
+        "kind": "secondary"
+      },
+      {
+        "label": "Eduardo German (27 Nov 2026) – Bullrich tras la media sanción contra el juego ilegal (S-2044/2026; 24-hour blocking)",
+        "url": "https://eduardogerman.com/2026/11/27/bullrich-tras-la-media-sancion-contra-el-juego-ilegal-combatiremos-el-negocio-ilegal-para-proteger-a-quienes-mas-lo-necesitan/",
+        "kind": "secondary"
+      },
+      {
+        "label": "La Nación (26 May 2026) – El proyecto de Milei contra la ludopatía evita tocar el corazón del negocio del juego",
+        "url": "https://www.lanacion.com.ar/politica/el-proyecto-de-milei-contra-la-ludopatia-evita-tocar-el-corazon-del-negocio-del-juego-nid26052026/",
+        "kind": "secondary"
+      },
+      {
+        "label": "Sport Insider (1 Dec 2026) – Argentina prohíbe la publicidad de las apuestas; diez clubes (club-board clause as veto candidate)",
+        "url": "https://sportinsider.com.br/es/notas/argentina-prohibe-la-publicidad-de-las-apuestas-diez-clubes-de-la-elite-incluyen-anuncios-de-apuestas/",
+        "kind": "secondary"
+      },
+      {
+        "label": "La Popu / LV12 (Nov–Dec 2026) – Diez clubes deberán cambiar sus sponsors (≥US$20m/yr; Boca–Betsson US$7–8m)",
+        "url": "https://www.lv12.com.ar/ludopatia/ley-ludopatia-diez-clubes-deberan-cambiar-sus-sponsors-apuestas-n207289",
+        "kind": "secondary"
+      },
+      {
+        "label": "Grupo La Provincia (Dec 2026) – Ley de ludopatía PBA: piden interpelar a Alonso; oposición prepara cambios",
+        "url": "https://grupolaprovincia.com/contenido/603924/ley-de-ludopatia-piden-interpelar-a-alonso-y-la-oposicion-prepara-cambios-en-el-",
+        "kind": "secondary"
+      },
+      {
+        "label": "Urgente24 / Los Primeros (3–4 Sep 2026) – BCRA Comunicación 'A' 8473: controles sobre transferencias, fraude y juego ilegal",
+        "url": "https://urgente24.com/dinero/bcra-endurece-controles-y-vigilara-transferencias-fraude-y-juego-ilegal-n632059",
+        "kind": "secondary"
+      },
+      {
+        "label": "Infobae (18 Jul 2026) – Bloquearon más de 500 sitios de apuestas online ilegales (537; UFEIC San Isidro)",
+        "url": "https://www.infobae.com/sociedad/2026/07/18/bloquearon-mas-de-500-sitios-de-apuestas-online-ilegales-en-argentina/",
+        "kind": "secondary"
+      },
+      {
+        "label": "La Nación (25 Apr 2026) – Tras una investigación judicial, bloquearon 251 sitios de apuestas ilegales (ENACOM)",
+        "url": "https://www.lanacion.com.ar/seguridad/tras-una-investigacion-judicial-bloquearon-251-sitio-de-apuestas-ilegales-nid25042026/",
+        "kind": "secondary"
+      },
+      {
+        "label": "Yogonet LatAm (20 Mar 2026) – ALEA: Informe nacional sobre juego en Argentina 2025 (3 in 10 adults; 86% frequent; 71% online)",
+        "url": "https://www.yogonet.com/latinoamerica/noticias/2026/03/20/108162-alea-crece-el-juego-online-en-la-argentina-y-plantea-nuevos-desafios-regulatorios",
+        "kind": "secondary"
+      },
+      {
+        "label": "El Observador (Mar 2026) – De la quiniela al celular (ALEA/Taquion: 57% wallets; self-exclusion awareness 64%/use 40%)",
+        "url": "https://www.elobservador.com/argentina/sociedad/de-la-quiniela-al-celular-el-juego-online-ya-es-el-canal-principal-apuestas-argentina-n6037947",
+        "kind": "secondary"
+      },
+      {
+        "label": "Yogonet LatAm (23 Jul 2025) – ¿En qué provincias está regulado el juego online? (ALEA: 20 of 24 jurisdictions)",
+        "url": "https://www.yogonet.com/latinoamerica/noticias/2025/07/23/105076-argentina-en-que-provincias-esta-regulado-el-juego-online",
+        "kind": "secondary"
+      },
+      {
+        "label": "iProfesional (Jan 2026) – Regulación y recaudación: cuánto gana el Estado (PBA up to 50% of national; sector est. US$1.5bn 2025)",
+        "url": "https://www.iprofesional.com/actualidad/445432-regulacion-y-recaudacion-cuanto-gana-el-estado-con-los-casinos-y-apuestas-online",
+        "kind": "secondary"
+      },
+      {
+        "label": "SBC Noticias (Nov 2026) – ThrillTech obtiene la licencia de LOTBA (11 operators; LOTBA on Meta/Google)",
+        "url": "https://sbcnoticias.com/thrilltech-lotba-licencia-juego-online/",
+        "kind": "secondary"
+      },
+      {
+        "label": "ApuestasDeFutbolArg – LOTBA y las 11 licencias de juego en línea en CABA (Res. 15/2020; Acevedo: no expansion)",
+        "url": "https://apuestasdefutbolarg.com/articles/lotba-licencias-caba/",
+        "kind": "secondary"
+      },
+      {
+        "label": "El Ancasti / BSW (Oct 2026) – Casino online en Argentina por provincias (CABA registry closed 2024; no local partner)",
+        "url": "https://www.elancasti.com.ar/casino-online-argentina-provincias-analisis-bsw-2026-n624172",
+        "kind": "secondary"
+      },
+      {
+        "label": "Mis Casas de Apuestas – Las 7 casas de apuestas de provincia de Buenos Aires (bet365, Betano, Betsson, BetWarrior, bplay, Sportsbet, Stake)",
+        "url": "https://miscasasdeapuestas.com/ar/casas-de-apuestas-en-pba",
+        "kind": "secondary"
+      },
+      {
+        "label": "La Tinta (3 Nov 2026) – Apuestas online: autorizadas en una provincia, sin habilitación en otra (Córdoba 4 platforms; ALEA directory)",
+        "url": "https://latinta.com.ar/2026/11/03/apuestas-online-en-argentina-autorizadas-en-una-provincia-sin-habilitacion-en-otra/",
+        "kind": "secondary"
+      },
+      {
+        "label": "ArgentinaCasinos – Córdoba: Ley 10.793; 15-year licences to Betsson, bplay, Jugadón, Playcet",
+        "url": "https://www.argentinacasinos.com/cordoba",
+        "kind": "secondary"
+      },
+      {
+        "label": "Yogonet LatAm (4 Dec 2026) – Codere Online cesó sus operaciones en Mendoza; licence transfer pending; 6 live operators",
+        "url": "https://www.yogonet.com/latinoamerica/noticias/2026/12/04/111769-codere-online-ceso-sus-operaciones-en-la-provincia-de-mendoza-tras-descontinuar-su-plataforma",
+        "kind": "secondary"
+      },
+      {
+        "label": "Yogonet LatAm (5 Feb 2025) – IPJyC Mendoza adjudicó dos nuevas licencias (Casino Club Online; Sportsbet; 10% canon; 7 platforms)",
+        "url": "https://www.yogonet.com/latinoamerica/noticias/2025/02/05/102780-argentina-el-ipjyc-de-mendoza-anuncio-a-los-dos-nuevos-operadores-de-juego-online-en-la-provincia",
+        "kind": "secondary"
+      },
+      {
+        "label": "Focus Gaming News – Mendoza: cinco empresas compiten por dos licencias (min. 6% canon); Ya son dos las plataformas operativas (bplay 9%)",
+        "url": "https://focusgn.com/latinoamerica/cuales-son-las-cinco-empresas-que-compiten-por-las-dos-nuevas-licencias-para-operar-el-juego-online-en-mendoza",
+        "kind": "secondary"
+      },
+      {
+        "label": "Casino-Mendoza.com – Información regulatoria (Ley 9.267; 2–7 licences; 10-year renewable)",
+        "url": "https://casino-mendoza.com/informacion-regulatoria/",
+        "kind": "secondary"
+      },
+      {
+        "label": "next.io LatAm (18 Jun 2026) – Santa Fe concede cuatro autorizaciones de apuestas online",
+        "url": "https://next.io/latam/2026/06/18/santa-fe-concede-autorizaciones-de-apuestas-online/",
+        "kind": "secondary"
+      },
+      {
+        "label": "Uno Santa Fe (Nov 2026) – Betsson Santa Fe ya opera con licencia oficial (Decreto 1004/2026; 15% monthly canon; sports only)",
+        "url": "https://www.unosantafe.com.ar/betsson-santa-fe-ya-opera-licencia-oficial-que-ofrece-la-nueva-plataforma-regulada-la-provincia-n10294466.html",
+        "kind": "secondary"
+      },
+      {
+        "label": "Radiofónica (Dec 2026) – Casas de apuestas en Santa Fe habilitadas (Ley 14.427; six awardees)",
+        "url": "https://radiofonica.com/casas-de-apuestas-en-santa-fe-cuales-estan-habilitadas-por-la-loteria-y-que-garantias-ofrecen/",
+        "kind": "secondary"
+      },
+      {
+        "label": "next.io (Oct 2026) – Q3 2026: Betsson posts all-time revenue (LatAm €116.1m, +52%; strong growth in Argentina)",
+        "url": "https://next.io/news/results/q3-2026-betsson-revenue-high-profit-decline/",
+        "kind": "secondary"
+      },
+      {
+        "label": "Rava – Dólar oficial, cotizaciones históricas octubre 2026; Ámbito / BAE Negocios (30 Oct 2026) – dólar mayorista $1,534–1,539",
+        "url": "https://www.rava.com/cotizaciones/historico/dolar-oficial/2026/10/",
+        "kind": "secondary"
+      },
+      {
+        "label": "Yogonet (25 Nov 2026) – Illegal operators capture 70% of EU online gambling market (ECA-commissioned report) – comparator only",
+        "url": "https://www.yogonet.com/international/news/2026/11/25/127475-illegal-operators-capture-70-of-eu-online-gambling-market-ecacommissioned-report-finds",
+        "kind": "secondary"
+      }
+    ],
+    "sharePriceReaction": "",
+    "docType": "regulator"
+  }
+}
