@@ -1,139 +1,5 @@
 [
   {
-    "key": "banijay n v|9M 2026",
-    "type": "company",
-    "company": "Banijay Group N.V.",
-    "ticker": "BNJ",
-    "period": "9M 2026",
-    "sector": "other",
-    "africa": false,
-    "urls": [
-      "https://www.yogonet.com/international/news/2026/11/18/127345-banijay-group-revenue-rises-339-to-475-billion-in-9m-2026",
-      "https://europeangaming.eu/portal/latest-news/2026/11/18/218178/banijay-9m-2026-results-betclic-tipico/",
-      "https://www.thegamblest.com/banijay-group-revenue-rises-33-9-as-net-profit-falls-45/"
-    ],
-    "seen": "2026-11-19"
-  },
-  {
-    "key": "century casinos|Q3 2026",
-    "type": "company",
-    "company": "Century Casinos, Inc.",
-    "ticker": "CNTY",
-    "period": "Q3 2026",
-    "sector": "gaming",
-    "africa": false,
-    "urls": [
-      "https://www.yogonet.com/international/news/2026/11/18/127355-century-casinos-reports-higher-q3-revenue-but-must-revise-financial-statements-dating-back-to-2024"
-    ],
-    "seen": "2026-11-19"
-  },
-  {
-    "key": "juris|france|2025",
-    "type": "jurisdiction",
-    "market": "France",
-    "authority": "ANJ",
-    "period": "2025",
-    "urls": [
-      "https://focusgn.com/france-online-gambling-player-growth",
-      "https://europeangaming.eu/portal/latest-news/2026/11/18/218172/france-online-players-2025-anj-young-adults/"
-    ],
-    "seen": "2026-11-19"
-  },
-  {
-    "key": "juris|pennsylvania|OCTOBER 2026",
-    "type": "jurisdiction",
-    "market": "Pennsylvania",
-    "authority": null,
-    "period": "OCTOBER 2026",
-    "urls": [
-      "https://www.gamingintelligence.com/finance/238831-pennsylvania-posts-record-gambling-revenue-in-october/",
-      "https://focusgn.com/pennsylvania-gaming-revenue-record"
-    ],
-    "seen": "2026-11-19"
-  },
-  {
-    "key": "juris|new jersey|OCTOBER 2026",
-    "type": "jurisdiction",
-    "market": "New Jersey",
-    "authority": "New Jersey Division of Gaming Enforcement",
-    "period": "OCTOBER 2026",
-    "urls": [
-      "https://www.yogonet.com/international/news/2026/11/18/127358-new-jersey-igaming-revenue-hits-record-2874m-in-october-as-atlantic-city-casinos-grow",
-      "https://www.gamingintelligence.com/finance/238820-new-jersey-sets-igaming-revenue-record-in-october/"
-    ],
-    "seen": "2026-11-19"
-  },
-  {
-    "key": "juris|missouri|OCTOBER 2026",
-    "type": "jurisdiction",
-    "market": "Missouri",
-    "authority": null,
-    "period": "OCTOBER 2026",
-    "urls": [
-      "https://www.gamingintelligence.com/finance/238675-missouri-land-based-casino-revenue-tops-172-million-in-october/",
-      "https://www.gamingintelligence.com/finance/239348-missouri-mobile-sports-handle-surpasses-350-million-in-october/"
-    ],
-    "seen": "2026-11-19"
-  },
-  {
-    "key": "better collective a s|Q3 2026",
-    "type": "company",
-    "company": "Better Collective A/S",
-    "ticker": "BETCO",
-    "period": "Q3 2026",
-    "sector": "gaming",
-    "africa": false,
-    "urls": [
-      "https://www.thegamblest.com/better-collective-q3-revenue-rises-6-as-north-america-margin-reaches-39/",
-      "https://europeangaming.eu/portal/latest-news/2026/11/19/218259/better-collective-q3-2026-results/",
-      "https://igamingfuture.com/better-collective-q3-revenue-rises-as-ceo-structure-changes/",
-      "https://www.gamingintelligence.com/finance/238855-north-america-drives-better-collective-revenue-growth-in-q3-2026/"
-    ],
-    "seen": "2026-11-19"
-  },
-  {
-    "key": "juris|connecticut|OCTOBER 2026",
-    "type": "jurisdiction",
-    "market": "Connecticut",
-    "authority": null,
-    "period": "OCTOBER 2026",
-    "urls": [
-      "https://www.gamingintelligence.com/markets/north-america/238849-connecticut-igaming-wagers-top-2-billion-in-october/",
-      "https://www.gamingintelligence.com/finance/238849-connecticut-igaming-wagers-top-2-billion-in-october/"
-    ],
-    "seen": "2026-11-19"
-  },
-  {
-    "key": "allwyn international|Q3 2026",
-    "type": "company",
-    "company": "Allwyn International",
-    "ticker": null,
-    "period": "Q3 2026",
-    "sector": "gaming",
-    "africa": false,
-    "urls": [
-      "https://igamingfuture.com/allwyn-q3-revenue-rises-19-as-igaming-grows-26/",
-      "https://next.io/news/results/q326-allwyn-cfo-margin-compression-misleading/",
-      "https://igamingbusiness.com/finance/allwyn-reports-19-revenue-growth-q3/",
-      "https://igamingbusiness.com/finance/allwyn-confident-betano-brazil-shutdown/",
-      "https://focusgn.com/allwyn-q3-results-revenue-ebitda",
-      "https://casinobeats.com/2026/11/23/allwyns-19-q3-revenue-rise-leans-on-prizepicks-as-margin-slips-to-32-5/"
-    ],
-    "seen": "2026-11-19"
-  },
-  {
-    "key": "juris|uganda|2026",
-    "type": "jurisdiction",
-    "market": "Uganda",
-    "authority": "NLGRB",
-    "period": "2026",
-    "urls": [
-      "https://findmoreafrica.com/uganda-gambling-industry-gaming-tax-growth/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=uganda-gambling-industry-gaming-tax-growth",
-      "https://ibetafrica.com/2026/11/20/uganda-seizes-886-illegal-gaming-machines-as-regulator-reports-98-licenses-issued/"
-    ],
-    "seen": "2026-11-19"
-  },
-  {
     "key": "juris|argentina|OCTOBER 2026",
     "type": "jurisdiction",
     "market": "Argentina",
@@ -677,7 +543,9 @@
     "authority": null,
     "period": "OCTOBER 2026",
     "urls": [
-      "https://www.gamingintelligence.com/finance/239341-rhode-island-igaming-wagers-near-150-million-in-october/"
+      "https://www.gamingintelligence.com/finance/239341-rhode-island-igaming-wagers-near-150-million-in-october/",
+      "https://www.gamingintelligence.com/finance/239290-rhode-island-land-based-gaming-revenue-down-2-in-october/",
+      "https://www.gamingintelligence.com/finance/239281-rhode-island-lottery-sales-grow-to-26-6-million-in-october/"
     ],
     "seen": "2026-12-01"
   },
@@ -725,5 +593,51 @@
       "https://igamingfuture.com/brazil-igaming-black-market-booms-after-bets-ban/"
     ],
     "seen": "2026-12-03"
+  },
+  {
+    "key": "lottotech|9M 2026",
+    "type": "company",
+    "company": "Lottotech Ltd",
+    "ticker": null,
+    "period": "9M 2026",
+    "sector": "gaming",
+    "africa": true,
+    "urls": [
+      "https://focusgn.com/africa/mauritius-lottotech-lottery-state-contributions"
+    ],
+    "seen": "2026-12-04"
+  },
+  {
+    "key": "juris|angola|2025",
+    "type": "jurisdiction",
+    "market": "Angola",
+    "authority": "ISJ",
+    "period": "2025",
+    "urls": [
+      "https://igamingafrika.com/isj-reports-85-compliance-in-2025-money-laundering-risk-assessment/"
+    ],
+    "seen": "2026-12-04"
+  },
+  {
+    "key": "juris|chile|9M 2026",
+    "type": "jurisdiction",
+    "market": "Chile",
+    "authority": null,
+    "period": "9M 2026",
+    "urls": [
+      "https://www.gamingintelligence.com/finance/239385-chile-casinos-see-4-revenue-decline-in-9m-2026/"
+    ],
+    "seen": "2026-12-04"
+  },
+  {
+    "key": "juris|west virginia|OCTOBER 2026",
+    "type": "jurisdiction",
+    "market": "West Virginia",
+    "authority": null,
+    "period": "OCTOBER 2026",
+    "urls": [
+      "https://www.gamingintelligence.com/finance/239326-west-virginia-sports-and-igaming-bets-top-1-billion-in-october/"
+    ],
+    "seen": "2026-12-04"
   }
 ]
