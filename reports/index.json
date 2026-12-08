@@ -7959,10 +7959,10 @@
   },
   {
     "key": "lottotech|9M 2026",
-    "attempts": 1,
-    "lastAttempt": "2026-12-04T21:16:21.829Z",
+    "attempts": 2,
+    "lastAttempt": "2026-12-08T02:41:16.031Z",
     "status": "failed",
-    "error": "r.forecast.bridge is not iterable",
+    "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChoVBfKPLwF3VjNmPF8f8\"}",
     "type": "company",
     "company": {
       "name": "Lottotech Ltd",
