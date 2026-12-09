@@ -56,11 +56,19 @@ if (site) {
   await addCandidates(site, [...found, ...markets], now.toISOString().slice(0, 10));
   if (found.length) console.log(`Results spotted: ${found.map((f) => `${f.company} ${f.period}`).join('; ')}`);
   if (markets.length) console.log(`Market reports spotted: ${markets.map((m) => `${m.market} ${m.period}`).join('; ')}`);
-  const weekAgo = new Date(now - 7 * 864e5).toISOString().slice(0, 10);
-  const done = (await loadIndex(site)).filter((r) => r.status === 'done' && r.published >= weekAgo)
-    .sort((a, b) => b.published.localeCompare(a.published));
-  reports = done.filter((r) => r.type !== 'jurisdiction');
-  jurisdictionReports = done.filter((r) => r.type === 'jurisdiction');
+  // Show each section's reports: those from the last RECENT_DAYS, but ALWAYS keep at least the
+  // latest MIN_SHOW visible (reports stay relevant for weeks, and earnings come in seasonal waves —
+  // a hard 7-day window left the Quarterly section blank in quiet periods even though reports exist).
+  const RECENT_DAYS = 30, MIN_SHOW = 5, MAX_SHOW = 9;
+  const cutoff = new Date(now - RECENT_DAYS * 864e5).toISOString().slice(0, 10);
+  const allDone = (await loadIndex(site)).filter((r) => r.status === 'done')
+    .sort((a, b) => (b.published || '').localeCompare(a.published || ''));
+  const pick = (list) => {
+    const recent = list.filter((r) => (r.published || '') >= cutoff);
+    return (recent.length >= MIN_SHOW ? recent : list.slice(0, MIN_SHOW)).slice(0, MAX_SHOW);
+  };
+  reports = pick(allDone.filter((r) => r.type !== 'jurisdiction'));
+  jurisdictionReports = pick(allDone.filter((r) => r.type === 'jurisdiction'));
 }
 
 const page = render({ edition, items, status, now, hours, reports, jurisdictionReports, placeholders, egr });
