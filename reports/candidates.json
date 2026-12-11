@@ -1,33 +1,5 @@
 [
   {
-    "key": "acroud|Q3 2026",
-    "type": "company",
-    "company": "Acroud AB",
-    "ticker": "ACROUD",
-    "period": "Q3 2026",
-    "sector": "gaming",
-    "africa": false,
-    "urls": [
-      "https://www.gamingintelligence.com/finance/239126-acroud-sees-third-quarter-revenue-fall-10/"
-    ],
-    "seen": "2026-11-26"
-  },
-  {
-    "key": "tsogo sun|H1 FY2027",
-    "type": "company",
-    "company": "Tsogo Sun Limited",
-    "ticker": "TSG",
-    "period": "H1 FY2027",
-    "sector": "gaming",
-    "africa": true,
-    "urls": [
-      "https://www.gamingintelligence.com/finance/239138-tsogo-suns-first-half-income-falls-despite-online-betting-growth/",
-      "https://focusgn.com/africa/tsogo-sun-online-betting-ngr-interim-results",
-      "https://ibetafrica.com/2026/11/30/tsogo-suns-online-betting-revenue-surges-43-to-r193-million-as-digital-gaming-gains-momentum/"
-    ],
-    "seen": "2026-11-26"
-  },
-  {
     "key": "juris|united states|Q3 2026",
     "type": "jurisdiction",
     "market": "United States",
