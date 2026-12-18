@@ -1,17 +1,5 @@
 [
   {
-    "key": "juris|brazil|2026",
-    "type": "jurisdiction",
-    "market": "Brazil",
-    "authority": "Regulus Partners",
-    "period": "2026",
-    "urls": [
-      "https://next.io/news/regulation/brazil-illegal-betting-market-nears-4bn/",
-      "https://igamingfuture.com/brazil-igaming-black-market-booms-after-bets-ban/"
-    ],
-    "seen": "2026-12-03"
-  },
-  {
     "key": "lottotech|9M 2026",
     "type": "company",
     "company": "Lottotech Ltd",
